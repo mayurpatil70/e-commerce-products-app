@@ -4,6 +4,7 @@ import { api } from '../api.js'
 import { rupees } from '../format.js'
 import { SITE } from '../site.js'
 import { useStore } from '../store.jsx'
+import { ThemeButton } from './Theme.jsx'
 import { Icon, Problem, useAction } from './ui.jsx'
 
 function Search() {
@@ -19,11 +20,12 @@ function Search() {
       onSubmit={(e) => {
         e.preventDefault()
         const q = new FormData(e.currentTarget).get('q').trim()
+        document.activeElement?.blur()
         navigate(q ? `/shop?q=${encodeURIComponent(q)}` : '/shop')
       }}
     >
-      <input name="q" type="search" defaultValue={current} placeholder="Search kurtas, attar, trolley bags" aria-label="Search products" maxLength={80} />
-      <button aria-label="Search"><Icon name="search" /></button>
+      <Icon name="search" />
+      <input name="q" type="search" enterKeyHint="search" defaultValue={current} placeholder="Search kurtas, attar, trolley bags" aria-label="Search products" maxLength={80} />
     </form>
   )
 }
@@ -53,32 +55,67 @@ function Newsletter() {
   )
 }
 
+const TABS = [
+  { to: '/', icon: 'home', text: 'Home', match: (p) => p === '/' },
+  { to: '/browse', icon: 'grid', text: 'Browse', match: (p) => /^\/(browse|shop|product|offers|bestsellers|gift-finder|compare)/.test(p) },
+  { to: '/tours', icon: 'compass', text: 'Tours', match: (p) => /^\/(tours|travel-guide|plan-a-trip)/.test(p) },
+  { to: '/cart', icon: 'bag', text: 'Cart', match: (p) => /^\/(cart|checkout)/.test(p) },
+  { to: '/account', icon: 'person', text: 'Account', match: (p) => /^\/(account|login|register|wishlist)/.test(p) },
+]
+
+/** The floating bar at the bottom of phone screens. The glass lens slides to the open tab. */
+function TabBar({ cartCount }) {
+  const { pathname } = useLocation()
+  const index = TABS.findIndex((t) => t.match(pathname))
+  return (
+    <nav className="tabbar" aria-label="Main" style={{ '--i': Math.max(index, 0) }}>
+      {index >= 0 && <span className="lens" aria-hidden="true" />}
+      {TABS.map((t, i) => (
+        <Link key={t.to} to={t.to} aria-current={i === index ? 'page' : undefined}>
+          <Icon name={t.icon} />
+          <span>{t.text}</span>
+          {t.to === '/cart' && cartCount > 0 && <b className="count" aria-label={`${cartCount} items`}>{cartCount}</b>}
+        </Link>
+      ))}
+    </nav>
+  )
+}
+
 export default function Layout() {
   const { user, cartCount, categories, config, toast } = useStore()
   const { pathname } = useLocation()
+  const navigate = useNavigate()
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [pathname])
+  // An installed app has no browser back button, so inner pages show one.
+  const inner = !TABS.some((t) => t.to === pathname)
+  const goBack = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate('/'))
 
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
-      <p className="strip">Free delivery above {rupees(config.freeShippingAbove)}. Cash on delivery.</p>
-      <header className="top">
-        <Link className="logo" to="/">{SITE.name}</Link>
-        <Search />
-        <nav className="tools" aria-label="Your account">
-          {user?.role === 'ADMIN' && <Link to="/admin">Admin</Link>}
-          <Link to={user ? '/account' : '/login'}><Icon name="person" /><span>{user ? user.name.split(' ')[0] : 'Sign in'}</span></Link>
-          <Link to="/wishlist"><Icon name="heart" /><span>Wishlist</span></Link>
-          <Link to="/cart" aria-label={`Cart, ${cartCount} items`}><Icon name="bag" /><span>Cart</span>{cartCount > 0 && <b className="count">{cartCount}</b>}</Link>
+      <p className="strip">{config.demo ? 'Demo shop. Orders are not open yet.' : `Free delivery above ${rupees(config.freeShippingAbove)}. Cash on delivery.`}</p>
+      <header className="top glass">
+        <div className="top-row">
+          {inner && <button type="button" className="round back" aria-label="Back" onClick={goBack}><Icon name="back" /></button>}
+          <Link className="logo" to="/">{SITE.name}</Link>
+          <Search />
+          <nav className="tools" aria-label="Your account">
+            {user?.role === 'ADMIN' && <Link className="admin-link" to="/admin">Admin</Link>}
+            <Link className="wide-only" to={user ? '/account' : '/login'}><Icon name="person" /><span>{user ? user.name.split(' ')[0] : 'Sign in'}</span></Link>
+            <Link className="round" to="/wishlist" aria-label="Wishlist"><Icon name="heart" /></Link>
+            <Link className="round wide-only" to="/cart" aria-label={`Cart, ${cartCount} items`}><Icon name="bag" />{cartCount > 0 && <b className="count">{cartCount}</b>}</Link>
+            <ThemeButton />
+          </nav>
+        </div>
+        <nav className="cats" aria-label="Departments">
+          <NavLink to="/tours">Tour packages</NavLink>
+          <NavLink to="/offers">Offers</NavLink>
+          <NavLink to="/bestsellers">Bestsellers</NavLink>
+          {categories.map((c) => <Link key={c.id} to={`/shop?category=${c.slug}`}>{c.name}</Link>)}
         </nav>
       </header>
-      <nav className="cats" aria-label="Departments">
-        <NavLink className="tours-link" to="/tours">Tour packages</NavLink>
-        <Link to="/shop?sort=new">New in</Link>
-        {categories.map((c) => <Link key={c.id} to={`/shop?category=${c.slug}`}>{c.name}</Link>)}
-      </nav>
       <main id="main"><Outlet /></main>
       <footer>
         <div className="foot">
@@ -89,25 +126,34 @@ export default function Layout() {
           <section>
             <h2>Shop</h2>
             <Link to="/shop">All products</Link>
-            <Link to="/shop?moment=wedding">Wedding guest</Link>
-            <Link to="/shop?moment=gifting">Gifting</Link>
+            <Link to="/offers">Offers</Link>
+            <Link to="/bestsellers">Bestsellers</Link>
+            <Link to="/gift-finder">Gift finder</Link>
+            <Link to="/compare">Compare products</Link>
+            <Link to="/bulk-orders">Bulk orders</Link>
+          </section>
+          <section>
+            <h2>Travel</h2>
             <Link to="/tours">Tour packages</Link>
+            <Link to="/travel-guide">When to go where</Link>
             <Link to="/plan-a-trip">Plan a private trip</Link>
+            <Link to="/policies/tours">Tour cancellation</Link>
           </section>
           <section>
             <h2>Help</h2>
+            <Link to="/help">Help centre</Link>
             <Link to="/track">Track your order</Link>
-            <Link to="/account/orders">Return or exchange</Link>
-            <Link to="/contact">Contact us</Link>
-            <Link to="/policies/shipping">Shipping policy</Link>
-            <Link to="/policies/returns">Return and refund policy</Link>
-            <Link to="/policies/tours">Tour cancellation policy</Link>
-            <Link to="/policies/privacy">Privacy policy</Link>
-            <Link to="/policies/terms">Terms of use</Link>
+            <Link to="/size-guide">Size guide</Link>
+            <Link to="/care-guide">Care guide</Link>
+            <Link to="/policies/shipping">Shipping</Link>
+            <Link to="/policies/returns">Returns and refunds</Link>
           </section>
           <section>
-            <h2>Talk to us</h2>
-            <p>{SITE.hours}</p>
+            <h2>{SITE.name}</h2>
+            <Link to="/about">About us</Link>
+            <Link to="/contact">Contact us</Link>
+            <Link to="/policies/privacy">Privacy policy</Link>
+            <Link to="/policies/terms">Terms of use</Link>
             {SITE.phone && <a href={`tel:${SITE.phone.replace(/\s/g, '')}`}>{SITE.phone}</a>}
             {SITE.whatsapp && <a href={`https://wa.me/${SITE.whatsapp}`} rel="noreferrer" target="_blank">WhatsApp</a>}
             {SITE.email && <a href={`mailto:${SITE.email}`}>{SITE.email}</a>}
@@ -116,7 +162,8 @@ export default function Layout() {
           </section>
         </div>
       </footer>
-      <div className="toast-area" aria-live="polite">{toast && <p key={toast.id} className={`toast ${toast.bad ? 'bad' : ''}`}>{toast.text}</p>}</div>
+      <TabBar cartCount={cartCount} />
+      <div className="toast-area" aria-live="polite">{toast && <p key={toast.id} className={`toast glass ${toast.bad ? 'bad' : ''}`}>{toast.text}</p>}</div>
     </>
   )
 }

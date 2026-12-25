@@ -4,6 +4,7 @@ import { api, picture } from '../api.js'
 import AddressForm from '../components/AddressForm.jsx'
 import { Badge, Empty, Field, Loaded, Problem, Title, useAction, useLoad } from '../components/ui.jsx'
 import { day, rupees, when } from '../format.js'
+import { ThemePicker } from '../components/Theme.jsx'
 import { useStore } from '../store.jsx'
 
 export default function Account() {
@@ -109,6 +110,8 @@ export function Profile() {
   return (
     <div className="narrow">
       <p><b>{user.name}</b><br />{user.email}<br />{user.phone}</p>
+      <h2>Appearance</h2>
+      <ThemePicker />
       <h2>Change password</h2>
       <form className="form" onSubmit={save}>
         <Field label="Current password" type="password" autoComplete="current-password" required maxLength={100} value={form.current} onChange={(e) => setForm({ ...form, current: e.target.value })} />

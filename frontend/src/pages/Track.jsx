@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import SidePanel from '../components/SidePanel.jsx'
 import { api } from '../api.js'
 import { Badge, Field, PhoneField, Problem, Title, useAction } from '../components/ui.jsx'
 import { Timeline } from './Order.jsx'
@@ -15,10 +16,10 @@ export default function Track() {
     })
   }
   return (
-    <div className="wrap narrow">
+    <SidePanel>
       <Title>Track your order</Title>
       <form className="form" onSubmit={send}>
-        <Field label="Order number" placeholder="HW261225-7K4MPQ" required maxLength={24} value={form.orderNo} onChange={(e) => setForm({ ...form, orderNo: e.target.value })} />
+        <Field label="Order number" placeholder="MZ261225-7K4MPQ" required maxLength={24} value={form.orderNo} onChange={(e) => setForm({ ...form, orderNo: e.target.value })} />
         <PhoneField label="Mobile number on the order" value={form.phone} onChange={(phone) => setForm({ ...form, phone })} />
         <Problem>{error}</Problem>
         <button className="btn" disabled={busy}>Track order</button>
@@ -31,6 +32,6 @@ export default function Track() {
           {order.trackingNo && <p>{order.courier} tracking number: <b>{order.trackingNo}</b></p>}
         </section>
       )}
-    </div>
+    </SidePanel>
   )
 }

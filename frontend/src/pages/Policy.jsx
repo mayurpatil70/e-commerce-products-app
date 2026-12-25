@@ -1,4 +1,5 @@
 import { useParams } from 'react-router'
+import SidePanel from '../components/SidePanel.jsx'
 import { Empty, Title } from '../components/ui.jsx'
 import { rupees } from '../format.js'
 import { SITE } from '../site.js'
@@ -43,10 +44,10 @@ export default function Policy() {
   if (!Object.hasOwn(POLICIES, name)) return <Empty title="This page does not exist" to="/" action="Go to the shop" />
   const [title, sections] = POLICIES[name](config)
   return (
-    <div className="wrap narrow">
+    <SidePanel>
       <Title>{title}</Title>
       {sections.map(([heading, text]) => <section key={heading}><h2>{heading}</h2><p>{text}</p></section>)}
       <p className="muted">Questions? {SITE.email ? <a href={`mailto:${SITE.email}`}>{SITE.email}</a> : 'Use the contact page.'}</p>
-    </div>
+    </SidePanel>
   )
 }

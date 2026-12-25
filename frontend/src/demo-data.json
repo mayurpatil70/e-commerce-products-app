@@ -1,0 +1,1578 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "slug": "womens-ethnic",
+   "name": "Women's ethnic",
+   "imageUrl": "/art/kurta-rani.svg",
+   "sortOrder": 1
+  },
+  {
+   "id": 2,
+   "slug": "mens-ethnic",
+   "name": "Men's ethnic",
+   "imageUrl": "/art/nehru-teal.svg",
+   "sortOrder": 2
+  },
+  {
+   "id": 3,
+   "slug": "kids",
+   "name": "Kids",
+   "imageUrl": "/art/lehenga-coral.svg",
+   "sortOrder": 3
+  },
+  {
+   "id": 4,
+   "slug": "jewellery-juttis",
+   "name": "Jewellery and juttis",
+   "imageUrl": "/art/jhumka.svg",
+   "sortOrder": 4
+  },
+  {
+   "id": 5,
+   "slug": "fragrance",
+   "name": "Fragrance",
+   "imageUrl": "/art/attar.svg",
+   "sortOrder": 5
+  },
+  {
+   "id": 6,
+   "slug": "home-kitchen",
+   "name": "Home and kitchen",
+   "imageUrl": "/art/mugs.svg",
+   "sortOrder": 6
+  },
+  {
+   "id": 7,
+   "slug": "gadgets",
+   "name": "Gadgets",
+   "imageUrl": "/art/earbuds.svg",
+   "sortOrder": 7
+  },
+  {
+   "id": 8,
+   "slug": "travel-gear",
+   "name": "Travel gear",
+   "imageUrl": "/art/trolley.svg",
+   "sortOrder": 8
+  }
+ ],
+ "products": [
+  {
+   "name": "Rani pink block-print kurta set",
+   "slug": "rani-pink-block-print-kurta-set",
+   "category": "womens-ethnic",
+   "moment": "everyday",
+   "mrp": 2299,
+   "price": 1499,
+   "imageUrl": "/art/kurta-rani.svg",
+   "description": "A straight cotton kurta with matching pants and a light dupatta, printed with small booti motifs.",
+   "details": "Fabric: 100% cotton\nSet: kurta, pants and dupatta\nFit: regular, calf length\nCare: hand wash cold, dry in shade",
+   "age": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Teal block-print kurta set",
+   "slug": "teal-block-print-kurta-set",
+   "category": "womens-ethnic",
+   "moment": "everyday",
+   "mrp": 2299,
+   "price": 1549,
+   "imageUrl": "/art/kurta-teal.svg",
+   "description": "Our straight kurta set in a cool teal, made for long office days.",
+   "details": "Fabric: 100% cotton\nSet: kurta, pants and dupatta\nFit: regular\nCare: hand wash cold, dry in shade",
+   "age": 23,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Indigo flared Anarkali",
+   "slug": "indigo-flared-anarkali",
+   "category": "womens-ethnic",
+   "moment": "wedding",
+   "mrp": 4999,
+   "price": 3299,
+   "imageUrl": "/art/anarkali-indigo.svg",
+   "description": "A floor-sweeping Anarkali with a gold-tone border that moves well on the dance floor.",
+   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
+   "age": 46,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Emerald flared Anarkali",
+   "slug": "emerald-flared-anarkali",
+   "category": "womens-ethnic",
+   "moment": "festive",
+   "mrp": 4999,
+   "price": 3399,
+   "imageUrl": "/art/anarkali-emerald.svg",
+   "description": "Deep green with a wide gold-tone border. Easy to dress up with jhumkas.",
+   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
+   "age": 6,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Marigold peplum sharara set",
+   "slug": "marigold-peplum-sharara-set",
+   "category": "womens-ethnic",
+   "moment": "festive",
+   "mrp": 4499,
+   "price": 2999,
+   "imageUrl": "/art/sharara-marigold.svg",
+   "description": "A short peplum top over a wide sharara, in the yellow every haldi needs.",
+   "details": "Fabric: chinon with cotton lining\nSet: peplum top, sharara and dupatta\nFit: relaxed\nCare: dry clean only",
+   "age": 29,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Wine flared Anarkali",
+   "slug": "wine-flared-anarkali",
+   "category": "womens-ethnic",
+   "moment": "wedding",
+   "mrp": 5299,
+   "price": 3599,
+   "imageUrl": "/art/anarkali-wine.svg",
+   "description": "A rich wine shade for evening functions.",
+   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
+   "age": 52,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Parrot green co-ord set",
+   "slug": "parrot-green-co-ord-set",
+   "category": "womens-ethnic",
+   "moment": "everyday",
+   "mrp": 1999,
+   "price": 1299,
+   "imageUrl": "/art/coord-green.svg",
+   "description": "A collared shirt and straight pants that work together or apart.",
+   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
+   "age": 12,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Coral peplum sharara set",
+   "slug": "coral-peplum-sharara-set",
+   "category": "womens-ethnic",
+   "moment": "wedding",
+   "mrp": 4499,
+   "price": 3099,
+   "imageUrl": "/art/sharara-coral.svg",
+   "description": "A short peplum top and wide sharara for mehendi afternoons.",
+   "details": "Fabric: chinon with cotton lining\nSet: peplum top, sharara and dupatta\nFit: relaxed\nCare: dry clean only",
+   "age": 35,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Plum velvet farshi suit",
+   "slug": "plum-velvet-farshi-suit",
+   "category": "womens-ethnic",
+   "moment": "wedding",
+   "mrp": 6499,
+   "price": 4499,
+   "imageUrl": "/art/farshi-plum.svg",
+   "description": "A short velvet kurta with a trailing farshi salwar, made for winter weddings.",
+   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
+   "age": 58,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Lilac co-ord set",
+   "slug": "lilac-co-ord-set",
+   "category": "womens-ethnic",
+   "moment": "everyday",
+   "mrp": 1999,
+   "price": 1349,
+   "imageUrl": "/art/coord-lilac.svg",
+   "description": "Soft lilac, sharp collar, pockets on both sides.",
+   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
+   "age": 18,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Sky blue cotton kurta pajama",
+   "slug": "sky-blue-cotton-kurta-pajama",
+   "category": "mens-ethnic",
+   "moment": "festive",
+   "mrp": 1899,
+   "price": 1199,
+   "imageUrl": "/art/menkurta-sky.svg",
+   "description": "A breathable long kurta with a plain placket and white pajama.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 41,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Rust co-ord set",
+   "slug": "rust-co-ord-set",
+   "category": "womens-ethnic",
+   "moment": "travel",
+   "mrp": 1999,
+   "price": 1299,
+   "imageUrl": "/art/coord-rust.svg",
+   "description": "Does not crease much, so it travels well.",
+   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
+   "age": 1,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Peacock Nehru jacket",
+   "slug": "peacock-nehru-jacket",
+   "category": "mens-ethnic",
+   "moment": "wedding",
+   "mrp": 2999,
+   "price": 1999,
+   "imageUrl": "/art/nehru-teal.svg",
+   "description": "A lined band-collar jacket that dresses up any plain kurta.",
+   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
+   "age": 24,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Midnight velvet farshi suit",
+   "slug": "midnight-velvet-farshi-suit",
+   "category": "womens-ethnic",
+   "moment": "wedding",
+   "mrp": 6499,
+   "price": 4699,
+   "imageUrl": "/art/farshi-midnight.svg",
+   "description": "Midnight blue velvet with a trailing farshi salwar.",
+   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
+   "age": 47,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Marigold haldi kurta",
+   "slug": "marigold-haldi-kurta",
+   "category": "mens-ethnic",
+   "moment": "festive",
+   "mrp": 1599,
+   "price": 999,
+   "imageUrl": "/art/menkurta-marigold.svg",
+   "description": "A light yellow kurta for haldi mornings and Onam lunches.",
+   "details": "Fabric: 100% cotton\nSet: kurta only\nFit: regular\nCare: machine wash cold",
+   "age": 7,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Bottle green velvet farshi suit",
+   "slug": "bottle-green-velvet-farshi-suit",
+   "category": "womens-ethnic",
+   "moment": "festive",
+   "mrp": 6499,
+   "price": 4599,
+   "imageUrl": "/art/farshi-green.svg",
+   "description": "Winter velvet in bottle green with gold-tone borders.",
+   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
+   "age": 30,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Coral girls lehenga choli",
+   "slug": "coral-girls-lehenga-choli",
+   "category": "kids",
+   "moment": "festive",
+   "mrp": 2499,
+   "price": 1699,
+   "imageUrl": "/art/lehenga-coral.svg",
+   "description": "A soft-lined lehenga that lets her run, spin and sit through a long pooja.",
+   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
+   "age": 53,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs",
+    "8-9 yrs"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Maroon Nehru jacket",
+   "slug": "maroon-nehru-jacket",
+   "category": "mens-ethnic",
+   "moment": "wedding",
+   "mrp": 2999,
+   "price": 2099,
+   "imageUrl": "/art/nehru-maroon.svg",
+   "description": "A band-collar jacket for the groom's side of the family.",
+   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
+   "age": 13,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Boys kurta and pajama in green",
+   "slug": "boys-kurta-and-pajama-in-green",
+   "category": "kids",
+   "moment": "festive",
+   "mrp": 1499,
+   "price": 899,
+   "imageUrl": "/art/menkurta-green.svg",
+   "description": "An easy pull-on kurta with coconut-shell buttons.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 36,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs",
+    "8-9 yrs"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Olive Nehru jacket",
+   "slug": "olive-nehru-jacket",
+   "category": "mens-ethnic",
+   "moment": "festive",
+   "mrp": 2799,
+   "price": 1899,
+   "imageUrl": "/art/nehru-olive.svg",
+   "description": "Quiet olive that goes with white, cream or black.",
+   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
+   "age": 59,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Gold-tone jhumka earrings",
+   "slug": "gold-tone-jhumka-earrings",
+   "category": "jewellery-juttis",
+   "moment": "gifting",
+   "mrp": 999,
+   "price": 549,
+   "imageUrl": "/art/jhumka.svg",
+   "description": "Light bell jhumkas with a pearl fringe.",
+   "details": "Material: brass alloy, gold-tone finish\nWeight: 18 g for the pair\nCare: keep dry, store in the pouch",
+   "age": 19,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Lavender cotton kurta pajama",
+   "slug": "lavender-cotton-kurta-pajama",
+   "category": "mens-ethnic",
+   "moment": "wedding",
+   "mrp": 1899,
+   "price": 1249,
+   "imageUrl": "/art/menkurta-lavender.svg",
+   "description": "A light lavender kurta for day weddings.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 42,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Embroidered juttis in rani pink",
+   "slug": "embroidered-juttis-in-rani-pink",
+   "category": "jewellery-juttis",
+   "moment": "wedding",
+   "mrp": 1799,
+   "price": 1199,
+   "imageUrl": "/art/juttis.svg",
+   "description": "Cushioned juttis with thread work across the toe.",
+   "details": "Upper: embroidered fabric\nSole: resin with padded insole\nCare: wipe with a dry cloth",
+   "age": 2,
+   "sizes": [
+    "UK 4",
+    "UK 5",
+    "UK 6",
+    "UK 7",
+    "UK 8"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Mint cotton kurta pajama",
+   "slug": "mint-cotton-kurta-pajama",
+   "category": "mens-ethnic",
+   "moment": "everyday",
+   "mrp": 1799,
+   "price": 1099,
+   "imageUrl": "/art/menkurta-mint.svg",
+   "description": "Soft washed cotton for Sunday lunches.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 25,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Lac bangles, set of 12",
+   "slug": "lac-bangles-set-of-12",
+   "category": "jewellery-juttis",
+   "moment": "festive",
+   "mrp": 799,
+   "price": 449,
+   "imageUrl": "/art/bangles.svg",
+   "description": "A mixed stack of marigold, pink and green bangles.",
+   "details": "Material: lac on metal base\nSet: 12 bangles\nCare: keep away from water",
+   "age": 48,
+   "sizes": [
+    "2.4",
+    "2.6",
+    "2.8"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Blush pink kurta",
+   "slug": "blush-pink-kurta",
+   "category": "mens-ethnic",
+   "moment": "festive",
+   "mrp": 1599,
+   "price": 1049,
+   "imageUrl": "/art/menkurta-blush.svg",
+   "description": "A gentle pink with white buttons.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 8,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Mogra attar roll-on, 10 ml",
+   "slug": "mogra-attar-roll-on-10-ml",
+   "category": "fragrance",
+   "moment": "gifting",
+   "mrp": 699,
+   "price": 449,
+   "imageUrl": "/art/attar.svg",
+   "description": "Night-blooming jasmine in an alcohol-free oil.",
+   "details": "Volume: 10 ml\nType: alcohol-free attar\nUse: apply on wrists and neck",
+   "age": 31,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Aqua girls lehenga choli",
+   "slug": "aqua-girls-lehenga-choli",
+   "category": "kids",
+   "moment": "wedding",
+   "mrp": 2599,
+   "price": 1799,
+   "imageUrl": "/art/lehenga-aqua.svg",
+   "description": "A cool aqua skirt with a dotted cotton choli.",
+   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
+   "age": 54,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs",
+    "8-9 yrs"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Oudh and rose eau de parfum, 50 ml",
+   "slug": "oudh-and-rose-eau-de-parfum-50-ml",
+   "category": "fragrance",
+   "moment": "gifting",
+   "mrp": 1999,
+   "price": 1299,
+   "imageUrl": "/art/perfume.svg",
+   "description": "Rose on top, warm oudh underneath.",
+   "details": "Volume: 50 ml\nType: eau de parfum\nCare: keep away from heat and light",
+   "age": 14,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Lilac girls lehenga choli",
+   "slug": "lilac-girls-lehenga-choli",
+   "category": "kids",
+   "moment": "festive",
+   "mrp": 2499,
+   "price": 1749,
+   "imageUrl": "/art/lehenga-lilac.svg",
+   "description": "Twirl-ready lilac with a soft lining that does not itch.",
+   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
+   "age": 37,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs",
+    "8-9 yrs"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Brass diya, set of 4",
+   "slug": "brass-diya-set-of-4",
+   "category": "home-kitchen",
+   "moment": "gifting",
+   "mrp": 1299,
+   "price": 849,
+   "imageUrl": "/art/diya.svg",
+   "description": "Hand-finished brass diyas for the pooja shelf or the window ledge.",
+   "details": "Material: brass\nSet: 4 diyas\nCare: clean with tamarind or brass polish",
+   "age": 60,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Boys kurta and pajama in blue",
+   "slug": "boys-kurta-and-pajama-in-blue",
+   "category": "kids",
+   "moment": "everyday",
+   "mrp": 1499,
+   "price": 949,
+   "imageUrl": "/art/menkurta-blue.svg",
+   "description": "Pull-on kurta for school functions and family photos.",
+   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "age": 20,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs",
+    "8-9 yrs"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Block-print cushion covers, set of 5",
+   "slug": "block-print-cushion-covers-set-of-5",
+   "category": "home-kitchen",
+   "moment": "gifting",
+   "mrp": 1499,
+   "price": 899,
+   "imageUrl": "/art/cushion.svg",
+   "description": "Indigo and white covers with a hidden zip.",
+   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
+   "age": 43,
+   "sizes": [
+    "16 x 16 in",
+    "18 x 18 in"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Peacock blue juttis",
+   "slug": "peacock-blue-juttis",
+   "category": "jewellery-juttis",
+   "moment": "festive",
+   "mrp": 1799,
+   "price": 1249,
+   "imageUrl": "/art/juttis-peacock.svg",
+   "description": "Cushioned juttis in peacock blue with marigold thread work.",
+   "details": "Upper: embroidered fabric\nSole: resin with padded insole\nCare: wipe with a dry cloth",
+   "age": 3,
+   "sizes": [
+    "UK 4",
+    "UK 5",
+    "UK 6",
+    "UK 7",
+    "UK 8"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Cutting chai mugs, set of 2",
+   "slug": "cutting-chai-mugs-set-of-2",
+   "category": "home-kitchen",
+   "moment": "gifting",
+   "mrp": 899,
+   "price": 599,
+   "imageUrl": "/art/mugs.svg",
+   "description": "Thick ceramic mugs that keep chai hot till the last sip.",
+   "details": "Material: glazed ceramic\nVolume: 280 ml each\nCare: microwave and dishwasher safe",
+   "age": 26,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Oxidised silver-tone jhumkas",
+   "slug": "oxidised-silver-tone-jhumkas",
+   "category": "jewellery-juttis",
+   "moment": "everyday",
+   "mrp": 899,
+   "price": 499,
+   "imageUrl": "/art/jhumka-silver.svg",
+   "description": "The pair that goes with every cotton kurta.",
+   "details": "Material: brass alloy, oxidised finish\nWeight: 18 g for the pair\nCare: keep dry, store in the pouch",
+   "age": 49,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Copper water bottle, 1 litre",
+   "slug": "copper-water-bottle-1-litre",
+   "category": "home-kitchen",
+   "moment": "everyday",
+   "mrp": 1299,
+   "price": 799,
+   "imageUrl": "/art/copperbottle.svg",
+   "description": "A leak-proof copper bottle with a hammered finish.",
+   "details": "Material: copper\nVolume: 1 litre\nCare: rinse with lemon and salt weekly",
+   "age": 9,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Tan leather-look wallet",
+   "slug": "tan-leather-look-wallet",
+   "category": "jewellery-juttis",
+   "moment": "gifting",
+   "mrp": 1299,
+   "price": 699,
+   "imageUrl": "/art/wallet.svg",
+   "description": "Six card slots, two note sections and a snap that stays shut.",
+   "details": "Material: vegan leather\nSlots: 6 cards, 2 notes\nCare: wipe with a damp cloth",
+   "age": 32,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Triply steel kadhai, 24 cm",
+   "slug": "triply-steel-kadhai-24-cm",
+   "category": "home-kitchen",
+   "moment": "everyday",
+   "mrp": 2799,
+   "price": 1899,
+   "imageUrl": "/art/kadhai.svg",
+   "description": "Heats evenly and works on gas and induction.",
+   "details": "Material: triply stainless steel\nCapacity: 2.5 litres\nCare: dishwasher safe",
+   "age": 55,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Khus attar roll-on, 10 ml",
+   "slug": "khus-attar-roll-on-10-ml",
+   "category": "fragrance",
+   "moment": "everyday",
+   "mrp": 699,
+   "price": 449,
+   "imageUrl": "/art/attar-khus.svg",
+   "description": "Cool, grassy vetiver for hot afternoons.",
+   "details": "Volume: 10 ml\nType: alcohol-free attar\nUse: apply on wrists and neck",
+   "age": 15,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "True wireless earbuds",
+   "slug": "true-wireless-earbuds",
+   "category": "gadgets",
+   "moment": "travel",
+   "mrp": 2999,
+   "price": 1599,
+   "imageUrl": "/art/earbuds.svg",
+   "description": "Pocket-size buds with a charging case.",
+   "details": "Battery: up to 24 hours with case\nCharging: USB-C\nWarranty: 1 year",
+   "age": 38,
+   "sizes": [
+    "White",
+    "Black"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Blue lotus eau de parfum, 50 ml",
+   "slug": "blue-lotus-eau-de-parfum-50-ml",
+   "category": "fragrance",
+   "moment": "gifting",
+   "mrp": 1999,
+   "price": 1349,
+   "imageUrl": "/art/perfume-lotus.svg",
+   "description": "Fresh and watery, with a clean musk finish.",
+   "details": "Volume: 50 ml\nType: eau de parfum\nCare: keep away from heat and light",
+   "age": 61,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Fitness smartwatch",
+   "slug": "fitness-smartwatch",
+   "category": "gadgets",
+   "moment": "everyday",
+   "mrp": 4999,
+   "price": 2499,
+   "imageUrl": "/art/smartwatch.svg",
+   "description": "Tracks steps, sleep and workouts, and shows your calls.",
+   "details": "Display: 1.8 inch\nBattery: up to 7 days\nWater rating: IP68\nWarranty: 1 year",
+   "age": 21,
+   "sizes": [
+    "Black",
+    "Rani pink"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Sandal and rose jar candle",
+   "slug": "sandal-and-rose-jar-candle",
+   "category": "fragrance",
+   "moment": "gifting",
+   "mrp": 999,
+   "price": 649,
+   "imageUrl": "/art/candle.svg",
+   "description": "Fills a living room without shouting.",
+   "details": "Burn time: about 35 hours\nWax: soy blend\nCare: trim the wick before lighting",
+   "age": 44,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Slim power bank, 10,000 mAh",
+   "slug": "slim-power-bank-10-000-mah",
+   "category": "gadgets",
+   "moment": "travel",
+   "mrp": 1999,
+   "price": 1199,
+   "imageUrl": "/art/powerbank.svg",
+   "description": "Charges two phones at once on long train rides.",
+   "details": "Capacity: 10,000 mAh\nPorts: 1 USB-C, 1 USB-A\nWarranty: 6 months",
+   "age": 4,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Terracotta print cushion covers, set of 5",
+   "slug": "terracotta-print-cushion-covers-set-of-5",
+   "category": "home-kitchen",
+   "moment": "festive",
+   "mrp": 1499,
+   "price": 949,
+   "imageUrl": "/art/cushion-terracotta.svg",
+   "description": "Warm terracotta and cream for a quick Diwali change.",
+   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
+   "age": 27,
+   "sizes": [
+    "16 x 16 in",
+    "18 x 18 in"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Bluetooth speaker",
+   "slug": "bluetooth-speaker",
+   "category": "gadgets",
+   "moment": "travel",
+   "mrp": 2499,
+   "price": 1499,
+   "imageUrl": "/art/speaker.svg",
+   "description": "A loud little speaker with a carry strap.",
+   "details": "Battery: up to 10 hours\nWater rating: IPX5\nWarranty: 1 year",
+   "age": 50,
+   "sizes": [
+    "Blue",
+    "Green"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Forest print cushion covers, set of 5",
+   "slug": "forest-print-cushion-covers-set-of-5",
+   "category": "home-kitchen",
+   "moment": "everyday",
+   "mrp": 1499,
+   "price": 899,
+   "imageUrl": "/art/cushion-forest.svg",
+   "description": "Green block print that hides chai stains rather well.",
+   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
+   "age": 10,
+   "sizes": [
+    "16 x 16 in",
+    "18 x 18 in"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Cabin trolley, 55 cm",
+   "slug": "cabin-trolley-55-cm",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 5999,
+   "price": 2799,
+   "imageUrl": "/art/trolley.svg",
+   "description": "A hard-shell cabin bag on four quiet wheels.",
+   "details": "Size: 55 x 36 x 22 cm\nWeight: 2.6 kg\nLock: number lock\nWarranty: 3 years",
+   "age": 33,
+   "sizes": [
+    "Blue",
+    "Marigold"
+   ],
+   "stock": 25
+  },
+  {
+   "name": "Hand-painted table lamp",
+   "slug": "hand-painted-table-lamp",
+   "category": "home-kitchen",
+   "moment": "gifting",
+   "mrp": 2499,
+   "price": 1699,
+   "imageUrl": "/art/lamp.svg",
+   "description": "A painted shade on a brass-tone stand.",
+   "details": "Height: 46 cm\nBulb: B22, up to 9 W LED\nCare: dust with a dry cloth",
+   "age": 56,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Weekend backpack, 35 litre",
+   "slug": "weekend-backpack-35-litre",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 2499,
+   "price": 1399,
+   "imageUrl": "/art/backpack.svg",
+   "description": "A laptop sleeve, a shoe pocket and a rain cover in one bag.",
+   "details": "Capacity: 35 litres\nFabric: water-resistant polyester\nWarranty: 1 year",
+   "age": 16,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Terracotta planter with saucer",
+   "slug": "terracotta-planter-with-saucer",
+   "category": "home-kitchen",
+   "moment": "everyday",
+   "mrp": 799,
+   "price": 499,
+   "imageUrl": "/art/planter.svg",
+   "description": "Breathable clay that keeps roots happy. Plant not included.",
+   "details": "Material: terracotta\nSize: 20 cm wide\nDrainage: yes, with saucer",
+   "age": 39,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Memory foam neck pillow",
+   "slug": "memory-foam-neck-pillow",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 1199,
+   "price": 699,
+   "imageUrl": "/art/neckpillow.svg",
+   "description": "Holds your head up on overnight buses.",
+   "details": "Fill: memory foam\nCover: removable, machine washable",
+   "age": 62,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Over-ear wireless headphones",
+   "slug": "over-ear-wireless-headphones",
+   "category": "gadgets",
+   "moment": "travel",
+   "mrp": 4999,
+   "price": 2799,
+   "imageUrl": "/art/headphones.svg",
+   "description": "Soft cushions and a fold-flat frame for long flights.",
+   "details": "Battery: up to 30 hours\nCharging: USB-C\nWarranty: 1 year",
+   "age": 22,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Packing cubes, set of 6",
+   "slug": "packing-cubes-set-of-6",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 1499,
+   "price": 799,
+   "imageUrl": "/art/cubes.svg",
+   "description": "Keep clean, worn and wedding clothes apart.",
+   "details": "Set: 6 cubes in 3 sizes\nFabric: ripstop nylon",
+   "age": 45,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Coral Bluetooth speaker",
+   "slug": "coral-bluetooth-speaker",
+   "category": "gadgets",
+   "moment": "gifting",
+   "mrp": 2499,
+   "price": 1549,
+   "imageUrl": "/art/speaker-coral.svg",
+   "description": "The same loud little speaker in a brighter coat.",
+   "details": "Battery: up to 10 hours\nWater rating: IPX5\nWarranty: 1 year",
+   "age": 5,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Power bank, 20,000 mAh",
+   "slug": "power-bank-20-000-mah",
+   "category": "gadgets",
+   "moment": "travel",
+   "mrp": 2799,
+   "price": 1699,
+   "imageUrl": "/art/powerbank-teal.svg",
+   "description": "Enough for four days in the hills.",
+   "details": "Capacity: 20,000 mAh\nPorts: 2 USB-C, 1 USB-A\nWarranty: 6 months",
+   "age": 28,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Check-in trolley, 68 cm",
+   "slug": "check-in-trolley-68-cm",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 7999,
+   "price": 3999,
+   "imageUrl": "/art/trolley-teal.svg",
+   "description": "Room for two people and one wedding.",
+   "details": "Size: 68 x 45 x 28 cm\nWeight: 3.7 kg\nLock: number lock\nWarranty: 3 years",
+   "age": 51,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Day backpack, 22 litre",
+   "slug": "day-backpack-22-litre",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 1799,
+   "price": 999,
+   "imageUrl": "/art/backpack-blue.svg",
+   "description": "Small enough for the metro, tough enough for a trek.",
+   "details": "Capacity: 22 litres\nFabric: water-resistant polyester\nWarranty: 1 year",
+   "age": 11,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Indigo neck pillow",
+   "slug": "indigo-neck-pillow",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 1199,
+   "price": 749,
+   "imageUrl": "/art/neckpillow-indigo.svg",
+   "description": "Memory foam with a washable indigo cover.",
+   "details": "Fill: memory foam\nCover: removable, machine washable",
+   "age": 34,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Block-print canvas tote",
+   "slug": "block-print-canvas-tote",
+   "category": "travel-gear",
+   "moment": "everyday",
+   "mrp": 899,
+   "price": 499,
+   "imageUrl": "/art/tote.svg",
+   "description": "Carries vegetables, a laptop or a beach towel.",
+   "details": "Fabric: cotton canvas\nSize: 38 x 42 cm\nCare: hand wash cold",
+   "age": 57,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Classic sunglasses",
+   "slug": "classic-sunglasses",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 1999,
+   "price": 899,
+   "imageUrl": "/art/sunglasses.svg",
+   "description": "UV-protected lenses in a tortoise-tone frame.",
+   "details": "Lens: UV400\nFrame: acetate\nCase: included",
+   "age": 17,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  },
+  {
+   "name": "Two-tone travel umbrella",
+   "slug": "two-tone-travel-umbrella",
+   "category": "travel-gear",
+   "moment": "travel",
+   "mrp": 999,
+   "price": 599,
+   "imageUrl": "/art/umbrella.svg",
+   "description": "Folds into a side pocket and opens in one press.",
+   "details": "Size: 28 cm folded\nFrame: 8 ribs, wind resistant\nCover: included",
+   "age": 40,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 60
+  }
+ ],
+ "tours": [
+  {
+   "title": "Munnar and Alleppey houseboat",
+   "slug": "munnar-and-alleppey-houseboat",
+   "destination": "Kerala",
+   "theme": "backwaters",
+   "startCity": "Kochi",
+   "mrp": 18999,
+   "price": 14999,
+   "childPrice": 8999,
+   "imageUrl": "/art/kerala.svg",
+   "summary": "Tea hills first, then a night on a houseboat drifting past coconut groves and paddy fields.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOne night on a private-cabin houseboat with all meals",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 5,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Kochi to Munnar",
+     "description": "Pick-up from Kochi airport or station. Stop at Cheeyappara waterfall on the way up."
+    },
+    {
+     "dayNo": 2,
+     "title": "Tea hills",
+     "description": "Eravikulam National Park, the tea museum and Mattupetty dam."
+    },
+    {
+     "dayNo": 3,
+     "title": "Spice route to Thekkady",
+     "description": "Drive through cardamom country. Evening Kalaripayattu show."
+    },
+    {
+     "dayNo": 4,
+     "title": "Houseboat in Alleppey",
+     "description": "Board by noon. Lunch, village walk and dinner on the water."
+    },
+    {
+     "dayNo": 5,
+     "title": "Back to Kochi",
+     "description": "Breakfast on board, then Fort Kochi and drop-off."
+    }
+   ],
+   "departures": [
+    21,
+    49
+   ]
+  },
+  {
+   "title": "Manali and Solang snow break",
+   "slug": "manali-and-solang-snow-break",
+   "destination": "Himachal Pradesh",
+   "theme": "hills",
+   "startCity": "Delhi",
+   "mrp": 16999,
+   "price": 12499,
+   "childPrice": 7999,
+   "imageUrl": "/art/manali.svg",
+   "summary": "Five days of pine forest, snow play and wood-fire dinners in the Kullu valley.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOvernight Volvo from Delhi and back",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 5,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Overnight from Delhi",
+     "description": "Evening Volvo pick-up from Kashmere Gate."
+    },
+    {
+     "dayNo": 2,
+     "title": "Old Manali",
+     "description": "Hadimba temple, Manu temple and cafe lanes."
+    },
+    {
+     "dayNo": 3,
+     "title": "Solang valley",
+     "description": "Snow play, zipline and ropeway. Activities are paid on the spot."
+    },
+    {
+     "dayNo": 4,
+     "title": "Kullu and Naggar",
+     "description": "Naggar castle, a shawl weaver's workshop and riverside lunch."
+    },
+    {
+     "dayNo": 5,
+     "title": "Return",
+     "description": "Free morning. Evening Volvo to Delhi."
+    }
+   ],
+   "departures": [
+    14,
+    42
+   ]
+  },
+  {
+   "title": "Jaipur, Jodhpur and Jaisalmer forts",
+   "slug": "jaipur-jodhpur-and-jaisalmer-forts",
+   "destination": "Rajasthan",
+   "theme": "heritage",
+   "startCity": "Jaipur",
+   "mrp": 27999,
+   "price": 21999,
+   "childPrice": 13999,
+   "imageUrl": "/art/rajasthan.svg",
+   "summary": "Three walled cities, one desert camp and more forts than you can photograph.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOne night in a desert camp with dinner and folk music",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 6,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Arrive in Jaipur",
+     "description": "Evening at Chokhi Dhani or a walk through Bapu Bazaar."
+    },
+    {
+     "dayNo": 2,
+     "title": "Jaipur",
+     "description": "Amber Fort, Jantar Mantar and Hawa Mahal."
+    },
+    {
+     "dayNo": 3,
+     "title": "To Jodhpur",
+     "description": "Drive through Ajmer. Sunset over the blue city."
+    },
+    {
+     "dayNo": 4,
+     "title": "Mehrangarh",
+     "description": "Mehrangarh Fort, Jaswant Thada and the clock tower market."
+    },
+    {
+     "dayNo": 5,
+     "title": "Desert camp",
+     "description": "Camel ride and dinner at Sam sand dunes."
+    },
+    {
+     "dayNo": 6,
+     "title": "Jaisalmer and home",
+     "description": "Golden Fort and Patwon ki Haveli, then drop-off at the station."
+    }
+   ],
+   "departures": [
+    28,
+    56
+   ]
+  },
+  {
+   "title": "Goa long weekend",
+   "slug": "goa-long-weekend",
+   "destination": "Goa",
+   "theme": "beach",
+   "startCity": "Pune",
+   "mrp": 11999,
+   "price": 8499,
+   "childPrice": 5499,
+   "imageUrl": "/art/goa.svg",
+   "summary": "Pune to the beach and back without using up your leave.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nAC sleeper bus from Pune and back",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 4,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Overnight from Pune",
+     "description": "Friday night pick-up from Swargate and Wakad."
+    },
+    {
+     "dayNo": 2,
+     "title": "North Goa",
+     "description": "Fort Aguada, Calangute and a sunset at Anjuna."
+    },
+    {
+     "dayNo": 3,
+     "title": "South Goa",
+     "description": "Old Goa churches, Palolem beach and a spice farm lunch."
+    },
+    {
+     "dayNo": 4,
+     "title": "Return",
+     "description": "Free morning by the sea. Evening bus to Pune."
+    }
+   ],
+   "departures": [
+    7,
+    35,
+    63
+   ]
+  },
+  {
+   "title": "Ladakh by road",
+   "slug": "ladakh-by-road",
+   "destination": "Ladakh",
+   "theme": "hills",
+   "startCity": "Leh",
+   "mrp": 38999,
+   "price": 32999,
+   "childPrice": 24999,
+   "imageUrl": "/art/ladakh.svg",
+   "summary": "High passes, blue lakes and monasteries, with two easy days to get used to the altitude.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nInner line permits\nOxygen cylinder in every vehicle",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips\nMedical and evacuation costs",
+   "days": 7,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Arrive in Leh",
+     "description": "Complete rest to adjust to the altitude."
+    },
+    {
+     "dayNo": 2,
+     "title": "Leh town",
+     "description": "Shanti Stupa, Leh palace and the market."
+    },
+    {
+     "dayNo": 3,
+     "title": "Sham valley",
+     "description": "Magnetic Hill, Alchi monastery and the Indus-Zanskar meeting point."
+    },
+    {
+     "dayNo": 4,
+     "title": "Nubra valley",
+     "description": "Over Khardung La to the dunes at Hunder."
+    },
+    {
+     "dayNo": 5,
+     "title": "Pangong lake",
+     "description": "Along the Shyok river to a lakeside camp."
+    },
+    {
+     "dayNo": 6,
+     "title": "Back to Leh",
+     "description": "Over Chang La, with a stop at Thiksey monastery."
+    },
+    {
+     "dayNo": 7,
+     "title": "Fly home",
+     "description": "Airport drop after breakfast."
+    }
+   ],
+   "departures": [
+    154,
+    182
+   ]
+  },
+  {
+   "title": "Varanasi and Prayagraj darshan",
+   "slug": "varanasi-and-prayagraj-darshan",
+   "destination": "Uttar Pradesh",
+   "theme": "pilgrimage",
+   "startCity": "Varanasi",
+   "mrp": 13999,
+   "price": 10499,
+   "childPrice": 6999,
+   "imageUrl": "/art/varanasi.svg",
+   "summary": "Dawn on the ghats, evening aarti and a day at the Sangam.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nShared sunrise boat ride\nHelp for senior citizens at temples",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 4,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Arrive in Varanasi",
+     "description": "Evening Ganga aarti at Dashashwamedh ghat."
+    },
+    {
+     "dayNo": 2,
+     "title": "Kashi",
+     "description": "Sunrise boat ride, Kashi Vishwanath darshan and Sarnath."
+    },
+    {
+     "dayNo": 3,
+     "title": "Prayagraj",
+     "description": "Day trip to the Triveni Sangam and Anand Bhavan."
+    },
+    {
+     "dayNo": 4,
+     "title": "Return",
+     "description": "Morning for silk shopping, then drop-off."
+    }
+   ],
+   "departures": [
+    21,
+    42,
+    70
+   ]
+  },
+  {
+   "title": "Andaman island hopping",
+   "slug": "andaman-island-hopping",
+   "destination": "Andaman and Nicobar",
+   "theme": "beach",
+   "startCity": "Port Blair",
+   "mrp": 34999,
+   "price": 27999,
+   "childPrice": 18999,
+   "imageUrl": "/art/andaman.svg",
+   "summary": "White sand, clear water and a slow ferry between islands.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nFerry tickets between islands\nOne snorkelling session at Elephant beach",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 6,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "Port Blair",
+     "description": "Cellular Jail and its light and sound show."
+    },
+    {
+     "dayNo": 2,
+     "title": "Havelock",
+     "description": "Morning ferry. Sunset at Radhanagar beach."
+    },
+    {
+     "dayNo": 3,
+     "title": "Elephant beach",
+     "description": "Snorkelling over the coral, with gear and guide."
+    },
+    {
+     "dayNo": 4,
+     "title": "Neil island",
+     "description": "Natural bridge and Laxmanpur beach."
+    },
+    {
+     "dayNo": 5,
+     "title": "Back to Port Blair",
+     "description": "Ferry back and free time at the market."
+    },
+    {
+     "dayNo": 6,
+     "title": "Fly home",
+     "description": "Airport drop after breakfast."
+    }
+   ],
+   "departures": [
+    35,
+    77
+   ]
+  },
+  {
+   "title": "Ranthambore tiger weekend",
+   "slug": "ranthambore-tiger-weekend",
+   "destination": "Rajasthan",
+   "theme": "wildlife",
+   "startCity": "Jaipur",
+   "mrp": 19999,
+   "price": 15999,
+   "childPrice": 10999,
+   "imageUrl": "/art/ranthambore.svg",
+   "summary": "Two safaris, one fort and a good chance of seeing stripes.",
+   "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nTwo shared canter safaris\nForest entry fees for the safaris",
+   "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
+   "days": 3,
+   "itinerary": [
+    {
+     "dayNo": 1,
+     "title": "To Ranthambore",
+     "description": "Drive from Jaipur. Evening talk by a naturalist."
+    },
+    {
+     "dayNo": 2,
+     "title": "Safari day",
+     "description": "Morning and afternoon safaris in the national park."
+    },
+    {
+     "dayNo": 3,
+     "title": "Fort and home",
+     "description": "Ranthambore Fort and Trinetra Ganesh temple, then back to Jaipur."
+    }
+   ],
+   "departures": [
+    14,
+    49
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "code": "NAMASTE10",
+   "kind": "PERCENT",
+   "value": 10,
+   "minOrder": 999,
+   "maxDiscount": 300,
+   "oncePerCustomer": true,
+   "expiresOn": null
+  },
+  {
+   "code": "SHAADI500",
+   "kind": "FLAT",
+   "value": 500,
+   "minOrder": 4999,
+   "maxDiscount": null,
+   "oncePerCustomer": true,
+   "expiresOn": null
+  }
+ ]
+}

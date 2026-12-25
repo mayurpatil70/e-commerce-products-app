@@ -13,7 +13,7 @@ export default function Product() {
 }
 
 function Detail({ p, reload }) {
-  const { addToCart, cart, config, notify } = useStore()
+  const { addToCart, cart, config, notify, compare, toggleCompare } = useStore()
   const navigate = useNavigate()
   const single = p.variants.length === 1
   const [chosen, setChosen] = useState(single ? p.variants[0].id : null)
@@ -68,13 +68,18 @@ function Detail({ p, reload }) {
             <>
               <Qty value={qty} max={variant?.stock ?? 10} onChange={setQty} name={p.name} />
               <Problem>{problem}</Problem>
-              <div className="row">
+              <div className="row buy-bar">
                 <button className="btn" onClick={() => add()}>Add to cart</button>
                 <button className="btn dark" onClick={() => add(() => navigate('/cart'))}>Buy now</button>
-                <WishButton product={p} wide />
               </div>
+              <WishButton product={p} wide />
             </>
           ) : <><p className="low">Sold out. Save it to your wishlist to find it again.</p><WishButton product={p} wide /></>}
+          <p className="row links">
+            <button className="link" onClick={() => toggleCompare(p.slug)}>{compare.includes(p.slug) ? 'Remove from compare' : 'Add to compare'}</button>
+            {compare.length > 0 && <Link to="/compare">See comparison ({compare.length})</Link>}
+            {!single && <Link to="/size-guide">Size guide</Link>}
+          </p>
           <ul className="plain">
             <li>{p.price >= config.freeShippingAbove ? 'Free delivery' : `Delivery ${rupees(config.shippingFee)}, free above ${rupees(config.freeShippingAbove)}`}</li>
             <li>Cash on delivery available</li>

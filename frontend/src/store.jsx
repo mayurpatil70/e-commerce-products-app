@@ -2,7 +2,9 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { api, session, storage } from './api.js'
 
 const Store = createContext(null)
-const CART_KEY = 'haatway-cart'
+const CART_KEY = 'mizaat-cart'
+const COMPARE_KEY = 'mizaat-compare'
+const COMPARE_MAX = 4
 
 export const useStore = () => useContext(Store)
 
@@ -12,6 +14,7 @@ export function StoreProvider({ children }) {
   const [config, setConfig] = useState({ onlinePayment: false, freeShippingAbove: 999, shippingFee: 79, returnWindowDays: 7 })
   const [categories, setCategories] = useState([])
   const [cart, setCart] = useState(() => storage.get(CART_KEY, []))
+  const [compare, setCompare] = useState(() => storage.get(COMPARE_KEY, []))
   const [coupon, setCoupon] = useState('')
   const [wishlist, setWishlist] = useState([])
   const [toast, setToast] = useState(null)
@@ -44,9 +47,10 @@ export function StoreProvider({ children }) {
   }, [userId])
 
   useEffect(() => storage.set(CART_KEY, cart), [cart])
+  useEffect(() => storage.set(COMPARE_KEY, compare), [compare])
 
   const value = useMemo(() => ({
-    user, ready, config, categories, loadCategories, cart, coupon, setCoupon, toast, notify,
+    user, ready, config, categories, loadCategories, cart, coupon, setCoupon, toast, notify, compare,
     wishlist: user ? wishlist : [],
     cartCount: cart.reduce((n, i) => n + i.qty, 0),
     signIn(result) {
@@ -72,13 +76,22 @@ export function StoreProvider({ children }) {
       setCart([])
       setCoupon('')
     },
+    toggleCompare(slug) {
+      const listed = compare.includes(slug)
+      if (!listed && compare.length >= COMPARE_MAX) {
+        notify(`You can compare ${COMPARE_MAX} products. Remove one first.`, true)
+        return
+      }
+      setCompare(listed ? compare.filter((s) => s !== slug) : [...compare, slug])
+      notify(listed ? 'Removed from compare' : 'Added to compare')
+    },
     async toggleWish(id) {
       const saved = wishlist.includes(id)
       await (saved ? api.delete(`/wishlist/${id}`) : api.put(`/wishlist/${id}`))
       setWishlist((ids) => (saved ? ids.filter((i) => i !== id) : [...ids, id]))
       notify(saved ? 'Removed from wishlist' : 'Saved to wishlist')
     },
-  }), [user, ready, config, categories, loadCategories, cart, coupon, wishlist, toast, notify])
+  }), [user, ready, config, categories, loadCategories, cart, coupon, compare, wishlist, toast, notify])
 
   return <Store.Provider value={value}>{children}</Store.Provider>
 }

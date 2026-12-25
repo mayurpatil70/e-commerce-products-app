@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { label } from '../format.js'
+import { SITE } from '../site.js'
 
 /** Loads data when the page opens or its key changes. Ignores answers that arrive too late. */
 export function useLoad(key, load) {
@@ -40,7 +41,7 @@ export function Loaded({ from, children }) {
 
 export function Title({ children }) {
   useEffect(() => {
-    document.title = `${children} | Haatway`
+    document.title = `${children} | ${SITE.name}`
   }, [children])
   return <h1>{children}</h1>
 }
@@ -123,6 +124,13 @@ const ICONS = {
   search: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM15.5 15.5 21 21',
   bag: 'M5 8h14l1 12H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2',
   heart: 'M12 20S4 15 4 9a4 4 0 0 1 8-1.5A4 4 0 0 1 20 9c0 6-8 11-8 11Z',
+  home: 'M4 11 12 4l8 7v9h-5v-6H9v6H4v-9Z',
+  grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
+  compass: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm3.5 5.5-2 5-5 2 2-5 5-2Z',
+  sun: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19',
+  moon: 'M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z',
+  back: 'M15 5l-7 7 7 7',
+  next: 'M9 5l7 7-7 7',
   person: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0',
 }
 export function Icon({ name, filled }) {

@@ -40,7 +40,7 @@ export default function Shop() {
           </select>
         </label>
       </div>
-      <details className="filters" open={window.innerWidth > 860 || undefined}>
+      <details className="filters" open={window.innerWidth > 900 || undefined}>
         <summary>Filters{active > 0 && ` (${active})`}</summary>
         <div className="filter-body">
           <label className="field">Department
@@ -61,7 +61,7 @@ export default function Shop() {
               <label key={text} className="check"><input type="radio" name="price" checked={filters.min === min && filters.max === max} onChange={() => set({ min, max })} />{text}</label>
             ))}
           </fieldset>
-          {sizes.data?.length > 0 && (
+          {filters.category && sizes.data?.length > 0 && (
             <fieldset>
               <legend>Size or option</legend>
               <div className="chips">
@@ -81,7 +81,7 @@ export default function Shop() {
             : (
               <>
                 <p className="muted" role="status">{d.total} {d.total === 1 ? 'product' : 'products'}</p>
-                <div className="grid three-up">{d.items.map((p) => <ProductCard key={p.id} product={p} />)}</div>
+                <div className="grid">{d.items.map((p) => <ProductCard key={p.id} product={p} />)}</div>
                 {d.pages > 1 && (
                   <nav className="pages" aria-label="Pages">
                     <button className="btn ghost" disabled={d.page <= 1} onClick={() => goTo(d.page - 1)}>Previous</button>

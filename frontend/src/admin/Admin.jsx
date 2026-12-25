@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router'
+import { ThemeButton } from '../components/Theme.jsx'
 import { Empty } from '../components/ui.jsx'
 import { SITE } from '../site.js'
 import { useStore } from '../store.jsx'
@@ -27,6 +28,7 @@ export default function Admin() {
         <p className="logo">{SITE.name}</p>
         {LINKS.map(([path, text]) => <NavLink key={path} end={!path} to={`/admin${path && `/${path}`}`}>{text}</NavLink>)}
         <Link to="/">View website</Link>
+        <ThemeButton />
       </nav>
       <main id="main">
         <Routes>

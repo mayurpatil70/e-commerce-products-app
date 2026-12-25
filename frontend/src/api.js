@@ -1,5 +1,5 @@
 const BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '')
-const TOKEN_KEY = 'haatway-token'
+const TOKEN_KEY = 'mizaat-token'
 
 export const storage = {
   get(key, fallback) {
@@ -33,7 +33,13 @@ export const session = {
   },
 }
 
+// Without VITE_API_URL the API must be on this same address. If nothing there answers like an API,
+// it is not hosted yet, and the demo shop takes over. A real API that is down never triggers this.
+let demo = false
+const fromDemo = async (...call) => (await import('./demo.js')).answer(...call)
+
 async function request(method, path, body) {
+  if (demo) return fromDemo(method, path, body)
   const isPicture = body instanceof Blob
   const headers = {}
   if (token) headers.Authorization = `Bearer ${token}`
@@ -48,6 +54,11 @@ async function request(method, path, body) {
   } catch {
     throw new Error('Could not reach the server. Check your connection and try again.')
   }
+  const isJson = response.headers.get('content-type')?.includes('json')
+  if (!BASE && !isJson && [200, 404, 405].includes(response.status)) {
+    demo = true
+    return fromDemo(method, path, body)
+  }
   const data = await response.json().catch(() => null)
   if (!response.ok) {
     if (response.status === 401 && token) {
@@ -58,8 +69,7 @@ async function request(method, path, body) {
     error.status = response.status
     throw error
   }
-  // A web page instead of data means VITE_API_URL is not set, so the website is talking to itself.
-  if (data === null) throw new Error('The shop server is not connected yet. Please try again later.')
+  if (data === null) throw new Error('The shop server gave an answer we could not read. Check that VITE_API_URL is the address of the API.')
   return data
 }
 

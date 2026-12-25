@@ -11,10 +11,10 @@
     <relativePath/>
   </parent>
 
-  <groupId>in.haatway</groupId>
-  <artifactId>haatway-api</artifactId>
+  <groupId>in.mizaat</groupId>
+  <artifactId>mizaat-api</artifactId>
   <version>1.0.0</version>
-  <name>haatway-api</name>
+  <name>mizaat-api</name>
   <description>Shop and tour packages API</description>
 
   <properties>
@@ -42,7 +42,7 @@
   </dependencies>
 
   <build>
-    <finalName>haatway-api</finalName>
+    <finalName>mizaat-api</finalName>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

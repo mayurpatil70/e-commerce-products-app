@@ -1,0 +1,22 @@
+{
+  "name": "Mizaat: shop and tours",
+  "short_name": "Mizaat",
+  "description": "Ethnic wear, home, gadgets and travel gear, plus tour packages across India.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#eef0f8",
+  "theme_color": "#eef0f8",
+  "categories": ["shopping", "travel"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Offers", "url": "/offers" },
+    { "name": "Track your order", "url": "/track" },
+    { "name": "Tour packages", "url": "/tours" }
+  ]
+}

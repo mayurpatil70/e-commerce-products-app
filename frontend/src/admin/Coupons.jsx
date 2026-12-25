@@ -5,7 +5,7 @@ import { day, rupees } from '../format.js'
 import { useStore } from '../store.jsx'
 import { ConfirmButton, Table, toNumber } from './parts.jsx'
 
-const BLANK = { code: '', kind: 'PERCENT', value: '', minOrder: 0, maxDiscount: '', usageLimit: '', oncePerCustomer: true, active: true, expiresOn: '', isNew: true }
+const BLANK = { code: '', kind: 'PERCENT', value: '', minOrder: 0, maxDiscount: '', usageLimit: '', oncePerCustomer: true, active: true, showOnSite: true, expiresOn: '', isNew: true }
 
 export default function Coupons() {
   const { notify } = useStore()
@@ -19,7 +19,7 @@ export default function Coupons() {
       await api.put('/admin/coupons', {
         code: form.code, kind: form.kind, value: toNumber(form.value), minOrder: toNumber(form.minOrder),
         maxDiscount: form.kind === 'PERCENT' ? toNumber(form.maxDiscount ?? '') : null, usageLimit: toNumber(form.usageLimit ?? ''),
-        oncePerCustomer: form.oncePerCustomer, active: form.active, expiresOn: form.expiresOn || null,
+        oncePerCustomer: form.oncePerCustomer, active: form.active, showOnSite: form.showOnSite, expiresOn: form.expiresOn || null,
       })
       setForm(null)
       notify('Coupon saved')
@@ -49,6 +49,7 @@ export default function Coupons() {
           </div>
           <label className="check"><input type="checkbox" checked={form.oncePerCustomer} onChange={(e) => setForm({ ...form, oncePerCustomer: e.target.checked })} />Each customer can use it once</label>
           <label className="check"><input type="checkbox" checked={form.active} onChange={(e) => setForm({ ...form, active: e.target.checked })} />Coupon is on</label>
+          <label className="check"><input type="checkbox" checked={form.showOnSite} onChange={(e) => setForm({ ...form, showOnSite: e.target.checked })} />Show on the Offers page</label>
           <div className="row"><button className="btn" disabled={busy}>Save coupon</button><button type="button" className="btn ghost" onClick={() => setForm(null)}>Close</button></div>
         </form>
       )}
@@ -58,7 +59,7 @@ export default function Coupons() {
           <Table head={['Code', 'Discount', 'Minimum order', 'Used', 'Last day', '']}>
             {list.map((c) => (
               <tr key={c.code}>
-                <td><b>{c.code}</b> {!c.active && <span className="badge">Off</span>}</td>
+                <td><b>{c.code}</b> {!c.active && <span className="badge">Off</span>} {!c.showOnSite && <span className="badge">Private</span>}</td>
                 <td>{c.kind === 'PERCENT' ? `${c.value}%${c.maxDiscount ? `, up to ${rupees(c.maxDiscount)}` : ''}` : rupees(c.value)}</td>
                 <td>{rupees(c.minOrder)}</td><td>{c.usedCount}{c.usageLimit && ` of ${c.usageLimit}`}</td><td>{c.expiresOn ? day(c.expiresOn) : 'No end date'}</td>
                 <td><div className="row"><button className="link" onClick={() => setForm(c)}>Edit</button><ConfirmButton question="Delete?" onConfirm={() => remove(c.code)}>Delete</ConfirmButton></div></td>

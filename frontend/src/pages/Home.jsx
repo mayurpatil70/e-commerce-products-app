@@ -9,15 +9,17 @@ import { useStore } from '../store.jsx'
 export default function Home() {
   const { config } = useStore()
   const products = useLoad('home', () => api.get('/products?inStock=true'))
+  const small = useLoad('small', () => api.get('/products?max=999&inStock=true&sort=popular'))
   const tours = useLoad('home', () => api.get('/tours'))
   useEffect(() => {
     document.title = `${SITE.name}: shop and tour packages`
   }, [])
   return (
     <>
+      <div className="wrap hero-wrap">
       <section className="hero">
         <div className="hero-text">
-          <h1><span>Shop the haat.</span> <span>Travel the country.</span></h1>
+          <h1><span>Shop the bazaar.</span> <span>Travel the country.</span></h1>
           <p>Kurtas, diyas and trolley bags on one side. Houseboats, forts and snow on the other. One cart, one account.</p>
           <div className="row">
             <Link className="btn" to="/shop">Shop now</Link>
@@ -26,6 +28,10 @@ export default function Home() {
         </div>
         <img className="lorry" src="/art/lorry.svg" alt="A painted Indian goods lorry loaded with a suitcase, a parcel and a backpack" width="900" height="560" />
       </section>
+      <nav className="shortcuts" aria-label="Popular pages">
+        {[['/offers', 'Offers', 'Coupons and the biggest discounts'], ['/gift-finder', 'Gift finder', 'Ideas by person and budget'], ['/travel-guide', 'When to go where', 'Pick a month, get a place'], ['/size-guide', 'Size guide', 'Inches or centimetres']].map(([to, title, text]) => <Link key={to} to={to} className="tile"><b>{title}</b><span>{text}</span></Link>)}
+      </nav>
+      </div>
 
       <section className="wrap">
         <h2>What is it for?</h2>
@@ -41,17 +47,20 @@ export default function Home() {
 
       <section className="wrap">
         <div className="head"><h2>New in</h2><Link to="/shop">See all products</Link></div>
-        <Loaded from={products}>{(d) => <div className="grid">{d.items.slice(0, 8).map((p) => <ProductCard key={p.id} product={p} />)}</div>}</Loaded>
+        <Loaded from={products}>{(d) => <div className="grid">{d.items.slice(0, 10).map((p) => <ProductCard key={p.id} product={p} />)}</div>}</Loaded>
       </section>
 
-      <section className="tour-band">
-        <div className="wrap">
+      <section className="wrap">
           <div className="head"><h2>Leaving soon</h2><Link to="/tours">See all tours</Link></div>
           <Loaded from={tours}>
             {(list) => <div className="tour-feature">{list.slice(0, 3).map((t, i) => <TourCard key={t.id} tour={t} big={i === 0} />)}</div>}
           </Loaded>
           <p className="plan">Want your own dates and your own people? <Link to="/plan-a-trip">Plan a private trip</Link></p>
-        </div>
+      </section>
+
+      <section className="wrap">
+        <div className="head"><h2>Under ₹1,000</h2><Link to="/shop?max=999">See all under ₹1,000</Link></div>
+        <Loaded from={small}>{(d) => <div className="grid">{d.items.slice(0, 5).map((p) => <ProductCard key={p.id} product={p} />)}</div>}</Loaded>
       </section>
 
       <section className="wrap facts">

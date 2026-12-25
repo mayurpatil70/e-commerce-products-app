@@ -102,6 +102,9 @@ CREATE TABLE IF NOT EXISTS coupons (
   expires_on   DATE
 );
 
+-- Added later, so it is written to also upgrade shops that already exist.
+ALTER TABLE coupons ADD COLUMN IF NOT EXISTS show_on_site BOOLEAN NOT NULL DEFAULT FALSE;
+
 CREATE TABLE IF NOT EXISTS orders (
   id             BIGSERIAL PRIMARY KEY,
   order_no       VARCHAR(24) NOT NULL UNIQUE,

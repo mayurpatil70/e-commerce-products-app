@@ -3,8 +3,19 @@ import { Route, Routes } from 'react-router'
 import { AdminOnly, SignedIn } from './components/Guards.jsx'
 import Layout from './components/Layout.jsx'
 import { Empty } from './components/ui.jsx'
+import About from './pages/About.jsx'
 import Account, { Addresses, Bookings, Orders, Profile } from './pages/Account.jsx'
 import { ForgotPassword, Login, Register, ResetPassword } from './pages/Auth.jsx'
+import Bestsellers from './pages/Bestsellers.jsx'
+import Browse from './pages/Browse.jsx'
+import BulkOrders from './pages/BulkOrders.jsx'
+import CareGuide from './pages/CareGuide.jsx'
+import Compare from './pages/Compare.jsx'
+import GiftFinder from './pages/GiftFinder.jsx'
+import Help from './pages/Help.jsx'
+import Offers from './pages/Offers.jsx'
+import SizeGuide from './pages/SizeGuide.jsx'
+import TravelGuide from './pages/TravelGuide.jsx'
 import BookTour from './pages/BookTour.jsx'
 import Booking from './pages/Booking.jsx'
 import Cart from './pages/Cart.jsx'
@@ -33,6 +44,17 @@ export default function App() {
           <Route path="shop" element={<Shop />} />
           <Route path="product/:slug" element={<Product />} />
           <Route path="cart" element={<Cart />} />
+          <Route path="about" element={<About />} />
+          <Route path="bestsellers" element={<Bestsellers />} />
+          <Route path="browse" element={<Browse />} />
+          <Route path="bulk-orders" element={<BulkOrders />} />
+          <Route path="care-guide" element={<CareGuide />} />
+          <Route path="compare" element={<Compare />} />
+          <Route path="gift-finder" element={<GiftFinder />} />
+          <Route path="help" element={<Help />} />
+          <Route path="offers" element={<Offers />} />
+          <Route path="size-guide" element={<SizeGuide />} />
+          <Route path="travel-guide" element={<TravelGuide />} />
           <Route path="tours" element={<Tours />} />
           <Route path="tours/:slug" element={<Tour />} />
           <Route path="plan-a-trip" element={<PlanTrip />} />

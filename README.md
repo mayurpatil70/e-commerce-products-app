@@ -1,4 +1,4 @@
-# Haatway: shop and tour packages
+# Mizaat: shop and tour packages
 
 React website, Java Spring Boot API, Neon PostgreSQL database.
 
@@ -28,7 +28,7 @@ Open http://localhost:5173. The admin panel is at http://localhost:5173/admin.
 
 ## Before real customers use it
 
-- [ ] Put your business name, phone, WhatsApp, email, address and social links in `frontend/src/site.js`. If you change the name, also change it in `frontend/index.html` and in `Title` in `frontend/src/components/ui.jsx`.
+- [ ] Put your business name, phone, WhatsApp, email, address and social links in `frontend/src/site.js`. If you change the name, also change it in `frontend/index.html` and `frontend/public/manifest.json`.
 - [ ] Replace the sample products, prices, tours and departure dates from the admin panel. The pictures are drawings, so upload your own photos.
 - [ ] Rewrite the policies in `frontend/src/pages/Policy.jsx` to match how you work, and have them checked.
 - [ ] Turn on online payment (below), and make one test payment and one refund.
@@ -51,10 +51,18 @@ Refunds are sent from the Razorpay dashboard. The admin panel shows which ones a
 
 **Two servers.** Host `frontend` on Vercel with `VITE_API_URL` set to the API address, and host the API elsewhere with `ALLOWED_ORIGINS` set to the website address. Vercel cannot run Spring Boot directly.
 
+**Your own domain.** Add `mizaat.in` in your host's domain settings and follow its DNS steps. With two servers, set `ALLOWED_ORIGINS` to `https://mizaat.in,https://www.mizaat.in`.
+
+**Demo shop.** Until the website can reach an API, it shows the sample products from `frontend/src/demo-data.json` with a note that orders are not open. Once `VITE_API_URL` is set, or the website and API share one address, the real shop is used and demo mode never appears.
+
+## Phone app
+
+The website installs like an app. On Android or a computer, use **Browse > Install app**. On an iPhone, open it in Safari and choose **Share > Add to Home Screen**. This is a web app, not an App Store or Play Store listing.
+
 ## What is inside
 
 ```
-backend/src/main/java/in/haatway
+backend/src/main/java/in/mizaat
   auth      accounts, sign-in, passwords
   catalog   products, search, reviews, wishlist
   order     cart prices, orders, returns, Razorpay
@@ -77,4 +85,4 @@ frontend/src
 - An unpaid online order gives its stock back after 30 minutes. The API asks Razorpay first, in case the customer did pay.
 - Uploaded pictures are kept in the database. That is simple and fine for a small shop. For thousands of photos, move them to a storage service.
 - The app sends no email or SMS. A customer who forgets their password contacts you, and you create a one-time link in **Customers**.
-- Sample coupons: `NAMASTE10` and `SHAADI500`. Change or delete them in **Coupons**.
+- Sample coupons: `NAMASTE10` and `SHAADI500`. Change or delete them in **Coupons**. Only coupons marked "Show on the Offers page" are public.
