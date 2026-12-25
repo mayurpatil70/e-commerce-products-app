@@ -36,7 +36,7 @@ export default function Home() {
       <section className="hero">
         <Panel main to="/shop?category=women&q=saree" photo="1617627143750-d86bc21e42bb" alt="Woman in a red and orange silk saree with gold jewellery" ratio={0.95} sizes="(max-width: 900px) 100vw, 60vw" title="Sarees for every function" text="Silk, cotton and linen, from daily wear to weddings." action="Shop sarees" />
         <div className="hero-side">
-          <Panel to="/shop?category=women&q=kurta" photo="1741847639057-b51a25d42892" alt="Woman in a pink block print kurta set" ratio={0.8} sizes="(max-width: 900px) 50vw, 40vw" title="Kurta sets" text="Cotton prints for work and home." action="Shop kurtas" />
+          <Panel to="/shop?category=women&q=kurta" photo="1741847639057-b51a25d42892?crop=top" alt="Woman in a pink block print kurta set" ratio={0.8} sizes="(max-width: 900px) 50vw, 40vw" title="Kurta sets" text="Cotton prints for work and home." action="Shop kurtas" />
           <Panel to="/shop?category=jewellery-footwear" photo="1601121141461-9d6647bca1ed" alt="Gold-tone temple necklace with red stones" ratio={0.8} sizes="(max-width: 900px) 50vw, 40vw" title="Jewellery and juttis" text="Pieces to finish the outfit." action="Shop now" />
         </div>
       </section>
