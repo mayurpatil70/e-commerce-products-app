@@ -33,26 +33,27 @@
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --page-bg: #121212;
-  --ink: #f2f2f2;
-  --soft: #adadad;
-  --line: #333;
-  --fill: #1d1d1d;
-  --card: #1a1a1a;
-  --field: #1a1a1a;
-  --field-line: #6a6a6a;
-  --strong: #f2f2f2;
-  --on-strong: #141414;
-  --strong-hover: #d4d4d4;
-  --sale: #f0929d;
+  --page-bg: #000;
+  --ink: #fff;
+  --soft: #b0b0b0;
+  --line: #2c2c2c;
+  --fill: #111;
+  --card: #0c0c0c;
+  --field: #0c0c0c;
+  --field-line: #707070;
+  --strong: #fff;
+  --on-strong: #000;
+  --strong-hover: #d9d9d9;
+  --sale: #ff8f86;
   --good: #7fd0a5;
-  --bad: #f59aa4;
-  --note: #3a2f15;
-  --yes: #1a3427;
-  --no: #42202a;
-  --glow: rgb(224 120 104 / .24);
-  --glow-hover: rgb(224 120 104 / .42);
+  --bad: #ff9a92;
+  --note: #2b2514;
+  --yes: #12281d;
+  --no: #331614;
+  --glow: rgb(255 255 255 / .17);
+  --glow-hover: rgb(255 255 255 / .32);
 }
+[data-theme='dark'] :is(.strip, footer) { background: #000; border-block: 1px solid var(--line); }
 
 /* ---------- Basics ---------- */
 *, *::before, *::after { box-sizing: border-box; }
@@ -203,7 +204,7 @@ label.option { cursor: pointer; }
 
 /* Cards sit on a soft pool of light that brightens when you point at them. */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: 2.5rem 1.4rem; }
-.tour-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 2.5rem 1.6rem; }
+.tour-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 1.6rem; }
 .card, .tour { position: relative; display: grid; align-content: start; background: var(--card); border-radius: 4px; box-shadow: 0 0 0 1px var(--line), 0 26px 38px -26px var(--glow); transition: box-shadow .3s; }
 .card:hover, .tour:hover { box-shadow: 0 0 0 1px var(--line), 0 30px 46px -20px var(--glow-hover); }
 .card { gap: .25rem; padding-bottom: 1rem; }
@@ -390,6 +391,7 @@ footer { background: #1a1a1a; color: #fff; margin-top: 2rem; }
   .filters summary::-webkit-details-marker { display: none; }
 }
 @media (max-width: 1180px) {
+  .tour-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .foot { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .foot section:first-child { grid-column: 1 / -1; }
   .tour-search { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -446,6 +448,9 @@ footer { background: #1a1a1a; color: #fff; margin-top: 2rem; }
   .admin > nav a { white-space: nowrap; border-left: 0; border-bottom: 2px solid transparent; padding: .8rem .7rem; background: none !important; }
   .admin > nav .round { margin: 0; }
   .admin > main { padding: 1.25rem 1rem; }
+}
+@media (max-width: 640px) {
+  .tour-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 480px) {
   .tour-search { gap: .8rem; padding: 1rem; }
