@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link } from 'react-router'
+import { api } from '../api.js'
 import { label } from '../format.js'
 import { SITE } from '../site.js'
 
@@ -21,7 +22,10 @@ export function useLoad(key, load) {
       current = false
     }
   }, [key, turn])
-  const reload = useCallback(() => setTurn((n) => n + 1), [])
+  const reload = useCallback(() => {
+    api.forget()
+    setTurn((n) => n + 1)
+  }, [])
   const fresh = state.key === key
   return { data: fresh ? state.data : null, error: fresh ? state.error : null, stale: state.data, reload }
 }

@@ -64,7 +64,7 @@ export function PlanTrip() {
         subject={state?.subject || ''}
         message=""
         subjectLabel="Where do you want to go?"
-        messageLabel="What would make this trip perfect?"
+        messageLabel="Tell us about the trip"
         button="Ask for a plan"
         compose={(m) => `Private trip. Month: ${trip.month || 'not fixed'}. People: ${trip.people}.\n${m}`}
         extra={(

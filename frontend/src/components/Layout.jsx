@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Suspense, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router'
 import { api } from '../api.js'
 import { rupees } from '../format.js'
@@ -25,7 +25,7 @@ function Search() {
       }}
     >
       <Icon name="search" />
-      <input name="q" type="search" enterKeyHint="search" defaultValue={current} placeholder="Search kurtas, attar, trolley bags" aria-label="Search products" maxLength={80} />
+      <input name="q" type="search" enterKeyHint="search" defaultValue={current} placeholder="Search sarees, kurtas, home and more" aria-label="Search products" maxLength={80} />
     </form>
   )
 }
@@ -63,13 +63,12 @@ const TABS = [
   { to: '/account', icon: 'person', text: 'Account', match: (p) => /^\/(account|login|register|wishlist)/.test(p) },
 ]
 
-/** The floating bar at the bottom of phone screens. The glass lens slides to the open tab. */
+/** The bar at the bottom of phone screens. */
 function TabBar({ cartCount }) {
   const { pathname } = useLocation()
   const index = TABS.findIndex((t) => t.match(pathname))
   return (
-    <nav className="tabbar" aria-label="Main" style={{ '--i': Math.max(index, 0) }}>
-      {index >= 0 && <span className="lens" aria-hidden="true" />}
+    <nav className="tabbar" aria-label="Main">
       {TABS.map((t, i) => (
         <Link key={t.to} to={t.to} aria-current={i === index ? 'page' : undefined}>
           <Icon name={t.icon} />
@@ -85,9 +84,6 @@ export default function Layout() {
   const { user, cartCount, categories, config, toast } = useStore()
   const { pathname } = useLocation()
   const navigate = useNavigate()
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
   // An installed app has no browser back button, so inner pages show one.
   const inner = !TABS.some((t) => t.to === pathname)
   const goBack = () => (window.history.state?.idx > 0 ? navigate(-1) : navigate('/'))
@@ -96,7 +92,7 @@ export default function Layout() {
     <>
       <a className="skip" href="#main">Skip to content</a>
       <p className="strip">{config.demo ? 'Demo shop. Orders are not open yet.' : `Free delivery above ${rupees(config.freeShippingAbove)}. Cash on delivery.`}</p>
-      <header className="top glass">
+      <header className="top">
         <div className="top-row">
           {inner && <button type="button" className="round back" aria-label="Back" onClick={goBack}><Icon name="back" /></button>}
           <Link className="logo" to="/">{SITE.name}</Link>
@@ -116,7 +112,7 @@ export default function Layout() {
           {categories.map((c) => <Link key={c.id} to={`/shop?category=${c.slug}`}>{c.name}</Link>)}
         </nav>
       </header>
-      <main id="main"><Outlet /></main>
+      <main id="main"><Suspense fallback={<p className="loading tall" role="status">Loading</p>}><Outlet /></Suspense></main>
       <footer>
         <div className="foot">
           <section>
@@ -135,7 +131,7 @@ export default function Layout() {
           <section>
             <h2>Travel</h2>
             <Link to="/tours">Tour packages</Link>
-            <Link to="/travel-guide">When to go where</Link>
+            <Link to="/travel-guide">Best time to visit</Link>
             <Link to="/plan-a-trip">Plan a private trip</Link>
             <Link to="/policies/tours">Tour cancellation</Link>
           </section>
@@ -163,7 +159,7 @@ export default function Layout() {
         </div>
       </footer>
       <TabBar cartCount={cartCount} />
-      <div className="toast-area" aria-live="polite">{toast && <p key={toast.id} className={`toast glass ${toast.bad ? 'bad' : ''}`}>{toast.text}</p>}</div>
+      <div className="toast-area" aria-live="polite">{toast && <p key={toast.id} className={`toast ${toast.bad ? 'bad' : ''}`}>{toast.text}</p>}</div>
     </>
   )
 }

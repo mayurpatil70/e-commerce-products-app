@@ -11,7 +11,7 @@ function Group({ title, rows }) {
     <section>
       <h2>{title}</h2>
       <ul className="inset">
-        {rows.map(([to, text, image]) => <li key={to}><Link to={to}>{image && <img src={picture(image)} alt="" width="44" height="55" />}<span>{text}</span><Icon name="next" /></Link></li>)}
+        {rows.map(([to, text, image]) => <li key={to}><Link to={to}>{image && <img src={picture(image)} alt="" width="44" height="55" loading="lazy" />}<span>{text}</span><Icon name="next" /></Link></li>)}
       </ul>
     </section>
   )
@@ -24,10 +24,10 @@ export default function Browse() {
     <div className="wrap">
       <Title>Browse</Title>
       <div className="browse">
-        <Group title="Departments" rows={[['/shop', 'All products', '/art/cubes.svg'], ...categories.map((c) => [`/shop?category=${c.slug}`, c.name, c.imageUrl])]} />
-        <Group title="Occasions" rows={MOMENTS.map((m) => [`/shop?moment=${m.id}`, m.label, `/art/${m.art}.svg`])} />
-        <Group title="Good places to start" rows={[['/offers', 'Offers'], ['/bestsellers', 'Bestsellers'], ['/gift-finder', 'Gift finder'], ['/compare', 'Compare products'], ['/bulk-orders', 'Bulk orders']]} />
-        <Group title="Travel" rows={[['/tours', 'Tour packages'], ['/travel-guide', 'When to go where'], ['/plan-a-trip', 'Plan a private trip']]} />
+        <Group title="Departments" rows={[['/shop', 'All products', categories[0]?.imageUrl], ...categories.map((c) => [`/shop?category=${c.slug}`, c.name, c.imageUrl])]} />
+        <Group title="Occasions" rows={MOMENTS.map((m) => [`/shop?moment=${m.id}`, m.label, m.photo])} />
+        <Group title="Discover" rows={[['/offers', 'Offers'], ['/bestsellers', 'Bestsellers'], ['/gift-finder', 'Gift finder'], ['/compare', 'Compare products'], ['/bulk-orders', 'Bulk orders']]} />
+        <Group title="Travel" rows={[['/tours', 'Tour packages'], ['/travel-guide', 'Best time to visit'], ['/plan-a-trip', 'Plan a private trip']]} />
         <Group title="Help" rows={[['/help', 'Help centre'], ['/track', 'Track your order'], ['/size-guide', 'Size guide'], ['/care-guide', 'Care guide'], ['/contact', 'Contact us'], ['/about', 'About us']]} />
         <section>
           <h2>Appearance</h2>

@@ -34,7 +34,7 @@ export default function SizeGuide() {
         <h2>How to measure</h2>
         {kind === 'Bangles' ? <p>Take a bangle that slides on comfortably and measure straight across the inside, from edge to edge.</p>
           : kind === 'Juttis' ? <p>Stand on a sheet of paper, mark your heel and longest toe, and measure between the marks. Measure in the evening, when feet are largest.</p>
-            : <p>Keep the tape level and loose enough for one finger. Measure over light clothes. If you fall between two sizes, take the larger one for a kurta you will wear all day.</p>}
+            : <p>Keep the tape level and loose enough for one finger. Measure over light clothes. If you are between two sizes, choose the larger one.</p>}
       </section>
     </SidePanel>
   )

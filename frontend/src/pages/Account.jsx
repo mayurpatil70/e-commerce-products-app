@@ -12,7 +12,7 @@ export default function Account() {
   const navigate = useNavigate()
   return (
     <div className="wrap">
-      <Title>{`Namaste, ${user.name.split(' ')[0]}`}</Title>
+      <Title>{`Hello, ${user.name.split(' ')[0]}`}</Title>
       <nav className="tabs" aria-label="Account">
         <NavLink to="/account/orders">Orders</NavLink>
         <NavLink to="/account/bookings">Tour bookings</NavLink>

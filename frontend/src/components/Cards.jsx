@@ -1,7 +1,7 @@
 import { Link, useLocation, useNavigate } from 'react-router'
-import { picture } from '../api.js'
 import { day, nights, off, rupees } from '../format.js'
 import { useStore } from '../store.jsx'
+import Photo from './Photo.jsx'
 import { Icon, Stars } from './ui.jsx'
 
 export function Price({ item, note }) {
@@ -34,7 +34,7 @@ export function ProductCard({ product }) {
   return (
     <article className="card">
       <div className="card-pic">
-        <img src={picture(product.imageUrl)} alt="" loading="lazy" width="600" height="750" />
+        <Photo src={product.imageUrl} ratio={1.25} sizes="(max-width: 640px) 48vw, (max-width: 1200px) 30vw, 280px" max={960} />
         <WishButton product={product} />
         {!product.inStock && <span className="sold">Sold out</span>}
       </div>
@@ -45,10 +45,10 @@ export function ProductCard({ product }) {
   )
 }
 
-export function TourCard({ tour, big }) {
+export function TourCard({ tour }) {
   return (
-    <article className={`tour ${big ? 'big' : ''}`}>
-      <img src={picture(tour.imageUrl)} alt="" loading="lazy" width="1000" height="700" />
+    <article className="tour">
+      <Photo src={tour.imageUrl} ratio={0.72} sizes="(max-width: 700px) 100vw, (max-width: 1200px) 50vw, 460px" max={1440} />
       <div>
         <h3><Link to={`/tours/${tour.slug}`}>{tour.title}</Link></h3>
         <p>{nights(tour.days)} from {tour.startCity}</p>

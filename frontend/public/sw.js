@@ -1,6 +1,6 @@
 // Pages always come from the network first, so customers get new versions at once.
 // Prices, stock and accounts (/api) are never stored.
-const CACHE = 'mizaat-1'
+const CACHE = 'mizaat-2'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.add('/')).then(() => self.skipWaiting()))

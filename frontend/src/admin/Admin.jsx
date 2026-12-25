@@ -1,5 +1,4 @@
-import { useEffect } from 'react'
-import { Link, NavLink, Route, Routes, useLocation } from 'react-router'
+import { Link, NavLink, Route, Routes } from 'react-router'
 import { ThemeButton } from '../components/Theme.jsx'
 import { Empty } from '../components/ui.jsx'
 import { SITE } from '../site.js'
@@ -18,10 +17,6 @@ const LINKS = [['', 'Today'], ['orders', 'Orders'], ['returns', 'Returns'], ['bo
 
 export default function Admin() {
   const { toast } = useStore()
-  const { pathname } = useLocation()
-  useEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname])
   return (
     <div className="admin">
       <nav aria-label="Admin">

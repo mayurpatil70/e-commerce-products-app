@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
-import { api, picture } from '../api.js'
+import { api, photo } from '../api.js'
+import Photo from '../components/Photo.jsx'
 import { Price, ProductCard, WishButton } from '../components/Cards.jsx'
 import { Field, Loaded, Problem, Qty, Stars, Title, useAction, useLoad } from '../components/ui.jsx'
 import { lines, rupees, when } from '../format.js'
@@ -40,10 +41,10 @@ function Detail({ p, reload }) {
       <p className="crumbs"><Link to="/shop">Shop</Link> / <Link to={`/shop?category=${p.categorySlug}`}>{p.categoryName}</Link></p>
       <div className="product">
         <div className="gallery">
-          <img className="main-pic" src={picture(pictures[shown])} alt={p.name} width="600" height="750" />
+          <Photo key={shown} className="main-pic" src={pictures[shown]} alt={p.name} ratio={1.25} sizes="(max-width: 900px) 100vw, 45vw" max={1440} eager />
           {pictures.length > 1 && (
             <div className="thumbs">
-              {pictures.map((url, i) => <button key={url + i} aria-label={`Picture ${i + 1}`} aria-pressed={i === shown} onClick={() => setShown(i)}><img src={picture(url)} alt="" /></button>)}
+              {pictures.map((url, i) => <button key={url + i} aria-label={`Picture ${i + 1}`} aria-pressed={i === shown} onClick={() => setShown(i)}><img src={photo(url, 160, 1.25)} alt="" /></button>)}
             </div>
           )}
         </div>

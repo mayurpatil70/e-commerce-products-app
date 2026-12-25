@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
-import { api, picture } from '../api.js'
+import { api } from '../api.js'
 import { Price } from '../components/Cards.jsx'
+import Photo from '../components/Photo.jsx'
 import { Loaded, Problem, Title, useLoad } from '../components/ui.jsx'
 import { day, lines, nights, rupees } from '../format.js'
 
@@ -18,7 +19,7 @@ function Detail({ t }) {
   return (
     <div className="wrap">
       <p className="crumbs"><Link to="/tours">Tour packages</Link> / {t.destination}</p>
-      <img className="banner" src={picture(t.imageUrl)} alt="" width="1000" height="700" />
+      <Photo className="banner" src={t.imageUrl} ratio={0.42} sizes="100vw" max={1920} eager />
       <div className="split">
         <div>
           <Title>{t.title}</Title>

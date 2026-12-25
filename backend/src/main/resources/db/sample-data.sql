@@ -1,413 +1,365 @@
--- Sample catalogue so the shop is not empty on day one. Replace it from the admin panel.
+-- Sample catalogue so the shop is not empty on day one. Photos are free stock photos from Unsplash.
+-- Replace products and photos with your own from the admin panel before you sell.
 
 INSERT INTO categories (slug, name, image_url, sort_order) VALUES
-  ('womens-ethnic', 'Women''s ethnic', '/art/kurta-rani.svg', 1),
-  ('mens-ethnic', 'Men''s ethnic', '/art/nehru-teal.svg', 2),
-  ('kids', 'Kids', '/art/lehenga-coral.svg', 3),
-  ('jewellery-juttis', 'Jewellery and juttis', '/art/jhumka.svg', 4),
-  ('fragrance', 'Fragrance', '/art/attar.svg', 5),
-  ('home-kitchen', 'Home and kitchen', '/art/mugs.svg', 6),
-  ('gadgets', 'Gadgets', '/art/earbuds.svg', 7),
-  ('travel-gear', 'Travel gear', '/art/trolley.svg', 8);
+  ('women', 'Women', 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb', 1),
+  ('men', 'Men', 'https://images.unsplash.com/photo-1727835523545-70ee992b5763', 2),
+  ('kids', 'Kids', 'https://images.unsplash.com/photo-1735416885799-62d9108b30f1', 3),
+  ('jewellery-footwear', 'Jewellery and footwear', 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed', 4),
+  ('home', 'Home', 'https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b', 5),
+  ('fragrance-care', 'Fragrance and care', 'https://images.unsplash.com/photo-1608571423539-e951b9b3871e', 6),
+  ('bags-accessories', 'Bags and accessories', 'https://images.unsplash.com/photo-1639597784714-4905e95de813', 7);
 
 INSERT INTO products (slug, name, brand, category_id, moment, description, details, mrp, price, image_url, created_at) VALUES
-  ('rani-pink-block-print-kurta-set', 'Rani pink block-print kurta set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'everyday', 'A straight cotton kurta with matching pants and a light dupatta, printed with small booti motifs.', 'Fabric: 100% cotton
-Set: kurta, pants and dupatta
-Fit: regular, calf length
-Care: hand wash cold, dry in shade', 2299, 1499, '/art/kurta-rani.svg', now() - interval '0 hours'),
-  ('teal-block-print-kurta-set', 'Teal block-print kurta set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'everyday', 'Our straight kurta set in a cool teal, made for long office days.', 'Fabric: 100% cotton
-Set: kurta, pants and dupatta
-Fit: regular
-Care: hand wash cold, dry in shade', 2299, 1549, '/art/kurta-teal.svg', now() - interval '23 hours'),
-  ('indigo-flared-anarkali', 'Indigo flared Anarkali', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'wedding', 'A floor-sweeping Anarkali with a gold-tone border that moves well on the dance floor.', 'Fabric: georgette with cotton lining
+  ('kanjivaram-style-silk-saree-in-red-and-orange', 'Kanjivaram-style silk saree in red and orange', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.', 'Fabric: art silk with zari-look weave
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean only', 12999, 8999, 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb', now() - interval '0 hours'),
+  ('embroidered-bridal-lehenga-set', 'Embroidered bridal lehenga set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.', 'Fabric: velvet and art silk
+Set: lehenga, blouse, two dupattas
+Work: thread, sequin and stone
+Care: dry clean only', 34999, 24999, 'https://images.unsplash.com/photo-1746372283841-dbb3838f9935', now() - interval '7 hours'),
+  ('white-gota-sharara-set-with-net-dupatta', 'White gota sharara set with net dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Tiered sharara and short kurta in soft white, finished with a gold-edged net dupatta.', 'Fabric: georgette, net dupatta
+Set: kurta, sharara, dupatta
+Fit: relaxed
+Care: dry clean only', 6499, 4499, 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b', now() - interval '14 hours'),
+  ('marigold-lehenga-with-peach-dupatta', 'Marigold lehenga with peach dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.', 'Fabric: georgette, satin blouse
+Set: lehenga, blouse, dupatta
+Fit: high waist, full flare
+Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1574847872646-abff244bbd87', now() - interval '21 hours'),
+  ('purple-silk-saree-with-gold-border', 'Purple silk saree with gold border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.', 'Fabric: art silk
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1610030469983-98e550d6193c', now() - interval '28 hours'),
+  ('navy-jamdani-style-saree', 'Navy Jamdani-style saree', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.', 'Fabric: cotton silk
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean only', 6999, 4799, 'https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e', now() - interval '35 hours'),
+  ('teal-cotton-saree-with-yellow-pallu', 'Teal cotton saree with yellow pallu', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Handloom-style cotton that softens with every wash. Easy to drape for work.', 'Fabric: 100% cotton
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: hand wash cold, dry in shade', 2999, 1999, 'https://images.unsplash.com/photo-1693023656257-87c142566ad3', now() - interval '41 hours'),
+  ('charcoal-linen-saree-with-pink-border', 'Charcoal linen saree with pink border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Sheer linen-cotton saree in charcoal with a narrow pink border.', 'Fabric: linen cotton blend
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: hand wash cold, dry in shade', 3499, 2299, 'https://images.unsplash.com/photo-1758119461027-44f323ed6b4c', now() - interval '46 hours'),
+  ('printed-satin-saree-in-indigo-and-rust', 'Printed satin saree in indigo and rust', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'All-over printed saree with a fluid fall and a plain navy border.', 'Fabric: satin georgette
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean recommended', 2499, 1599, 'https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb', now() - interval '50 hours'),
+  ('cream-paisley-saree-with-green-border', 'Cream paisley saree with green border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Cream saree with small paisley prints and a patterned green and purple border.', 'Fabric: cotton silk
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean recommended', 2799, 1799, 'https://images.unsplash.com/photo-1739429942851-9083ee185d3d', now() - interval '53 hours'),
+  ('emerald-floor-length-gown', 'Emerald floor-length gown', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Layered emerald gown with an embroidered bodice and full sleeves.', 'Fabric: organza and satin
+Lining: full
+Work: thread and bead
+Care: dry clean only', 11999, 8499, 'https://images.unsplash.com/photo-1619715613791-89d35b51ff81', now() - interval '55 hours'),
+  ('crimson-anarkali-with-dupatta', 'Crimson Anarkali with dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Floor-length crimson Anarkali with gold-tone detailing at the neck and sleeves.', 'Fabric: georgette with lining
 Set: Anarkali and dupatta
 Fit: fitted bodice, full flare
-Care: dry clean only', 4999, 3299, '/art/anarkali-indigo.svg', now() - interval '46 hours'),
-  ('emerald-flared-anarkali', 'Emerald flared Anarkali', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'festive', 'Deep green with a wide gold-tone border. Easy to dress up with jhumkas.', 'Fabric: georgette with cotton lining
-Set: Anarkali and dupatta
-Fit: fitted bodice, full flare
-Care: dry clean only', 4999, 3399, '/art/anarkali-emerald.svg', now() - interval '6 hours'),
-  ('marigold-peplum-sharara-set', 'Marigold peplum sharara set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'festive', 'A short peplum top over a wide sharara, in the yellow every haldi needs.', 'Fabric: chinon with cotton lining
-Set: peplum top, sharara and dupatta
-Fit: relaxed
-Care: dry clean only', 4499, 2999, '/art/sharara-marigold.svg', now() - interval '29 hours'),
-  ('wine-flared-anarkali', 'Wine flared Anarkali', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'wedding', 'A rich wine shade for evening functions.', 'Fabric: georgette with cotton lining
-Set: Anarkali and dupatta
-Fit: fitted bodice, full flare
-Care: dry clean only', 5299, 3599, '/art/anarkali-wine.svg', now() - interval '52 hours'),
-  ('parrot-green-co-ord-set', 'Parrot green co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'everyday', 'A collared shirt and straight pants that work together or apart.', 'Fabric: viscose linen blend
-Set: shirt and pants
-Fit: relaxed
-Care: machine wash gentle', 1999, 1299, '/art/coord-green.svg', now() - interval '12 hours'),
-  ('coral-peplum-sharara-set', 'Coral peplum sharara set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'wedding', 'A short peplum top and wide sharara for mehendi afternoons.', 'Fabric: chinon with cotton lining
-Set: peplum top, sharara and dupatta
-Fit: relaxed
-Care: dry clean only', 4499, 3099, '/art/sharara-coral.svg', now() - interval '35 hours'),
-  ('plum-velvet-farshi-suit', 'Plum velvet farshi suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'wedding', 'A short velvet kurta with a trailing farshi salwar, made for winter weddings.', 'Fabric: velvet with satin lining
-Set: kurta, farshi salwar and dupatta
-Fit: regular
-Care: dry clean only', 6499, 4499, '/art/farshi-plum.svg', now() - interval '58 hours'),
-  ('lilac-co-ord-set', 'Lilac co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'everyday', 'Soft lilac, sharp collar, pockets on both sides.', 'Fabric: viscose linen blend
-Set: shirt and pants
-Fit: relaxed
-Care: machine wash gentle', 1999, 1349, '/art/coord-lilac.svg', now() - interval '18 hours'),
-  ('sky-blue-cotton-kurta-pajama', 'Sky blue cotton kurta pajama', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'festive', 'A breathable long kurta with a plain placket and white pajama.', 'Fabric: 100% cotton
-Set: kurta and pajama
-Fit: regular
-Care: machine wash cold', 1899, 1199, '/art/menkurta-sky.svg', now() - interval '41 hours'),
-  ('rust-co-ord-set', 'Rust co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'travel', 'Does not crease much, so it travels well.', 'Fabric: viscose linen blend
-Set: shirt and pants
-Fit: relaxed
-Care: machine wash gentle', 1999, 1299, '/art/coord-rust.svg', now() - interval '1 hours'),
-  ('peacock-nehru-jacket', 'Peacock Nehru jacket', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'wedding', 'A lined band-collar jacket that dresses up any plain kurta.', 'Fabric: jute cotton blend
-Set: jacket only
+Care: dry clean only', 8999, 5999, 'https://images.unsplash.com/photo-1668371679302-a8ec781e876e', now() - interval '57 hours'),
+  ('ivory-embroidered-sherwani-with-stole', 'Ivory embroidered sherwani with stole', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Ivory sherwani with tonal thread work from collar to hem, with a matching stole.', 'Fabric: art silk with lining
+Set: sherwani and stole
 Fit: tailored
-Care: dry clean only', 2999, 1999, '/art/nehru-teal.svg', now() - interval '24 hours'),
-  ('midnight-velvet-farshi-suit', 'Midnight velvet farshi suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'wedding', 'Midnight blue velvet with a trailing farshi salwar.', 'Fabric: velvet with satin lining
-Set: kurta, farshi salwar and dupatta
-Fit: regular
-Care: dry clean only', 6499, 4699, '/art/farshi-midnight.svg', now() - interval '47 hours'),
-  ('marigold-haldi-kurta', 'Marigold haldi kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'festive', 'A light yellow kurta for haldi mornings and Onam lunches.', 'Fabric: 100% cotton
+Care: dry clean only', 24999, 17999, 'https://images.unsplash.com/photo-1783188223691-8a233ee51cd8', now() - interval '1 hours'),
+  ('white-wedding-sherwani-with-red-stole', 'White wedding sherwani with red stole', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Fully embroidered white sherwani with a red velvet stole. Turban and necklace are not included.', 'Fabric: art silk with lining
+Set: sherwani and stole
+Fit: tailored
+Care: dry clean only', 27999, 19999, 'https://images.unsplash.com/photo-1760080838961-4208536db385', now() - interval '8 hours'),
+  ('navy-achkan-with-white-trousers', 'Navy achkan with white trousers', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Band-collar achkan in a linen look with metal buttons and slim white trousers.', 'Fabric: linen blend
+Set: achkan and trousers
+Fit: tailored
+Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1785613590152-63d713bc94b4', now() - interval '15 hours'),
+  ('pista-mirror-work-kurta', 'Pista mirror-work kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Pale green kurta with allover Lucknowi-style embroidery and small mirrors.', 'Fabric: viscose georgette
 Set: kurta only
 Fit: regular
-Care: machine wash cold', 1599, 999, '/art/menkurta-marigold.svg', now() - interval '7 hours'),
-  ('bottle-green-velvet-farshi-suit', 'Bottle green velvet farshi suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'womens-ethnic'), 'festive', 'Winter velvet in bottle green with gold-tone borders.', 'Fabric: velvet with satin lining
-Set: kurta, farshi salwar and dupatta
+Care: dry clean only', 3999, 2799, 'https://images.unsplash.com/photo-1727835523545-70ee992b5763', now() - interval '22 hours'),
+  ('pink-sequin-work-kurta', 'Pink sequin-work kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Soft pink kurta with sequin work in running vines across the front.', 'Fabric: viscose georgette
+Set: kurta only
 Fit: regular
-Care: dry clean only', 6499, 4599, '/art/farshi-green.svg', now() - interval '30 hours'),
-  ('coral-girls-lehenga-choli', 'Coral girls lehenga choli', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'A soft-lined lehenga that lets her run, spin and sit through a long pooja.', 'Fabric: cotton silk with cotton lining
-Set: lehenga, choli and dupatta
-Fit: elastic waist
-Care: hand wash cold', 2499, 1699, '/art/lehenga-coral.svg', now() - interval '53 hours'),
-  ('maroon-nehru-jacket', 'Maroon Nehru jacket', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'wedding', 'A band-collar jacket for the groom''s side of the family.', 'Fabric: jute cotton blend
-Set: jacket only
-Fit: tailored
-Care: dry clean only', 2999, 2099, '/art/nehru-maroon.svg', now() - interval '13 hours'),
-  ('boys-kurta-and-pajama-in-green', 'Boys kurta and pajama in green', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'An easy pull-on kurta with coconut-shell buttons.', 'Fabric: 100% cotton
-Set: kurta and pajama
+Care: dry clean only', 3999, 2699, 'https://images.unsplash.com/photo-1727835523550-18478cacefa2', now() - interval '29 hours'),
+  ('royal-blue-pathani-suit', 'Royal blue Pathani suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Collared Pathani kurta with tonal embroidery on the placket and matching salwar.', 'Fabric: cotton blend
+Set: kurta and salwar
 Fit: regular
-Care: machine wash cold', 1499, 899, '/art/menkurta-green.svg', now() - interval '36 hours'),
-  ('olive-nehru-jacket', 'Olive Nehru jacket', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'festive', 'Quiet olive that goes with white, cream or black.', 'Fabric: jute cotton blend
-Set: jacket only
-Fit: tailored
-Care: dry clean only', 2799, 1899, '/art/nehru-olive.svg', now() - interval '59 hours'),
-  ('gold-tone-jhumka-earrings', 'Gold-tone jhumka earrings', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'gifting', 'Light bell jhumkas with a pearl fringe.', 'Material: brass alloy, gold-tone finish
-Weight: 18 g for the pair
-Care: keep dry, store in the pouch', 999, 549, '/art/jhumka.svg', now() - interval '19 hours'),
-  ('lavender-cotton-kurta-pajama', 'Lavender cotton kurta pajama', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'wedding', 'A light lavender kurta for day weddings.', 'Fabric: 100% cotton
-Set: kurta and pajama
+Care: machine wash cold', 2999, 1999, 'https://images.unsplash.com/photo-1770359993283-a2c2f386584e', now() - interval '36 hours'),
+  ('black-kurta-with-textured-waistcoat', 'Black kurta with textured waistcoat', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'All-black set with a self-textured waistcoat for evening functions.', 'Fabric: cotton blend
+Set: kurta and waistcoat
+Fit: slim
+Care: dry clean only', 4999, 3499, 'https://images.unsplash.com/photo-1744551358303-46edae8b374b', now() - interval '42 hours'),
+  ('wine-textured-kurta', 'Wine textured kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Knee-length kurta in a woven wine texture with a plain placket.', 'Fabric: 100% cotton
+Set: kurta only
 Fit: regular
-Care: machine wash cold', 1899, 1249, '/art/menkurta-lavender.svg', now() - interval '42 hours'),
-  ('embroidered-juttis-in-rani-pink', 'Embroidered juttis in rani pink', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'wedding', 'Cushioned juttis with thread work across the toe.', 'Upper: embroidered fabric
-Sole: resin with padded insole
-Care: wipe with a dry cloth', 1799, 1199, '/art/juttis.svg', now() - interval '2 hours'),
-  ('mint-cotton-kurta-pajama', 'Mint cotton kurta pajama', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'everyday', 'Soft washed cotton for Sunday lunches.', 'Fabric: 100% cotton
-Set: kurta and pajama
+Care: machine wash cold', 1999, 1299, 'https://images.unsplash.com/photo-1628250521470-28c1fc54616c', now() - interval '47 hours'),
+  ('lemon-cotton-kurta', 'Lemon cotton kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Light cotton kurta with a chest pocket and pearl-finish buttons.', 'Fabric: 100% cotton
+Set: kurta only
 Fit: regular
-Care: machine wash cold', 1799, 1099, '/art/menkurta-mint.svg', now() - interval '25 hours'),
-  ('lac-bangles-set-of-12', 'Lac bangles, set of 12', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'festive', 'A mixed stack of marigold, pink and green bangles.', 'Material: lac on metal base
-Set: 12 bangles
-Care: keep away from water', 799, 449, '/art/bangles.svg', now() - interval '48 hours'),
-  ('blush-pink-kurta', 'Blush pink kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'mens-ethnic'), 'festive', 'A gentle pink with white buttons.', 'Fabric: 100% cotton
-Set: kurta and pajama
-Fit: regular
-Care: machine wash cold', 1599, 1049, '/art/menkurta-blush.svg', now() - interval '8 hours'),
-  ('mogra-attar-roll-on-10-ml', 'Mogra attar roll-on, 10 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance'), 'gifting', 'Night-blooming jasmine in an alcohol-free oil.', 'Volume: 10 ml
-Type: alcohol-free attar
-Use: apply on wrists and neck', 699, 449, '/art/attar.svg', now() - interval '31 hours'),
-  ('aqua-girls-lehenga-choli', 'Aqua girls lehenga choli', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'wedding', 'A cool aqua skirt with a dotted cotton choli.', 'Fabric: cotton silk with cotton lining
-Set: lehenga, choli and dupatta
-Fit: elastic waist
-Care: hand wash cold', 2599, 1799, '/art/lehenga-aqua.svg', now() - interval '54 hours'),
-  ('oudh-and-rose-eau-de-parfum-50-ml', 'Oudh and rose eau de parfum, 50 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance'), 'gifting', 'Rose on top, warm oudh underneath.', 'Volume: 50 ml
-Type: eau de parfum
-Care: keep away from heat and light', 1999, 1299, '/art/perfume.svg', now() - interval '14 hours'),
-  ('lilac-girls-lehenga-choli', 'Lilac girls lehenga choli', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'Twirl-ready lilac with a soft lining that does not itch.', 'Fabric: cotton silk with cotton lining
-Set: lehenga, choli and dupatta
-Fit: elastic waist
-Care: hand wash cold', 2499, 1749, '/art/lehenga-lilac.svg', now() - interval '37 hours'),
-  ('brass-diya-set-of-4', 'Brass diya, set of 4', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'gifting', 'Hand-finished brass diyas for the pooja shelf or the window ledge.', 'Material: brass
-Set: 4 diyas
-Care: clean with tamarind or brass polish', 1299, 849, '/art/diya.svg', now() - interval '60 hours'),
-  ('boys-kurta-and-pajama-in-blue', 'Boys kurta and pajama in blue', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Pull-on kurta for school functions and family photos.', 'Fabric: 100% cotton
-Set: kurta and pajama
-Fit: regular
-Care: machine wash cold', 1499, 949, '/art/menkurta-blue.svg', now() - interval '20 hours'),
-  ('block-print-cushion-covers-set-of-5', 'Block-print cushion covers, set of 5', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'gifting', 'Indigo and white covers with a hidden zip.', 'Fabric: 100% cotton
-Set: 5 covers, fillers not included
-Care: machine wash cold', 1499, 899, '/art/cushion.svg', now() - interval '43 hours'),
-  ('peacock-blue-juttis', 'Peacock blue juttis', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'festive', 'Cushioned juttis in peacock blue with marigold thread work.', 'Upper: embroidered fabric
-Sole: resin with padded insole
-Care: wipe with a dry cloth', 1799, 1249, '/art/juttis-peacock.svg', now() - interval '3 hours'),
-  ('cutting-chai-mugs-set-of-2', 'Cutting chai mugs, set of 2', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'gifting', 'Thick ceramic mugs that keep chai hot till the last sip.', 'Material: glazed ceramic
-Volume: 280 ml each
-Care: microwave and dishwasher safe', 899, 599, '/art/mugs.svg', now() - interval '26 hours'),
-  ('oxidised-silver-tone-jhumkas', 'Oxidised silver-tone jhumkas', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'everyday', 'The pair that goes with every cotton kurta.', 'Material: brass alloy, oxidised finish
-Weight: 18 g for the pair
-Care: keep dry, store in the pouch', 899, 499, '/art/jhumka-silver.svg', now() - interval '49 hours'),
-  ('copper-water-bottle-1-litre', 'Copper water bottle, 1 litre', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'everyday', 'A leak-proof copper bottle with a hammered finish.', 'Material: copper
-Volume: 1 litre
-Care: rinse with lemon and salt weekly', 1299, 799, '/art/copperbottle.svg', now() - interval '9 hours'),
-  ('tan-leather-look-wallet', 'Tan leather-look wallet', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-juttis'), 'gifting', 'Six card slots, two note sections and a snap that stays shut.', 'Material: vegan leather
+Care: machine wash cold', 1499, 999, 'https://images.unsplash.com/photo-1701365676249-9d7ab5022dec', now() - interval '51 hours'),
+  ('pink-polka-dot-dress', 'Pink polka dot dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'Long-sleeved cotton dress with a rounded collar and gathered yoke.', 'Fabric: 100% cotton
+Fastening: back button
+Care: machine wash cold', 1799, 1199, 'https://images.unsplash.com/photo-1735416885799-62d9108b30f1', now() - interval '2 hours'),
+  ('ivory-lace-party-dress', 'Ivory lace party dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'wedding', 'Sleeveless party dress with a lace overlay and a lined skirt.', 'Fabric: polyester lace, cotton lining
+Fastening: back zip
+Care: hand wash cold', 2499, 1699, 'https://images.unsplash.com/photo-1544586947-3e09d1a036f1', now() - interval '9 hours'),
+  ('strawberry-print-cotton-dress', 'Strawberry print cotton dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Soft jersey dress with flutter sleeves and a red scalloped edge.', 'Fabric: cotton jersey
+Fastening: back snap
+Care: machine wash cold', 1299, 849, 'https://images.unsplash.com/photo-1572005700111-a96a2cb503c2', now() - interval '16 hours'),
+  ('floral-romper-with-lace-trim', 'Floral romper with lace trim', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Blue floral romper with lace at the sleeves and hem.', 'Fabric: cotton jersey
+Fastening: snap base
+Care: machine wash cold', 1199, 799, 'https://images.unsplash.com/photo-1572005658511-783ef941af3b', now() - interval '23 hours'),
+  ('ruffle-top-and-striped-shorts-set', 'Ruffle top and striped shorts set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Cream ruffle top with striped bloomers. Sandals and toy camera are not included.', 'Fabric: cotton muslin
+Set: top and shorts
+Care: machine wash cold', 1499, 999, 'https://images.unsplash.com/photo-1777397660834-67c6d0eabe15', now() - interval '30 hours'),
+  ('animal-print-bodysuits-set-of-3', 'Animal print bodysuits, set of 3', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Short-sleeved bodysuits in three light prints with an envelope neck.', 'Fabric: 100% cotton
+Set: 3 bodysuits
+Care: machine wash cold', 1299, 899, 'https://images.unsplash.com/photo-1569974641446-22542de88536', now() - interval '37 hours'),
+  ('temple-necklace-and-earring-set', 'Temple necklace and earring set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'wedding', 'Gold-tone temple necklace with ruby-coloured stones and matching earrings.', 'Material: brass alloy, gold-tone plating
+Set: necklace and earrings
+Care: keep dry, store in the box', 4999, 3299, 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed', now() - interval '3 hours'),
+  ('ruby-tone-drop-earrings', 'Ruby-tone drop earrings', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Teardrop earrings with deep red stones and a crystal border.', 'Material: alloy, gold-tone plating
+Length: 5 cm
+Care: keep dry', 1499, 899, 'https://images.unsplash.com/photo-1671642883395-0ab89c3ac890', now() - interval '10 hours'),
+  ('sapphire-tone-statement-earrings', 'Sapphire-tone statement earrings', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Oval crystal earrings with a blue centre stone.', 'Material: alloy, rhodium-tone plating
+Length: 6 cm
+Care: keep dry', 1699, 999, 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908', now() - interval '17 hours'),
+  ('layered-pendant-necklace', 'Layered pendant necklace', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'everyday', 'Two chains with a blue-green crystal and a crescent pendant.', 'Material: alloy, gold-tone plating
+Set: two chains
+Care: keep dry', 1299, 799, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f', now() - interval '24 hours'),
+  ('halo-ring-in-two-tone-finish', 'Halo ring in two-tone finish', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Split-band ring with a round stone in a rose gold-tone halo.', 'Material: alloy with cubic zirconia
+Sizes: Indian ring sizes
+Care: keep dry', 1999, 1199, 'https://images.unsplash.com/photo-1605100804763-247f67b3557e', now() - interval '31 hours'),
+  ('crystal-vine-bracelet', 'Crystal vine bracelet', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Slim bracelet with crystal-set links and a push clasp.', 'Material: alloy, gold-tone plating
+Length: 18 cm
+Care: keep dry', 1599, 949, 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a', now() - interval '38 hours'),
+  ('teal-velvet-juttis-with-ghungroo', 'Teal velvet juttis with ghungroo', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Velvet juttis with a silver-tone ghungroo motif and a small pom-pom.', 'Upper: velvet
+Sole: leather-look resin
+Insole: cushioned
+Care: wipe with a dry cloth', 1999, 1399, 'https://images.unsplash.com/photo-1777980808039-c8be538797f0', now() - interval '43 hours'),
+  ('orange-phulkari-juttis', 'Orange phulkari juttis', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Hand-embroidered floral juttis on a bright orange base.', 'Upper: embroidered cotton
+Sole: leather-look resin
+Insole: cushioned
+Care: wipe with a dry cloth', 1899, 1299, 'https://images.unsplash.com/photo-1777980723342-3f841e08e45d', now() - interval '48 hours'),
+  ('tasselled-cushions-set-of-2', 'Tasselled cushions, set of 2', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'One navy and one textured ivory cushion with hand-tied tassels.', 'Cover: 100% cotton
+Size: 45 x 45 cm and 35 x 55 cm
+Set: 2 filled cushions
+Care: remove cover, hand wash', 2499, 1699, 'https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b', now() - interval '4 hours'),
+  ('brass-akhand-diya', 'Brass akhand diya', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Engraved brass diya with a deep bowl that holds oil for several hours.', 'Material: brass
+Width: 9 cm
+Care: clean with brass polish', 899, 599, 'https://images.unsplash.com/photo-1575989762363-c7ce0137427a', now() - interval '11 hours'),
+  ('peacock-samai-lamp', 'Peacock samai lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Traditional brass standing lamp topped with a peacock. Comes apart for cleaning.', 'Material: brass
+Height: 38 cm
+Care: clean with brass polish', 3499, 2499, 'https://images.unsplash.com/photo-1755798320739-ebf99af9cfe6', now() - interval '18 hours'),
+  ('engraved-brass-butter-lamp', 'Engraved brass butter lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Footed brass lamp with a hand-engraved cup.', 'Material: brass
+Height: 14 cm
+Care: clean with brass polish', 1799, 1199, 'https://images.unsplash.com/photo-1587561137874-245949d2a2fe', now() - interval '25 hours'),
+  ('brass-filter-coffee-set-for-2', 'Brass filter coffee set for 2', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Two tumblers and two dabaras for South Indian filter coffee.', 'Material: brass, tin lined
+Set: 2 tumblers, 2 dabaras
+Volume: 150 ml each
+Care: hand wash', 1999, 1399, 'https://images.unsplash.com/photo-1670339367678-2c75387b2151', now() - interval '32 hours'),
+  ('stoneware-cups-set-of-5', 'Stoneware cups, set of 5', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Reactive-glaze cups in mixed sizes. Each piece varies slightly.', 'Material: stoneware
+Set: 5 cups
+Care: microwave and dishwasher safe', 2499, 1599, 'https://images.unsplash.com/photo-1610701596007-11502861dcfa', now() - interval '39 hours'),
+  ('white-porcelain-mug', 'White porcelain mug', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Rounded everyday mug with a comfortable handle.', 'Material: porcelain
+Volume: 320 ml
+Care: microwave and dishwasher safe', 599, 349, 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?crop=left', now() - interval '44 hours'),
+  ('insulated-steel-bottle-500-ml', 'Insulated steel bottle, 500 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'travel', 'Double-wall bottle with a soft matte finish and a leak-proof cap.', 'Material: stainless steel
+Keeps cold: up to 24 hours
+Keeps hot: up to 12 hours
+Care: hand wash', 1499, 899, 'https://images.unsplash.com/photo-1602143407151-7111542de6e8', now() - interval '49 hours'),
+  ('matte-floor-lamp', 'Matte floor lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Adjustable floor lamp with a metal shade for reading corners.', 'Material: powder-coated steel
+Height: 150 cm
+Bulb: E27, not included', 5999, 3999, 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c', now() - interval '52 hours'),
+  ('ceramic-planter-in-mint', 'Ceramic planter in mint', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Glazed ceramic planter for desks and window sills. Plant not included.', 'Material: ceramic
+Width: 12 cm
+Drainage: no hole', 699, 449, 'https://images.unsplash.com/photo-1485955900006-10f4d324d411', now() - interval '54 hours'),
+  ('down-alternative-pillow', 'Down-alternative pillow', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Medium-soft pillow with a breathable cotton cover.', 'Cover: 100% cotton
+Fill: microfibre
+Size: 43 x 69 cm
+Care: machine wash gentle', 1799, 1099, 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2', now() - interval '56 hours'),
+  ('scented-glass-candle', 'Scented glass candle', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Vanilla and amber candle in a reusable glass.', 'Wax: soy blend
+Burn time: about 40 hours
+Weight: 220 g', 1299, 799, 'https://images.unsplash.com/photo-1603006905003-be475563bc59', now() - interval '5 hours'),
+  ('body-oil-with-dropper-100-ml', 'Body oil with dropper, 100 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Light body oil that absorbs quickly after a shower.', 'Volume: 100 ml
+Base: sweet almond oil
+Use: external use only, patch test first', 1199, 799, 'https://images.unsplash.com/photo-1608571423539-e951b9b3871e', now() - interval '12 hours'),
+  ('sandalwood-bath-oil-50-ml', 'Sandalwood bath oil, 50 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'A few drops scent a warm bath with sandalwood.', 'Volume: 50 ml
+Use: external use only, patch test first', 999, 649, 'https://images.unsplash.com/photo-1671493234279-57ef0c8f34e6', now() - interval '19 hours'),
+  ('aroma-oil-duo-lavender-and-rose', 'Aroma oil duo, lavender and rose', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Two aroma oils for diffusers.', 'Volume: 2 x 30 ml
+Use: for diffusers, do not apply undiluted to skin', 1199, 749, 'https://images.unsplash.com/photo-1671493234884-b1611bcf3e69', now() - interval '26 hours'),
+  ('rosehip-face-oil-15-ml', 'Rosehip face oil, 15 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Lightweight face oil for evening use.', 'Volume: 15 ml
+Use: external use only, patch test first', 899, 599, 'https://images.unsplash.com/photo-1605040056130-38d9faad3534', now() - interval '33 hours'),
+  ('aluminium-frame-cabin-trolley', 'Aluminium-frame cabin trolley', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Hard-shell cabin case with two latches and four spinner wheels.', 'Size: 55 x 38 x 23 cm
+Shell: polycarbonate, aluminium frame
+Lock: two number locks
+Warranty: 3 years', 12999, 8999, 'https://images.unsplash.com/photo-1673505705680-36437a06ee27', now() - interval '6 hours'),
+  ('ivory-luggage-set-of-4', 'Ivory luggage set of 4', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'wedding', 'Large, medium and cabin trolleys with a matching vanity case.', 'Shell: ABS
+Set: 3 trolleys, 1 vanity case
+Lock: number lock
+Warranty: 3 years', 24999, 16999, 'https://images.unsplash.com/photo-1639597784714-4905e95de813', now() - interval '13 hours'),
+  ('canvas-day-backpack', 'Canvas day backpack', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Simple canvas backpack with a front pocket and a padded laptop sleeve.', 'Capacity: 20 litres
+Fabric: cotton canvas
+Fits: up to 14 inch laptop
+Warranty: 1 year', 1999, 1299, 'https://images.unsplash.com/photo-1581605405669-fcdf81165afa', now() - interval '20 hours'),
+  ('brown-leather-bifold-wallet', 'Brown leather bifold wallet', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Full-grain leather wallet that darkens with use.', 'Material: leather
 Slots: 6 cards, 2 notes
-Care: wipe with a damp cloth', 1299, 699, '/art/wallet.svg', now() - interval '32 hours'),
-  ('triply-steel-kadhai-24-cm', 'Triply steel kadhai, 24 cm', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'everyday', 'Heats evenly and works on gas and induction.', 'Material: triply stainless steel
-Capacity: 2.5 litres
-Care: dishwasher safe', 2799, 1899, '/art/kadhai.svg', now() - interval '55 hours'),
-  ('khus-attar-roll-on-10-ml', 'Khus attar roll-on, 10 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance'), 'everyday', 'Cool, grassy vetiver for hot afternoons.', 'Volume: 10 ml
-Type: alcohol-free attar
-Use: apply on wrists and neck', 699, 449, '/art/attar-khus.svg', now() - interval '15 hours'),
-  ('true-wireless-earbuds', 'True wireless earbuds', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'travel', 'Pocket-size buds with a charging case.', 'Battery: up to 24 hours with case
+Care: wipe with a dry cloth', 1799, 1199, 'https://images.unsplash.com/photo-1627123424574-724758594e93', now() - interval '27 hours'),
+  ('over-ear-wireless-headphones', 'Over-ear wireless headphones', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Cushioned over-ear headphones with a folding frame.', 'Battery: up to 30 hours
 Charging: USB-C
-Warranty: 1 year', 2999, 1599, '/art/earbuds.svg', now() - interval '38 hours'),
-  ('blue-lotus-eau-de-parfum-50-ml', 'Blue lotus eau de parfum, 50 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance'), 'gifting', 'Fresh and watery, with a clean musk finish.', 'Volume: 50 ml
-Type: eau de parfum
-Care: keep away from heat and light', 1999, 1349, '/art/perfume-lotus.svg', now() - interval '61 hours'),
-  ('fitness-smartwatch', 'Fitness smartwatch', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'everyday', 'Tracks steps, sleep and workouts, and shows your calls.', 'Display: 1.8 inch
+Warranty: 1 year', 5999, 3499, 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=focalpoint&fp-x=.68&fp-y=.5', now() - interval '34 hours'),
+  ('minimal-watch-with-leather-strap', 'Minimal watch with leather strap', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Slim watch with a white dial and rose gold-tone case.', 'Case: 38 mm
+Strap: leather
+Movement: quartz
+Warranty: 1 year', 3499, 2199, 'https://images.unsplash.com/photo-1524592094714-0f0654e20314', now() - interval '40 hours'),
+  ('round-dial-smartwatch-in-white', 'Round-dial smartwatch in white', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'everyday', 'Fitness watch with heart-rate tracking and call alerts.', 'Display: 1.3 inch
 Battery: up to 7 days
-Water rating: IP68
-Warranty: 1 year', 4999, 2499, '/art/smartwatch.svg', now() - interval '21 hours'),
-  ('sandal-and-rose-jar-candle', 'Sandal and rose jar candle', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance'), 'gifting', 'Fills a living room without shouting.', 'Burn time: about 35 hours
-Wax: soy blend
-Care: trim the wick before lighting', 999, 649, '/art/candle.svg', now() - interval '44 hours'),
-  ('slim-power-bank-10-000-mah', 'Slim power bank, 10,000 mAh', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'travel', 'Charges two phones at once on long train rides.', 'Capacity: 10,000 mAh
-Ports: 1 USB-C, 1 USB-A
-Warranty: 6 months', 1999, 1199, '/art/powerbank.svg', now() - interval '4 hours'),
-  ('terracotta-print-cushion-covers-set-of-5', 'Terracotta print cushion covers, set of 5', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'festive', 'Warm terracotta and cream for a quick Diwali change.', 'Fabric: 100% cotton
-Set: 5 covers, fillers not included
-Care: machine wash cold', 1499, 949, '/art/cushion-terracotta.svg', now() - interval '27 hours'),
-  ('bluetooth-speaker', 'Bluetooth speaker', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'travel', 'A loud little speaker with a carry strap.', 'Battery: up to 10 hours
-Water rating: IPX5
-Warranty: 1 year', 2499, 1499, '/art/speaker.svg', now() - interval '50 hours'),
-  ('forest-print-cushion-covers-set-of-5', 'Forest print cushion covers, set of 5', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'everyday', 'Green block print that hides chai stains rather well.', 'Fabric: 100% cotton
-Set: 5 covers, fillers not included
-Care: machine wash cold', 1499, 899, '/art/cushion-forest.svg', now() - interval '10 hours'),
-  ('cabin-trolley-55-cm', 'Cabin trolley, 55 cm', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'A hard-shell cabin bag on four quiet wheels.', 'Size: 55 x 36 x 22 cm
-Weight: 2.6 kg
-Lock: number lock
-Warranty: 3 years', 5999, 2799, '/art/trolley.svg', now() - interval '33 hours'),
-  ('hand-painted-table-lamp', 'Hand-painted table lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'gifting', 'A painted shade on a brass-tone stand.', 'Height: 46 cm
-Bulb: B22, up to 9 W LED
-Care: dust with a dry cloth', 2499, 1699, '/art/lamp.svg', now() - interval '56 hours'),
-  ('weekend-backpack-35-litre', 'Weekend backpack, 35 litre', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'A laptop sleeve, a shoe pocket and a rain cover in one bag.', 'Capacity: 35 litres
-Fabric: water-resistant polyester
-Warranty: 1 year', 2499, 1399, '/art/backpack.svg', now() - interval '16 hours'),
-  ('terracotta-planter-with-saucer', 'Terracotta planter with saucer', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home-kitchen'), 'everyday', 'Breathable clay that keeps roots happy. Plant not included.', 'Material: terracotta
-Size: 20 cm wide
-Drainage: yes, with saucer', 799, 499, '/art/planter.svg', now() - interval '39 hours'),
-  ('memory-foam-neck-pillow', 'Memory foam neck pillow', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Holds your head up on overnight buses.', 'Fill: memory foam
-Cover: removable, machine washable', 1199, 699, '/art/neckpillow.svg', now() - interval '62 hours'),
-  ('over-ear-wireless-headphones', 'Over-ear wireless headphones', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'travel', 'Soft cushions and a fold-flat frame for long flights.', 'Battery: up to 30 hours
-Charging: USB-C
-Warranty: 1 year', 4999, 2799, '/art/headphones.svg', now() - interval '22 hours'),
-  ('packing-cubes-set-of-6', 'Packing cubes, set of 6', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Keep clean, worn and wedding clothes apart.', 'Set: 6 cubes in 3 sizes
-Fabric: ripstop nylon', 1499, 799, '/art/cubes.svg', now() - interval '45 hours'),
-  ('coral-bluetooth-speaker', 'Coral Bluetooth speaker', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'gifting', 'The same loud little speaker in a brighter coat.', 'Battery: up to 10 hours
-Water rating: IPX5
-Warranty: 1 year', 2499, 1549, '/art/speaker-coral.svg', now() - interval '5 hours'),
-  ('power-bank-20-000-mah', 'Power bank, 20,000 mAh', 'Mizaat', (SELECT id FROM categories WHERE slug = 'gadgets'), 'travel', 'Enough for four days in the hills.', 'Capacity: 20,000 mAh
-Ports: 2 USB-C, 1 USB-A
-Warranty: 6 months', 2799, 1699, '/art/powerbank-teal.svg', now() - interval '28 hours'),
-  ('check-in-trolley-68-cm', 'Check-in trolley, 68 cm', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Room for two people and one wedding.', 'Size: 68 x 45 x 28 cm
-Weight: 3.7 kg
-Lock: number lock
-Warranty: 3 years', 7999, 3999, '/art/trolley-teal.svg', now() - interval '51 hours'),
-  ('day-backpack-22-litre', 'Day backpack, 22 litre', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Small enough for the metro, tough enough for a trek.', 'Capacity: 22 litres
-Fabric: water-resistant polyester
-Warranty: 1 year', 1799, 999, '/art/backpack-blue.svg', now() - interval '11 hours'),
-  ('indigo-neck-pillow', 'Indigo neck pillow', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Memory foam with a washable indigo cover.', 'Fill: memory foam
-Cover: removable, machine washable', 1199, 749, '/art/neckpillow-indigo.svg', now() - interval '34 hours'),
-  ('block-print-canvas-tote', 'Block-print canvas tote', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'everyday', 'Carries vegetables, a laptop or a beach towel.', 'Fabric: cotton canvas
-Size: 38 x 42 cm
-Care: hand wash cold', 899, 499, '/art/tote.svg', now() - interval '57 hours'),
-  ('classic-sunglasses', 'Classic sunglasses', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'UV-protected lenses in a tortoise-tone frame.', 'Lens: UV400
-Frame: acetate
-Case: included', 1999, 899, '/art/sunglasses.svg', now() - interval '17 hours'),
-  ('two-tone-travel-umbrella', 'Two-tone travel umbrella', 'Mizaat', (SELECT id FROM categories WHERE slug = 'travel-gear'), 'travel', 'Folds into a side pocket and opens in one press.', 'Size: 28 cm folded
-Frame: 8 ribs, wind resistant
-Cover: included', 999, 599, '/art/umbrella.svg', now() - interval '40 hours');
+Water rating: 5 ATM
+Warranty: 1 year', 5999, 3299, 'https://images.unsplash.com/photo-1523275335684-37898b6baf30', now() - interval '45 hours');
+
+INSERT INTO product_images (product_id, url, sort_order)
+SELECT p.id, i.url, i.sort_order FROM (VALUES
+  ('ivory-embroidered-sherwani-with-stole', 'https://images.unsplash.com/photo-1783188223239-d27dbdd0b95a', 0),
+  ('teal-velvet-juttis-with-ghungroo', 'https://images.unsplash.com/photo-1777980808042-f0ac6e2c8a5f', 0)
+) AS i(slug, url, sort_order) JOIN products p ON p.slug = i.slug;
 
 INSERT INTO product_variants (product_id, label, stock, sort_order)
 SELECT p.id, v.label, v.stock, v.sort_order FROM (VALUES
-  ('rani-pink-block-print-kurta-set', 'S', 25, 0),
-  ('rani-pink-block-print-kurta-set', 'M', 25, 1),
-  ('rani-pink-block-print-kurta-set', 'L', 25, 2),
-  ('rani-pink-block-print-kurta-set', 'XL', 25, 3),
-  ('rani-pink-block-print-kurta-set', 'XXL', 25, 4),
-  ('teal-block-print-kurta-set', 'S', 25, 0),
-  ('teal-block-print-kurta-set', 'M', 25, 1),
-  ('teal-block-print-kurta-set', 'L', 25, 2),
-  ('teal-block-print-kurta-set', 'XL', 25, 3),
-  ('teal-block-print-kurta-set', 'XXL', 25, 4),
-  ('indigo-flared-anarkali', 'S', 25, 0),
-  ('indigo-flared-anarkali', 'M', 25, 1),
-  ('indigo-flared-anarkali', 'L', 25, 2),
-  ('indigo-flared-anarkali', 'XL', 25, 3),
-  ('indigo-flared-anarkali', 'XXL', 25, 4),
-  ('emerald-flared-anarkali', 'S', 25, 0),
-  ('emerald-flared-anarkali', 'M', 25, 1),
-  ('emerald-flared-anarkali', 'L', 25, 2),
-  ('emerald-flared-anarkali', 'XL', 25, 3),
-  ('emerald-flared-anarkali', 'XXL', 25, 4),
-  ('marigold-peplum-sharara-set', 'S', 25, 0),
-  ('marigold-peplum-sharara-set', 'M', 25, 1),
-  ('marigold-peplum-sharara-set', 'L', 25, 2),
-  ('marigold-peplum-sharara-set', 'XL', 25, 3),
-  ('marigold-peplum-sharara-set', 'XXL', 25, 4),
-  ('wine-flared-anarkali', 'S', 25, 0),
-  ('wine-flared-anarkali', 'M', 25, 1),
-  ('wine-flared-anarkali', 'L', 25, 2),
-  ('wine-flared-anarkali', 'XL', 25, 3),
-  ('wine-flared-anarkali', 'XXL', 25, 4),
-  ('parrot-green-co-ord-set', 'S', 25, 0),
-  ('parrot-green-co-ord-set', 'M', 25, 1),
-  ('parrot-green-co-ord-set', 'L', 25, 2),
-  ('parrot-green-co-ord-set', 'XL', 25, 3),
-  ('parrot-green-co-ord-set', 'XXL', 25, 4),
-  ('coral-peplum-sharara-set', 'S', 25, 0),
-  ('coral-peplum-sharara-set', 'M', 25, 1),
-  ('coral-peplum-sharara-set', 'L', 25, 2),
-  ('coral-peplum-sharara-set', 'XL', 25, 3),
-  ('coral-peplum-sharara-set', 'XXL', 25, 4),
-  ('plum-velvet-farshi-suit', 'S', 25, 0),
-  ('plum-velvet-farshi-suit', 'M', 25, 1),
-  ('plum-velvet-farshi-suit', 'L', 25, 2),
-  ('plum-velvet-farshi-suit', 'XL', 25, 3),
-  ('plum-velvet-farshi-suit', 'XXL', 25, 4),
-  ('lilac-co-ord-set', 'S', 25, 0),
-  ('lilac-co-ord-set', 'M', 25, 1),
-  ('lilac-co-ord-set', 'L', 25, 2),
-  ('lilac-co-ord-set', 'XL', 25, 3),
-  ('lilac-co-ord-set', 'XXL', 25, 4),
-  ('sky-blue-cotton-kurta-pajama', 'S', 25, 0),
-  ('sky-blue-cotton-kurta-pajama', 'M', 25, 1),
-  ('sky-blue-cotton-kurta-pajama', 'L', 25, 2),
-  ('sky-blue-cotton-kurta-pajama', 'XL', 25, 3),
-  ('sky-blue-cotton-kurta-pajama', 'XXL', 25, 4),
-  ('rust-co-ord-set', 'S', 25, 0),
-  ('rust-co-ord-set', 'M', 25, 1),
-  ('rust-co-ord-set', 'L', 25, 2),
-  ('rust-co-ord-set', 'XL', 25, 3),
-  ('rust-co-ord-set', 'XXL', 25, 4),
-  ('peacock-nehru-jacket', 'S', 25, 0),
-  ('peacock-nehru-jacket', 'M', 25, 1),
-  ('peacock-nehru-jacket', 'L', 25, 2),
-  ('peacock-nehru-jacket', 'XL', 25, 3),
-  ('peacock-nehru-jacket', 'XXL', 25, 4),
-  ('midnight-velvet-farshi-suit', 'S', 25, 0),
-  ('midnight-velvet-farshi-suit', 'M', 25, 1),
-  ('midnight-velvet-farshi-suit', 'L', 25, 2),
-  ('midnight-velvet-farshi-suit', 'XL', 25, 3),
-  ('midnight-velvet-farshi-suit', 'XXL', 25, 4),
-  ('marigold-haldi-kurta', 'S', 25, 0),
-  ('marigold-haldi-kurta', 'M', 25, 1),
-  ('marigold-haldi-kurta', 'L', 25, 2),
-  ('marigold-haldi-kurta', 'XL', 25, 3),
-  ('marigold-haldi-kurta', 'XXL', 25, 4),
-  ('bottle-green-velvet-farshi-suit', 'S', 25, 0),
-  ('bottle-green-velvet-farshi-suit', 'M', 25, 1),
-  ('bottle-green-velvet-farshi-suit', 'L', 25, 2),
-  ('bottle-green-velvet-farshi-suit', 'XL', 25, 3),
-  ('bottle-green-velvet-farshi-suit', 'XXL', 25, 4),
-  ('coral-girls-lehenga-choli', '2-3 yrs', 25, 0),
-  ('coral-girls-lehenga-choli', '4-5 yrs', 25, 1),
-  ('coral-girls-lehenga-choli', '6-7 yrs', 25, 2),
-  ('coral-girls-lehenga-choli', '8-9 yrs', 25, 3),
-  ('maroon-nehru-jacket', 'S', 25, 0),
-  ('maroon-nehru-jacket', 'M', 25, 1),
-  ('maroon-nehru-jacket', 'L', 25, 2),
-  ('maroon-nehru-jacket', 'XL', 25, 3),
-  ('maroon-nehru-jacket', 'XXL', 25, 4),
-  ('boys-kurta-and-pajama-in-green', '2-3 yrs', 25, 0),
-  ('boys-kurta-and-pajama-in-green', '4-5 yrs', 25, 1),
-  ('boys-kurta-and-pajama-in-green', '6-7 yrs', 25, 2),
-  ('boys-kurta-and-pajama-in-green', '8-9 yrs', 25, 3),
-  ('olive-nehru-jacket', 'S', 25, 0),
-  ('olive-nehru-jacket', 'M', 25, 1),
-  ('olive-nehru-jacket', 'L', 25, 2),
-  ('olive-nehru-jacket', 'XL', 25, 3),
-  ('olive-nehru-jacket', 'XXL', 25, 4),
-  ('gold-tone-jhumka-earrings', 'Standard', 60, 0),
-  ('lavender-cotton-kurta-pajama', 'S', 25, 0),
-  ('lavender-cotton-kurta-pajama', 'M', 25, 1),
-  ('lavender-cotton-kurta-pajama', 'L', 25, 2),
-  ('lavender-cotton-kurta-pajama', 'XL', 25, 3),
-  ('lavender-cotton-kurta-pajama', 'XXL', 25, 4),
-  ('embroidered-juttis-in-rani-pink', 'UK 4', 25, 0),
-  ('embroidered-juttis-in-rani-pink', 'UK 5', 25, 1),
-  ('embroidered-juttis-in-rani-pink', 'UK 6', 25, 2),
-  ('embroidered-juttis-in-rani-pink', 'UK 7', 25, 3),
-  ('embroidered-juttis-in-rani-pink', 'UK 8', 25, 4),
-  ('mint-cotton-kurta-pajama', 'S', 25, 0),
-  ('mint-cotton-kurta-pajama', 'M', 25, 1),
-  ('mint-cotton-kurta-pajama', 'L', 25, 2),
-  ('mint-cotton-kurta-pajama', 'XL', 25, 3),
-  ('mint-cotton-kurta-pajama', 'XXL', 25, 4),
-  ('lac-bangles-set-of-12', '2.4', 25, 0),
-  ('lac-bangles-set-of-12', '2.6', 25, 1),
-  ('lac-bangles-set-of-12', '2.8', 25, 2),
-  ('blush-pink-kurta', 'S', 25, 0),
-  ('blush-pink-kurta', 'M', 25, 1),
-  ('blush-pink-kurta', 'L', 25, 2),
-  ('blush-pink-kurta', 'XL', 25, 3),
-  ('blush-pink-kurta', 'XXL', 25, 4),
-  ('mogra-attar-roll-on-10-ml', 'Standard', 60, 0),
-  ('aqua-girls-lehenga-choli', '2-3 yrs', 25, 0),
-  ('aqua-girls-lehenga-choli', '4-5 yrs', 25, 1),
-  ('aqua-girls-lehenga-choli', '6-7 yrs', 25, 2),
-  ('aqua-girls-lehenga-choli', '8-9 yrs', 25, 3),
-  ('oudh-and-rose-eau-de-parfum-50-ml', 'Standard', 60, 0),
-  ('lilac-girls-lehenga-choli', '2-3 yrs', 25, 0),
-  ('lilac-girls-lehenga-choli', '4-5 yrs', 25, 1),
-  ('lilac-girls-lehenga-choli', '6-7 yrs', 25, 2),
-  ('lilac-girls-lehenga-choli', '8-9 yrs', 25, 3),
-  ('brass-diya-set-of-4', 'Standard', 60, 0),
-  ('boys-kurta-and-pajama-in-blue', '2-3 yrs', 25, 0),
-  ('boys-kurta-and-pajama-in-blue', '4-5 yrs', 25, 1),
-  ('boys-kurta-and-pajama-in-blue', '6-7 yrs', 25, 2),
-  ('boys-kurta-and-pajama-in-blue', '8-9 yrs', 25, 3),
-  ('block-print-cushion-covers-set-of-5', '16 x 16 in', 25, 0),
-  ('block-print-cushion-covers-set-of-5', '18 x 18 in', 25, 1),
-  ('peacock-blue-juttis', 'UK 4', 25, 0),
-  ('peacock-blue-juttis', 'UK 5', 25, 1),
-  ('peacock-blue-juttis', 'UK 6', 25, 2),
-  ('peacock-blue-juttis', 'UK 7', 25, 3),
-  ('peacock-blue-juttis', 'UK 8', 25, 4),
-  ('cutting-chai-mugs-set-of-2', 'Standard', 60, 0),
-  ('oxidised-silver-tone-jhumkas', 'Standard', 60, 0),
-  ('copper-water-bottle-1-litre', 'Standard', 60, 0),
-  ('tan-leather-look-wallet', 'Standard', 60, 0),
-  ('triply-steel-kadhai-24-cm', 'Standard', 60, 0),
-  ('khus-attar-roll-on-10-ml', 'Standard', 60, 0),
-  ('true-wireless-earbuds', 'White', 25, 0),
-  ('true-wireless-earbuds', 'Black', 25, 1),
-  ('blue-lotus-eau-de-parfum-50-ml', 'Standard', 60, 0),
-  ('fitness-smartwatch', 'Black', 25, 0),
-  ('fitness-smartwatch', 'Rani pink', 25, 1),
-  ('sandal-and-rose-jar-candle', 'Standard', 60, 0),
-  ('slim-power-bank-10-000-mah', 'Standard', 60, 0),
-  ('terracotta-print-cushion-covers-set-of-5', '16 x 16 in', 25, 0),
-  ('terracotta-print-cushion-covers-set-of-5', '18 x 18 in', 25, 1),
-  ('bluetooth-speaker', 'Blue', 25, 0),
-  ('bluetooth-speaker', 'Green', 25, 1),
-  ('forest-print-cushion-covers-set-of-5', '16 x 16 in', 25, 0),
-  ('forest-print-cushion-covers-set-of-5', '18 x 18 in', 25, 1),
-  ('cabin-trolley-55-cm', 'Blue', 25, 0),
-  ('cabin-trolley-55-cm', 'Marigold', 25, 1),
-  ('hand-painted-table-lamp', 'Standard', 60, 0),
-  ('weekend-backpack-35-litre', 'Standard', 60, 0),
-  ('terracotta-planter-with-saucer', 'Standard', 60, 0),
-  ('memory-foam-neck-pillow', 'Standard', 60, 0),
-  ('over-ear-wireless-headphones', 'Standard', 60, 0),
-  ('packing-cubes-set-of-6', 'Standard', 60, 0),
-  ('coral-bluetooth-speaker', 'Standard', 60, 0),
-  ('power-bank-20-000-mah', 'Standard', 60, 0),
-  ('check-in-trolley-68-cm', 'Standard', 60, 0),
-  ('day-backpack-22-litre', 'Standard', 60, 0),
-  ('indigo-neck-pillow', 'Standard', 60, 0),
-  ('block-print-canvas-tote', 'Standard', 60, 0),
-  ('classic-sunglasses', 'Standard', 60, 0),
-  ('two-tone-travel-umbrella', 'Standard', 60, 0)
+  ('kanjivaram-style-silk-saree-in-red-and-orange', 'Standard', 40, 0),
+  ('embroidered-bridal-lehenga-set', 'S', 15, 0),
+  ('embroidered-bridal-lehenga-set', 'M', 15, 1),
+  ('embroidered-bridal-lehenga-set', 'L', 15, 2),
+  ('embroidered-bridal-lehenga-set', 'XL', 15, 3),
+  ('embroidered-bridal-lehenga-set', 'XXL', 15, 4),
+  ('white-gota-sharara-set-with-net-dupatta', 'S', 15, 0),
+  ('white-gota-sharara-set-with-net-dupatta', 'M', 15, 1),
+  ('white-gota-sharara-set-with-net-dupatta', 'L', 15, 2),
+  ('white-gota-sharara-set-with-net-dupatta', 'XL', 15, 3),
+  ('white-gota-sharara-set-with-net-dupatta', 'XXL', 15, 4),
+  ('marigold-lehenga-with-peach-dupatta', 'S', 15, 0),
+  ('marigold-lehenga-with-peach-dupatta', 'M', 15, 1),
+  ('marigold-lehenga-with-peach-dupatta', 'L', 15, 2),
+  ('marigold-lehenga-with-peach-dupatta', 'XL', 15, 3),
+  ('marigold-lehenga-with-peach-dupatta', 'XXL', 15, 4),
+  ('purple-silk-saree-with-gold-border', 'Standard', 40, 0),
+  ('navy-jamdani-style-saree', 'Standard', 40, 0),
+  ('teal-cotton-saree-with-yellow-pallu', 'Standard', 40, 0),
+  ('charcoal-linen-saree-with-pink-border', 'Standard', 40, 0),
+  ('printed-satin-saree-in-indigo-and-rust', 'Standard', 40, 0),
+  ('cream-paisley-saree-with-green-border', 'Standard', 40, 0),
+  ('emerald-floor-length-gown', 'S', 15, 0),
+  ('emerald-floor-length-gown', 'M', 15, 1),
+  ('emerald-floor-length-gown', 'L', 15, 2),
+  ('emerald-floor-length-gown', 'XL', 15, 3),
+  ('emerald-floor-length-gown', 'XXL', 15, 4),
+  ('crimson-anarkali-with-dupatta', 'S', 15, 0),
+  ('crimson-anarkali-with-dupatta', 'M', 15, 1),
+  ('crimson-anarkali-with-dupatta', 'L', 15, 2),
+  ('crimson-anarkali-with-dupatta', 'XL', 15, 3),
+  ('crimson-anarkali-with-dupatta', 'XXL', 15, 4),
+  ('ivory-embroidered-sherwani-with-stole', 'S', 15, 0),
+  ('ivory-embroidered-sherwani-with-stole', 'M', 15, 1),
+  ('ivory-embroidered-sherwani-with-stole', 'L', 15, 2),
+  ('ivory-embroidered-sherwani-with-stole', 'XL', 15, 3),
+  ('ivory-embroidered-sherwani-with-stole', 'XXL', 15, 4),
+  ('white-wedding-sherwani-with-red-stole', 'S', 15, 0),
+  ('white-wedding-sherwani-with-red-stole', 'M', 15, 1),
+  ('white-wedding-sherwani-with-red-stole', 'L', 15, 2),
+  ('white-wedding-sherwani-with-red-stole', 'XL', 15, 3),
+  ('white-wedding-sherwani-with-red-stole', 'XXL', 15, 4),
+  ('navy-achkan-with-white-trousers', 'S', 15, 0),
+  ('navy-achkan-with-white-trousers', 'M', 15, 1),
+  ('navy-achkan-with-white-trousers', 'L', 15, 2),
+  ('navy-achkan-with-white-trousers', 'XL', 15, 3),
+  ('navy-achkan-with-white-trousers', 'XXL', 15, 4),
+  ('pista-mirror-work-kurta', 'S', 15, 0),
+  ('pista-mirror-work-kurta', 'M', 15, 1),
+  ('pista-mirror-work-kurta', 'L', 15, 2),
+  ('pista-mirror-work-kurta', 'XL', 15, 3),
+  ('pista-mirror-work-kurta', 'XXL', 15, 4),
+  ('pink-sequin-work-kurta', 'S', 15, 0),
+  ('pink-sequin-work-kurta', 'M', 15, 1),
+  ('pink-sequin-work-kurta', 'L', 15, 2),
+  ('pink-sequin-work-kurta', 'XL', 15, 3),
+  ('pink-sequin-work-kurta', 'XXL', 15, 4),
+  ('royal-blue-pathani-suit', 'S', 15, 0),
+  ('royal-blue-pathani-suit', 'M', 15, 1),
+  ('royal-blue-pathani-suit', 'L', 15, 2),
+  ('royal-blue-pathani-suit', 'XL', 15, 3),
+  ('royal-blue-pathani-suit', 'XXL', 15, 4),
+  ('black-kurta-with-textured-waistcoat', 'S', 15, 0),
+  ('black-kurta-with-textured-waistcoat', 'M', 15, 1),
+  ('black-kurta-with-textured-waistcoat', 'L', 15, 2),
+  ('black-kurta-with-textured-waistcoat', 'XL', 15, 3),
+  ('black-kurta-with-textured-waistcoat', 'XXL', 15, 4),
+  ('wine-textured-kurta', 'S', 15, 0),
+  ('wine-textured-kurta', 'M', 15, 1),
+  ('wine-textured-kurta', 'L', 15, 2),
+  ('wine-textured-kurta', 'XL', 15, 3),
+  ('wine-textured-kurta', 'XXL', 15, 4),
+  ('lemon-cotton-kurta', 'S', 15, 0),
+  ('lemon-cotton-kurta', 'M', 15, 1),
+  ('lemon-cotton-kurta', 'L', 15, 2),
+  ('lemon-cotton-kurta', 'XL', 15, 3),
+  ('lemon-cotton-kurta', 'XXL', 15, 4),
+  ('pink-polka-dot-dress', '2-3 yrs', 15, 0),
+  ('pink-polka-dot-dress', '4-5 yrs', 15, 1),
+  ('pink-polka-dot-dress', '6-7 yrs', 15, 2),
+  ('ivory-lace-party-dress', '2-3 yrs', 15, 0),
+  ('ivory-lace-party-dress', '4-5 yrs', 15, 1),
+  ('ivory-lace-party-dress', '6-7 yrs', 15, 2),
+  ('strawberry-print-cotton-dress', '2-3 yrs', 15, 0),
+  ('strawberry-print-cotton-dress', '4-5 yrs', 15, 1),
+  ('strawberry-print-cotton-dress', '6-7 yrs', 15, 2),
+  ('floral-romper-with-lace-trim', '6-12 months', 15, 0),
+  ('floral-romper-with-lace-trim', '12-18 months', 15, 1),
+  ('floral-romper-with-lace-trim', '18-24 months', 15, 2),
+  ('ruffle-top-and-striped-shorts-set', '6-12 months', 15, 0),
+  ('ruffle-top-and-striped-shorts-set', '12-18 months', 15, 1),
+  ('ruffle-top-and-striped-shorts-set', '18-24 months', 15, 2),
+  ('animal-print-bodysuits-set-of-3', '6-12 months', 15, 0),
+  ('animal-print-bodysuits-set-of-3', '12-18 months', 15, 1),
+  ('animal-print-bodysuits-set-of-3', '18-24 months', 15, 2),
+  ('temple-necklace-and-earring-set', 'Standard', 40, 0),
+  ('ruby-tone-drop-earrings', 'Standard', 40, 0),
+  ('sapphire-tone-statement-earrings', 'Standard', 40, 0),
+  ('layered-pendant-necklace', 'Standard', 40, 0),
+  ('halo-ring-in-two-tone-finish', '12', 15, 0),
+  ('halo-ring-in-two-tone-finish', '14', 15, 1),
+  ('halo-ring-in-two-tone-finish', '16', 15, 2),
+  ('halo-ring-in-two-tone-finish', '18', 15, 3),
+  ('crystal-vine-bracelet', 'Standard', 40, 0),
+  ('teal-velvet-juttis-with-ghungroo', 'UK 4', 15, 0),
+  ('teal-velvet-juttis-with-ghungroo', 'UK 5', 15, 1),
+  ('teal-velvet-juttis-with-ghungroo', 'UK 6', 15, 2),
+  ('teal-velvet-juttis-with-ghungroo', 'UK 7', 15, 3),
+  ('teal-velvet-juttis-with-ghungroo', 'UK 8', 15, 4),
+  ('orange-phulkari-juttis', 'UK 4', 15, 0),
+  ('orange-phulkari-juttis', 'UK 5', 15, 1),
+  ('orange-phulkari-juttis', 'UK 6', 15, 2),
+  ('orange-phulkari-juttis', 'UK 7', 15, 3),
+  ('orange-phulkari-juttis', 'UK 8', 15, 4),
+  ('tasselled-cushions-set-of-2', 'Standard', 40, 0),
+  ('brass-akhand-diya', 'Standard', 40, 0),
+  ('peacock-samai-lamp', 'Standard', 40, 0),
+  ('engraved-brass-butter-lamp', 'Standard', 40, 0),
+  ('brass-filter-coffee-set-for-2', 'Standard', 40, 0),
+  ('stoneware-cups-set-of-5', 'Standard', 40, 0),
+  ('white-porcelain-mug', 'Standard', 40, 0),
+  ('insulated-steel-bottle-500-ml', 'Standard', 40, 0),
+  ('matte-floor-lamp', 'Standard', 40, 0),
+  ('ceramic-planter-in-mint', 'Standard', 40, 0),
+  ('down-alternative-pillow', 'Standard', 40, 0),
+  ('scented-glass-candle', 'Standard', 40, 0),
+  ('body-oil-with-dropper-100-ml', 'Standard', 40, 0),
+  ('sandalwood-bath-oil-50-ml', 'Standard', 40, 0),
+  ('aroma-oil-duo-lavender-and-rose', 'Standard', 40, 0),
+  ('rosehip-face-oil-15-ml', 'Standard', 40, 0),
+  ('aluminium-frame-cabin-trolley', 'Standard', 40, 0),
+  ('ivory-luggage-set-of-4', 'Standard', 40, 0),
+  ('canvas-day-backpack', 'Standard', 40, 0),
+  ('brown-leather-bifold-wallet', 'Standard', 40, 0),
+  ('over-ear-wireless-headphones', 'Standard', 40, 0),
+  ('minimal-watch-with-leather-strap', 'Standard', 40, 0),
+  ('round-dial-smartwatch-in-white', 'Standard', 40, 0)
 ) AS v(slug, label, stock, sort_order) JOIN products p ON p.slug = v.slug;
 
 INSERT INTO coupons (code, kind, value, min_order, max_discount, show_on_site) VALUES
@@ -415,7 +367,7 @@ INSERT INTO coupons (code, kind, value, min_order, max_discount, show_on_site) V
   ('SHAADI500', 'FLAT', 500, 4999, NULL, TRUE);
 
 INSERT INTO tours (slug, title, destination, theme, start_city, days, mrp, price, child_price, image_url, summary, inclusions, exclusions) VALUES
-  ('munnar-and-alleppey-houseboat', 'Munnar and Alleppey houseboat', 'Kerala', 'backwaters', 'Kochi', 5, 18999, 14999, 8999, '/art/kerala.svg', 'Tea hills first, then a night on a houseboat drifting past coconut groves and paddy fields.', 'Hotel stay on twin sharing
+  ('munnar-and-alleppey-houseboat', 'Munnar and Alleppey houseboat', 'Kerala', 'backwaters', 'Kochi', 5, 18999, 14999, 8999, 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944', 'Tea estates in Munnar followed by a night on a private-cabin houseboat in Alleppey.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -423,7 +375,7 @@ One night on a private-cabin houseboat with all meals', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('manali-and-solang-snow-break', 'Manali and Solang snow break', 'Himachal Pradesh', 'hills', 'Delhi', 5, 16999, 12499, 7999, '/art/manali.svg', 'Five days of pine forest, snow play and wood-fire dinners in the Kullu valley.', 'Hotel stay on twin sharing
+  ('manali-and-solang-snow-break', 'Manali and Solang snow break', 'Himachal Pradesh', 'hills', 'Delhi', 5, 16999, 12499, 7999, 'https://images.unsplash.com/photo-1626621341517-bbf3d9990a23', 'Pine forests, snow activities at Solang and a day in the Kullu valley.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -431,7 +383,7 @@ Overnight Volvo from Delhi and back', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('jaipur-jodhpur-and-jaisalmer-forts', 'Jaipur, Jodhpur and Jaisalmer forts', 'Rajasthan', 'heritage', 'Jaipur', 6, 27999, 21999, 13999, '/art/rajasthan.svg', 'Three walled cities, one desert camp and more forts than you can photograph.', 'Hotel stay on twin sharing
+  ('jaipur-jodhpur-and-jaisalmer-forts', 'Jaipur, Jodhpur and Jaisalmer forts', 'Rajasthan', 'heritage', 'Jaipur', 6, 27999, 21999, 13999, 'https://images.unsplash.com/photo-1599661046289-e31897846e41', 'Amber, Mehrangarh and Jaisalmer forts, with one night in a desert camp.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -439,7 +391,7 @@ One night in a desert camp with dinner and folk music', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('goa-long-weekend', 'Goa long weekend', 'Goa', 'beach', 'Pune', 4, 11999, 8499, 5499, '/art/goa.svg', 'Pune to the beach and back without using up your leave.', 'Hotel stay on twin sharing
+  ('goa-long-weekend', 'Goa long weekend', 'Goa', 'beach', 'Pune', 4, 11999, 8499, 5499, 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2', 'North and South Goa over a long weekend, with sleeper bus from Pune.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -447,7 +399,7 @@ AC sleeper bus from Pune and back', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('ladakh-by-road', 'Ladakh by road', 'Ladakh', 'hills', 'Leh', 7, 38999, 32999, 24999, '/art/ladakh.svg', 'High passes, blue lakes and monasteries, with two easy days to get used to the altitude.', 'Hotel stay on twin sharing
+  ('ladakh-by-road', 'Ladakh by road', 'Ladakh', 'hills', 'Leh', 7, 38999, 32999, 24999, 'https://images.unsplash.com/photo-1581793745862-99fde7fa73d2', 'Nubra, Pangong and the high passes, with two easy days to adjust to the altitude.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -457,7 +409,7 @@ Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips
 Medical and evacuation costs'),
-  ('varanasi-and-prayagraj-darshan', 'Varanasi and Prayagraj darshan', 'Uttar Pradesh', 'pilgrimage', 'Varanasi', 4, 13999, 10499, 6999, '/art/varanasi.svg', 'Dawn on the ghats, evening aarti and a day at the Sangam.', 'Hotel stay on twin sharing
+  ('varanasi-and-prayagraj-darshan', 'Varanasi and Prayagraj darshan', 'Uttar Pradesh', 'pilgrimage', 'Varanasi', 4, 13999, 10499, 6999, 'https://images.unsplash.com/photo-1571536802807-30451e3955d8', 'Sunrise boat ride, Ganga aarti and a day trip to the Triveni Sangam.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -466,7 +418,7 @@ Help for senior citizens at temples', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('andaman-island-hopping', 'Andaman island hopping', 'Andaman and Nicobar', 'beach', 'Port Blair', 6, 34999, 27999, 18999, '/art/andaman.svg', 'White sand, clear water and a slow ferry between islands.', 'Hotel stay on twin sharing
+  ('andaman-island-hopping', 'Andaman island hopping', 'Andaman and Nicobar', 'beach', 'Port Blair', 6, 34999, 27999, 18999, 'https://images.unsplash.com/photo-1586359716568-3e1907e4cf9f', 'Port Blair, Havelock and Neil Island, with one snorkelling session.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call
@@ -475,7 +427,7 @@ One snorkelling session at Elephant beach', 'Flights and trains
 Lunch and dinner unless mentioned
 Entry tickets and camera fees
 Personal expenses and tips'),
-  ('ranthambore-tiger-weekend', 'Ranthambore tiger weekend', 'Rajasthan', 'wildlife', 'Jaipur', 3, 19999, 15999, 10999, '/art/ranthambore.svg', 'Two safaris, one fort and a good chance of seeing stripes.', 'Hotel stay on twin sharing
+  ('ranthambore-tiger-weekend', 'Ranthambore tiger weekend', 'Rajasthan', 'wildlife', 'Jaipur', 3, 19999, 15999, 10999, 'https://images.unsplash.com/photo-1561731216-c3a4d99437d5', 'Two shared safaris and a visit to Ranthambore Fort.', 'Hotel stay on twin sharing
 Daily breakfast
 All transfers and sightseeing by private vehicle
 Trip captain on call

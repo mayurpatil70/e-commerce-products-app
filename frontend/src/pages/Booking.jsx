@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
-import { api, picture } from '../api.js'
+import { api } from '../api.js'
+import Photo from '../components/Photo.jsx'
 import { Badge, Loaded, Problem, Title, useAction, useLoad } from '../components/ui.jsx'
 import { day, label, nights, rupees } from '../format.js'
 import { pay } from '../payment.js'
@@ -29,7 +30,7 @@ export default function Booking() {
         {(b) => (
           <>
             {location.state?.justBooked && b.status === 'REQUESTED' && <p className="thanks" role="status">Your seats are held. We will call {b.contactPhone} to confirm.</p>}
-            {location.state?.justBooked && b.status === 'CONFIRMED' && <p className="thanks" role="status">Your tour is confirmed. Start packing.</p>}
+            {location.state?.justBooked && b.status === 'CONFIRMED' && <p className="thanks" role="status">Your tour is confirmed.</p>}
             <Title>{b.title}</Title>
             <p className="row"><Badge code={b.status} /><span className="muted">Booking {b.bookingNo}</span></p>
             <Problem>{error}</Problem>
@@ -37,7 +38,7 @@ export default function Booking() {
             {b.paymentStatus === 'REFUND_DUE' && <p className="notice">Your refund is being worked out under the <Link to="/policies/tours">tour cancellation policy</Link>.</p>}
             <div className="split">
               <div>
-                <img className="banner" src={picture(b.imageUrl)} alt="" width="1000" height="700" />
+                <Photo className="banner" src={b.imageUrl} ratio={0.42} sizes="(max-width: 900px) 100vw, 65vw" />
                 <h2>Travellers</h2>
                 <ul>{b.travellers.map((t, i) => <li key={i}>{t.name}, {t.age}</li>)}</ul>
                 {b.notes && <><h2>Your note</h2><p>{b.notes}</p></>}

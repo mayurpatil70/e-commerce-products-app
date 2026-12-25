@@ -13,11 +13,11 @@ export const SITE = {
 }
 
 export const MOMENTS = [
-  { id: 'wedding', label: 'Wedding guest', art: 'anarkali-indigo' },
-  { id: 'festive', label: 'Festive days', art: 'sharara-marigold' },
-  { id: 'everyday', label: 'Everyday', art: 'coord-green' },
-  { id: 'gifting', label: 'Gifting', art: 'diya' },
-  { id: 'travel', label: 'Travel ready', art: 'trolley' },
+  { id: 'wedding', label: 'Wedding guest', photo: 'https://images.unsplash.com/photo-1746372283841-dbb3838f9935' },
+  { id: 'festive', label: 'Festive', photo: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b' },
+  { id: 'everyday', label: 'Everyday', photo: 'https://images.unsplash.com/photo-1693023656257-87c142566ad3' },
+  { id: 'gifting', label: 'Gifting', photo: 'https://images.unsplash.com/photo-1575989762363-c7ce0137427a' },
+  { id: 'travel', label: 'Travel', photo: 'https://images.unsplash.com/photo-1673505705680-36437a06ee27' },
 ]
 
 export const THEMES = [

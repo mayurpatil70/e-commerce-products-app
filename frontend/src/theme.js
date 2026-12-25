@@ -20,7 +20,7 @@ const shown = () => (choice === 'auto' ? (system.matches ? 'dark' : 'light') : c
 function apply() {
   const theme = shown()
   document.documentElement.dataset.theme = theme
-  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#12142b' : '#eef0f8'
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#121212' : '#ffffff'
   listeners.forEach((tell) => tell())
 }
 system.addEventListener('change', apply)

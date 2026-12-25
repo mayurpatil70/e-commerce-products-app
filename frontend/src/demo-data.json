@@ -2,352 +2,83 @@
  "categories": [
   {
    "id": 1,
-   "slug": "womens-ethnic",
-   "name": "Women's ethnic",
-   "imageUrl": "/art/kurta-rani.svg",
+   "slug": "women",
+   "name": "Women",
+   "imageUrl": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb",
    "sortOrder": 1
   },
   {
    "id": 2,
-   "slug": "mens-ethnic",
-   "name": "Men's ethnic",
-   "imageUrl": "/art/nehru-teal.svg",
+   "slug": "men",
+   "name": "Men",
+   "imageUrl": "https://images.unsplash.com/photo-1727835523545-70ee992b5763",
    "sortOrder": 2
   },
   {
    "id": 3,
    "slug": "kids",
    "name": "Kids",
-   "imageUrl": "/art/lehenga-coral.svg",
+   "imageUrl": "https://images.unsplash.com/photo-1735416885799-62d9108b30f1",
    "sortOrder": 3
   },
   {
    "id": 4,
-   "slug": "jewellery-juttis",
-   "name": "Jewellery and juttis",
-   "imageUrl": "/art/jhumka.svg",
+   "slug": "jewellery-footwear",
+   "name": "Jewellery and footwear",
+   "imageUrl": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed",
    "sortOrder": 4
   },
   {
    "id": 5,
-   "slug": "fragrance",
-   "name": "Fragrance",
-   "imageUrl": "/art/attar.svg",
+   "slug": "home",
+   "name": "Home",
+   "imageUrl": "https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b",
    "sortOrder": 5
   },
   {
    "id": 6,
-   "slug": "home-kitchen",
-   "name": "Home and kitchen",
-   "imageUrl": "/art/mugs.svg",
+   "slug": "fragrance-care",
+   "name": "Fragrance and care",
+   "imageUrl": "https://images.unsplash.com/photo-1608571423539-e951b9b3871e",
    "sortOrder": 6
   },
   {
    "id": 7,
-   "slug": "gadgets",
-   "name": "Gadgets",
-   "imageUrl": "/art/earbuds.svg",
+   "slug": "bags-accessories",
+   "name": "Bags and accessories",
+   "imageUrl": "https://images.unsplash.com/photo-1639597784714-4905e95de813",
    "sortOrder": 7
-  },
-  {
-   "id": 8,
-   "slug": "travel-gear",
-   "name": "Travel gear",
-   "imageUrl": "/art/trolley.svg",
-   "sortOrder": 8
   }
  ],
  "products": [
   {
-   "name": "Rani pink block-print kurta set",
-   "slug": "rani-pink-block-print-kurta-set",
-   "category": "womens-ethnic",
-   "moment": "everyday",
-   "mrp": 2299,
-   "price": 1499,
-   "imageUrl": "/art/kurta-rani.svg",
-   "description": "A straight cotton kurta with matching pants and a light dupatta, printed with small booti motifs.",
-   "details": "Fabric: 100% cotton\nSet: kurta, pants and dupatta\nFit: regular, calf length\nCare: hand wash cold, dry in shade",
+   "name": "Kanjivaram-style silk saree in red and orange",
+   "slug": "kanjivaram-style-silk-saree-in-red-and-orange",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 12999,
+   "price": 8999,
+   "imageUrl": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb",
+   "images": [],
+   "description": "Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.",
+   "details": "Fabric: art silk with zari-look weave\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
    "age": 0,
    "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "Standard"
    ],
-   "stock": 25
+   "stock": 40
   },
   {
-   "name": "Teal block-print kurta set",
-   "slug": "teal-block-print-kurta-set",
-   "category": "womens-ethnic",
-   "moment": "everyday",
-   "mrp": 2299,
-   "price": 1549,
-   "imageUrl": "/art/kurta-teal.svg",
-   "description": "Our straight kurta set in a cool teal, made for long office days.",
-   "details": "Fabric: 100% cotton\nSet: kurta, pants and dupatta\nFit: regular\nCare: hand wash cold, dry in shade",
-   "age": 23,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Indigo flared Anarkali",
-   "slug": "indigo-flared-anarkali",
-   "category": "womens-ethnic",
+   "name": "Embroidered bridal lehenga set",
+   "slug": "embroidered-bridal-lehenga-set",
+   "category": "women",
    "moment": "wedding",
-   "mrp": 4999,
-   "price": 3299,
-   "imageUrl": "/art/anarkali-indigo.svg",
-   "description": "A floor-sweeping Anarkali with a gold-tone border that moves well on the dance floor.",
-   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
-   "age": 46,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Emerald flared Anarkali",
-   "slug": "emerald-flared-anarkali",
-   "category": "womens-ethnic",
-   "moment": "festive",
-   "mrp": 4999,
-   "price": 3399,
-   "imageUrl": "/art/anarkali-emerald.svg",
-   "description": "Deep green with a wide gold-tone border. Easy to dress up with jhumkas.",
-   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
-   "age": 6,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Marigold peplum sharara set",
-   "slug": "marigold-peplum-sharara-set",
-   "category": "womens-ethnic",
-   "moment": "festive",
-   "mrp": 4499,
-   "price": 2999,
-   "imageUrl": "/art/sharara-marigold.svg",
-   "description": "A short peplum top over a wide sharara, in the yellow every haldi needs.",
-   "details": "Fabric: chinon with cotton lining\nSet: peplum top, sharara and dupatta\nFit: relaxed\nCare: dry clean only",
-   "age": 29,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Wine flared Anarkali",
-   "slug": "wine-flared-anarkali",
-   "category": "womens-ethnic",
-   "moment": "wedding",
-   "mrp": 5299,
-   "price": 3599,
-   "imageUrl": "/art/anarkali-wine.svg",
-   "description": "A rich wine shade for evening functions.",
-   "details": "Fabric: georgette with cotton lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
-   "age": 52,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Parrot green co-ord set",
-   "slug": "parrot-green-co-ord-set",
-   "category": "womens-ethnic",
-   "moment": "everyday",
-   "mrp": 1999,
-   "price": 1299,
-   "imageUrl": "/art/coord-green.svg",
-   "description": "A collared shirt and straight pants that work together or apart.",
-   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
-   "age": 12,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Coral peplum sharara set",
-   "slug": "coral-peplum-sharara-set",
-   "category": "womens-ethnic",
-   "moment": "wedding",
-   "mrp": 4499,
-   "price": 3099,
-   "imageUrl": "/art/sharara-coral.svg",
-   "description": "A short peplum top and wide sharara for mehendi afternoons.",
-   "details": "Fabric: chinon with cotton lining\nSet: peplum top, sharara and dupatta\nFit: relaxed\nCare: dry clean only",
-   "age": 35,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Plum velvet farshi suit",
-   "slug": "plum-velvet-farshi-suit",
-   "category": "womens-ethnic",
-   "moment": "wedding",
-   "mrp": 6499,
-   "price": 4499,
-   "imageUrl": "/art/farshi-plum.svg",
-   "description": "A short velvet kurta with a trailing farshi salwar, made for winter weddings.",
-   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
-   "age": 58,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Lilac co-ord set",
-   "slug": "lilac-co-ord-set",
-   "category": "womens-ethnic",
-   "moment": "everyday",
-   "mrp": 1999,
-   "price": 1349,
-   "imageUrl": "/art/coord-lilac.svg",
-   "description": "Soft lilac, sharp collar, pockets on both sides.",
-   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
-   "age": 18,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Sky blue cotton kurta pajama",
-   "slug": "sky-blue-cotton-kurta-pajama",
-   "category": "mens-ethnic",
-   "moment": "festive",
-   "mrp": 1899,
-   "price": 1199,
-   "imageUrl": "/art/menkurta-sky.svg",
-   "description": "A breathable long kurta with a plain placket and white pajama.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
-   "age": 41,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Rust co-ord set",
-   "slug": "rust-co-ord-set",
-   "category": "womens-ethnic",
-   "moment": "travel",
-   "mrp": 1999,
-   "price": 1299,
-   "imageUrl": "/art/coord-rust.svg",
-   "description": "Does not crease much, so it travels well.",
-   "details": "Fabric: viscose linen blend\nSet: shirt and pants\nFit: relaxed\nCare: machine wash gentle",
-   "age": 1,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Peacock Nehru jacket",
-   "slug": "peacock-nehru-jacket",
-   "category": "mens-ethnic",
-   "moment": "wedding",
-   "mrp": 2999,
-   "price": 1999,
-   "imageUrl": "/art/nehru-teal.svg",
-   "description": "A lined band-collar jacket that dresses up any plain kurta.",
-   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
-   "age": 24,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Midnight velvet farshi suit",
-   "slug": "midnight-velvet-farshi-suit",
-   "category": "womens-ethnic",
-   "moment": "wedding",
-   "mrp": 6499,
-   "price": 4699,
-   "imageUrl": "/art/farshi-midnight.svg",
-   "description": "Midnight blue velvet with a trailing farshi salwar.",
-   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
-   "age": 47,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Marigold haldi kurta",
-   "slug": "marigold-haldi-kurta",
-   "category": "mens-ethnic",
-   "moment": "festive",
-   "mrp": 1599,
-   "price": 999,
-   "imageUrl": "/art/menkurta-marigold.svg",
-   "description": "A light yellow kurta for haldi mornings and Onam lunches.",
-   "details": "Fabric: 100% cotton\nSet: kurta only\nFit: regular\nCare: machine wash cold",
+   "mrp": 34999,
+   "price": 24999,
+   "imageUrl": "https://images.unsplash.com/photo-1746372283841-dbb3838f9935",
+   "images": [],
+   "description": "Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.",
+   "details": "Fabric: velvet and art silk\nSet: lehenga, blouse, two dupattas\nWork: thread, sequin and stone\nCare: dry clean only",
    "age": 7,
    "sizes": [
     "S",
@@ -356,19 +87,20 @@
     "XL",
     "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Bottle green velvet farshi suit",
-   "slug": "bottle-green-velvet-farshi-suit",
-   "category": "womens-ethnic",
+   "name": "White gota sharara set with net dupatta",
+   "slug": "white-gota-sharara-set-with-net-dupatta",
+   "category": "women",
    "moment": "festive",
    "mrp": 6499,
-   "price": 4599,
-   "imageUrl": "/art/farshi-green.svg",
-   "description": "Winter velvet in bottle green with gold-tone borders.",
-   "details": "Fabric: velvet with satin lining\nSet: kurta, farshi salwar and dupatta\nFit: regular\nCare: dry clean only",
-   "age": 30,
+   "price": 4499,
+   "imageUrl": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b",
+   "images": [],
+   "description": "Tiered sharara and short kurta in soft white, finished with a gold-edged net dupatta.",
+   "details": "Fabric: georgette, net dupatta\nSet: kurta, sharara, dupatta\nFit: relaxed\nCare: dry clean only",
+   "age": 14,
    "sizes": [
     "S",
     "M",
@@ -376,38 +108,20 @@
     "XL",
     "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Coral girls lehenga choli",
-   "slug": "coral-girls-lehenga-choli",
-   "category": "kids",
-   "moment": "festive",
-   "mrp": 2499,
-   "price": 1699,
-   "imageUrl": "/art/lehenga-coral.svg",
-   "description": "A soft-lined lehenga that lets her run, spin and sit through a long pooja.",
-   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
-   "age": 53,
-   "sizes": [
-    "2-3 yrs",
-    "4-5 yrs",
-    "6-7 yrs",
-    "8-9 yrs"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Maroon Nehru jacket",
-   "slug": "maroon-nehru-jacket",
-   "category": "mens-ethnic",
+   "name": "Marigold lehenga with peach dupatta",
+   "slug": "marigold-lehenga-with-peach-dupatta",
+   "category": "women",
    "moment": "wedding",
-   "mrp": 2999,
-   "price": 2099,
-   "imageUrl": "/art/nehru-maroon.svg",
-   "description": "A band-collar jacket for the groom's side of the family.",
-   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
-   "age": 13,
+   "mrp": 9999,
+   "price": 6999,
+   "imageUrl": "https://images.unsplash.com/photo-1574847872646-abff244bbd87",
+   "images": [],
+   "description": "Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.",
+   "details": "Fabric: georgette, satin blouse\nSet: lehenga, blouse, dupatta\nFit: high waist, full flare\nCare: dry clean only",
+   "age": 21,
    "sizes": [
     "S",
     "M",
@@ -415,114 +129,122 @@
     "XL",
     "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Boys kurta and pajama in green",
-   "slug": "boys-kurta-and-pajama-in-green",
-   "category": "kids",
+   "name": "Purple silk saree with gold border",
+   "slug": "purple-silk-saree-with-gold-border",
+   "category": "women",
    "moment": "festive",
-   "mrp": 1499,
-   "price": 899,
-   "imageUrl": "/art/menkurta-green.svg",
-   "description": "An easy pull-on kurta with coconut-shell buttons.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
-   "age": 36,
-   "sizes": [
-    "2-3 yrs",
-    "4-5 yrs",
-    "6-7 yrs",
-    "8-9 yrs"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Olive Nehru jacket",
-   "slug": "olive-nehru-jacket",
-   "category": "mens-ethnic",
-   "moment": "festive",
-   "mrp": 2799,
-   "price": 1899,
-   "imageUrl": "/art/nehru-olive.svg",
-   "description": "Quiet olive that goes with white, cream or black.",
-   "details": "Fabric: jute cotton blend\nSet: jacket only\nFit: tailored\nCare: dry clean only",
-   "age": 59,
-   "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Gold-tone jhumka earrings",
-   "slug": "gold-tone-jhumka-earrings",
-   "category": "jewellery-juttis",
-   "moment": "gifting",
-   "mrp": 999,
-   "price": 549,
-   "imageUrl": "/art/jhumka.svg",
-   "description": "Light bell jhumkas with a pearl fringe.",
-   "details": "Material: brass alloy, gold-tone finish\nWeight: 18 g for the pair\nCare: keep dry, store in the pouch",
-   "age": 19,
+   "mrp": 7999,
+   "price": 5499,
+   "imageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c",
+   "images": [],
+   "description": "Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.",
+   "details": "Fabric: art silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
+   "age": 28,
    "sizes": [
     "Standard"
    ],
-   "stock": 60
+   "stock": 40
   },
   {
-   "name": "Lavender cotton kurta pajama",
-   "slug": "lavender-cotton-kurta-pajama",
-   "category": "mens-ethnic",
-   "moment": "wedding",
-   "mrp": 1899,
-   "price": 1249,
-   "imageUrl": "/art/menkurta-lavender.svg",
-   "description": "A light lavender kurta for day weddings.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
-   "age": 42,
+   "name": "Navy Jamdani-style saree",
+   "slug": "navy-jamdani-style-saree",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 6999,
+   "price": 4799,
+   "imageUrl": "https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e",
+   "images": [],
+   "description": "Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.",
+   "details": "Fabric: cotton silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
+   "age": 35,
    "sizes": [
-    "S",
-    "M",
-    "L",
-    "XL",
-    "XXL"
+    "Standard"
    ],
-   "stock": 25
+   "stock": 40
   },
   {
-   "name": "Embroidered juttis in rani pink",
-   "slug": "embroidered-juttis-in-rani-pink",
-   "category": "jewellery-juttis",
-   "moment": "wedding",
-   "mrp": 1799,
-   "price": 1199,
-   "imageUrl": "/art/juttis.svg",
-   "description": "Cushioned juttis with thread work across the toe.",
-   "details": "Upper: embroidered fabric\nSole: resin with padded insole\nCare: wipe with a dry cloth",
-   "age": 2,
-   "sizes": [
-    "UK 4",
-    "UK 5",
-    "UK 6",
-    "UK 7",
-    "UK 8"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Mint cotton kurta pajama",
-   "slug": "mint-cotton-kurta-pajama",
-   "category": "mens-ethnic",
+   "name": "Teal cotton saree with yellow pallu",
+   "slug": "teal-cotton-saree-with-yellow-pallu",
+   "category": "women",
    "moment": "everyday",
-   "mrp": 1799,
-   "price": 1099,
-   "imageUrl": "/art/menkurta-mint.svg",
-   "description": "Soft washed cotton for Sunday lunches.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
-   "age": 25,
+   "mrp": 2999,
+   "price": 1999,
+   "imageUrl": "https://images.unsplash.com/photo-1693023656257-87c142566ad3",
+   "images": [],
+   "description": "Handloom-style cotton that softens with every wash. Easy to drape for work.",
+   "details": "Fabric: 100% cotton\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: hand wash cold, dry in shade",
+   "age": 41,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Charcoal linen saree with pink border",
+   "slug": "charcoal-linen-saree-with-pink-border",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 3499,
+   "price": 2299,
+   "imageUrl": "https://images.unsplash.com/photo-1758119461027-44f323ed6b4c",
+   "images": [],
+   "description": "Sheer linen-cotton saree in charcoal with a narrow pink border.",
+   "details": "Fabric: linen cotton blend\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: hand wash cold, dry in shade",
+   "age": 46,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Printed satin saree in indigo and rust",
+   "slug": "printed-satin-saree-in-indigo-and-rust",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 2499,
+   "price": 1599,
+   "imageUrl": "https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb",
+   "images": [],
+   "description": "All-over printed saree with a fluid fall and a plain navy border.",
+   "details": "Fabric: satin georgette\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean recommended",
+   "age": 50,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Cream paisley saree with green border",
+   "slug": "cream-paisley-saree-with-green-border",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 2799,
+   "price": 1799,
+   "imageUrl": "https://images.unsplash.com/photo-1739429942851-9083ee185d3d",
+   "images": [],
+   "description": "Cream saree with small paisley prints and a patterned green and purple border.",
+   "details": "Fabric: cotton silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean recommended",
+   "age": 53,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Emerald floor-length gown",
+   "slug": "emerald-floor-length-gown",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 11999,
+   "price": 8499,
+   "imageUrl": "https://images.unsplash.com/photo-1619715613791-89d35b51ff81",
+   "images": [],
+   "description": "Layered emerald gown with an embroidered bodice and full sleeves.",
+   "details": "Fabric: organza and satin\nLining: full\nWork: thread and bead\nCare: dry clean only",
+   "age": 55,
    "sizes": [
     "S",
     "M",
@@ -530,36 +252,63 @@
     "XL",
     "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Lac bangles, set of 12",
-   "slug": "lac-bangles-set-of-12",
-   "category": "jewellery-juttis",
-   "moment": "festive",
-   "mrp": 799,
-   "price": 449,
-   "imageUrl": "/art/bangles.svg",
-   "description": "A mixed stack of marigold, pink and green bangles.",
-   "details": "Material: lac on metal base\nSet: 12 bangles\nCare: keep away from water",
-   "age": 48,
+   "name": "Crimson Anarkali with dupatta",
+   "slug": "crimson-anarkali-with-dupatta",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 8999,
+   "price": 5999,
+   "imageUrl": "https://images.unsplash.com/photo-1668371679302-a8ec781e876e",
+   "images": [],
+   "description": "Floor-length crimson Anarkali with gold-tone detailing at the neck and sleeves.",
+   "details": "Fabric: georgette with lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
+   "age": 57,
    "sizes": [
-    "2.4",
-    "2.6",
-    "2.8"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Blush pink kurta",
-   "slug": "blush-pink-kurta",
-   "category": "mens-ethnic",
-   "moment": "festive",
-   "mrp": 1599,
-   "price": 1049,
-   "imageUrl": "/art/menkurta-blush.svg",
-   "description": "A gentle pink with white buttons.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
+   "name": "Ivory embroidered sherwani with stole",
+   "slug": "ivory-embroidered-sherwani-with-stole",
+   "category": "men",
+   "moment": "wedding",
+   "mrp": 24999,
+   "price": 17999,
+   "imageUrl": "https://images.unsplash.com/photo-1783188223691-8a233ee51cd8",
+   "images": [
+    "https://images.unsplash.com/photo-1783188223239-d27dbdd0b95a"
+   ],
+   "description": "Ivory sherwani with tonal thread work from collar to hem, with a matching stole.",
+   "details": "Fabric: art silk with lining\nSet: sherwani and stole\nFit: tailored\nCare: dry clean only",
+   "age": 1,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "White wedding sherwani with red stole",
+   "slug": "white-wedding-sherwani-with-red-stole",
+   "category": "men",
+   "moment": "wedding",
+   "mrp": 27999,
+   "price": 19999,
+   "imageUrl": "https://images.unsplash.com/photo-1760080838961-4208536db385",
+   "images": [],
+   "description": "Fully embroidered white sherwani with a red velvet stole. Turban and necklace are not included.",
+   "details": "Fabric: art silk with lining\nSet: sherwani and stole\nFit: tailored\nCare: dry clean only",
    "age": 8,
    "sizes": [
     "S",
@@ -568,141 +317,388 @@
     "XL",
     "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Mogra attar roll-on, 10 ml",
-   "slug": "mogra-attar-roll-on-10-ml",
-   "category": "fragrance",
-   "moment": "gifting",
-   "mrp": 699,
-   "price": 449,
-   "imageUrl": "/art/attar.svg",
-   "description": "Night-blooming jasmine in an alcohol-free oil.",
-   "details": "Volume: 10 ml\nType: alcohol-free attar\nUse: apply on wrists and neck",
-   "age": 31,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Aqua girls lehenga choli",
-   "slug": "aqua-girls-lehenga-choli",
-   "category": "kids",
+   "name": "Navy achkan with white trousers",
+   "slug": "navy-achkan-with-white-trousers",
+   "category": "men",
    "moment": "wedding",
-   "mrp": 2599,
-   "price": 1799,
-   "imageUrl": "/art/lehenga-aqua.svg",
-   "description": "A cool aqua skirt with a dotted cotton choli.",
-   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
-   "age": 54,
+   "mrp": 7999,
+   "price": 5499,
+   "imageUrl": "https://images.unsplash.com/photo-1785613590152-63d713bc94b4",
+   "images": [],
+   "description": "Band-collar achkan in a linen look with metal buttons and slim white trousers.",
+   "details": "Fabric: linen blend\nSet: achkan and trousers\nFit: tailored\nCare: dry clean only",
+   "age": 15,
    "sizes": [
-    "2-3 yrs",
-    "4-5 yrs",
-    "6-7 yrs",
-    "8-9 yrs"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Oudh and rose eau de parfum, 50 ml",
-   "slug": "oudh-and-rose-eau-de-parfum-50-ml",
-   "category": "fragrance",
-   "moment": "gifting",
+   "name": "Pista mirror-work kurta",
+   "slug": "pista-mirror-work-kurta",
+   "category": "men",
+   "moment": "festive",
+   "mrp": 3999,
+   "price": 2799,
+   "imageUrl": "https://images.unsplash.com/photo-1727835523545-70ee992b5763",
+   "images": [],
+   "description": "Pale green kurta with allover Lucknowi-style embroidery and small mirrors.",
+   "details": "Fabric: viscose georgette\nSet: kurta only\nFit: regular\nCare: dry clean only",
+   "age": 22,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Pink sequin-work kurta",
+   "slug": "pink-sequin-work-kurta",
+   "category": "men",
+   "moment": "festive",
+   "mrp": 3999,
+   "price": 2699,
+   "imageUrl": "https://images.unsplash.com/photo-1727835523550-18478cacefa2",
+   "images": [],
+   "description": "Soft pink kurta with sequin work in running vines across the front.",
+   "details": "Fabric: viscose georgette\nSet: kurta only\nFit: regular\nCare: dry clean only",
+   "age": 29,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Royal blue Pathani suit",
+   "slug": "royal-blue-pathani-suit",
+   "category": "men",
+   "moment": "festive",
+   "mrp": 2999,
+   "price": 1999,
+   "imageUrl": "https://images.unsplash.com/photo-1770359993283-a2c2f386584e",
+   "images": [],
+   "description": "Collared Pathani kurta with tonal embroidery on the placket and matching salwar.",
+   "details": "Fabric: cotton blend\nSet: kurta and salwar\nFit: regular\nCare: machine wash cold",
+   "age": 36,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Black kurta with textured waistcoat",
+   "slug": "black-kurta-with-textured-waistcoat",
+   "category": "men",
+   "moment": "festive",
+   "mrp": 4999,
+   "price": 3499,
+   "imageUrl": "https://images.unsplash.com/photo-1744551358303-46edae8b374b",
+   "images": [],
+   "description": "All-black set with a self-textured waistcoat for evening functions.",
+   "details": "Fabric: cotton blend\nSet: kurta and waistcoat\nFit: slim\nCare: dry clean only",
+   "age": 42,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Wine textured kurta",
+   "slug": "wine-textured-kurta",
+   "category": "men",
+   "moment": "everyday",
    "mrp": 1999,
    "price": 1299,
-   "imageUrl": "/art/perfume.svg",
-   "description": "Rose on top, warm oudh underneath.",
-   "details": "Volume: 50 ml\nType: eau de parfum\nCare: keep away from heat and light",
-   "age": 14,
+   "imageUrl": "https://images.unsplash.com/photo-1628250521470-28c1fc54616c",
+   "images": [],
+   "description": "Knee-length kurta in a woven wine texture with a plain placket.",
+   "details": "Fabric: 100% cotton\nSet: kurta only\nFit: regular\nCare: machine wash cold",
+   "age": 47,
    "sizes": [
-    "Standard"
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
    ],
-   "stock": 60
+   "stock": 15
   },
   {
-   "name": "Lilac girls lehenga choli",
-   "slug": "lilac-girls-lehenga-choli",
+   "name": "Lemon cotton kurta",
+   "slug": "lemon-cotton-kurta",
+   "category": "men",
+   "moment": "everyday",
+   "mrp": 1499,
+   "price": 999,
+   "imageUrl": "https://images.unsplash.com/photo-1701365676249-9d7ab5022dec",
+   "images": [],
+   "description": "Light cotton kurta with a chest pocket and pearl-finish buttons.",
+   "details": "Fabric: 100% cotton\nSet: kurta only\nFit: regular\nCare: machine wash cold",
+   "age": 51,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Pink polka dot dress",
+   "slug": "pink-polka-dot-dress",
    "category": "kids",
    "moment": "festive",
-   "mrp": 2499,
-   "price": 1749,
-   "imageUrl": "/art/lehenga-lilac.svg",
-   "description": "Twirl-ready lilac with a soft lining that does not itch.",
-   "details": "Fabric: cotton silk with cotton lining\nSet: lehenga, choli and dupatta\nFit: elastic waist\nCare: hand wash cold",
-   "age": 37,
+   "mrp": 1799,
+   "price": 1199,
+   "imageUrl": "https://images.unsplash.com/photo-1735416885799-62d9108b30f1",
+   "images": [],
+   "description": "Long-sleeved cotton dress with a rounded collar and gathered yoke.",
+   "details": "Fabric: 100% cotton\nFastening: back button\nCare: machine wash cold",
+   "age": 2,
    "sizes": [
     "2-3 yrs",
     "4-5 yrs",
-    "6-7 yrs",
-    "8-9 yrs"
+    "6-7 yrs"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Brass diya, set of 4",
-   "slug": "brass-diya-set-of-4",
-   "category": "home-kitchen",
-   "moment": "gifting",
+   "name": "Ivory lace party dress",
+   "slug": "ivory-lace-party-dress",
+   "category": "kids",
+   "moment": "wedding",
+   "mrp": 2499,
+   "price": 1699,
+   "imageUrl": "https://images.unsplash.com/photo-1544586947-3e09d1a036f1",
+   "images": [],
+   "description": "Sleeveless party dress with a lace overlay and a lined skirt.",
+   "details": "Fabric: polyester lace, cotton lining\nFastening: back zip\nCare: hand wash cold",
+   "age": 9,
+   "sizes": [
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Strawberry print cotton dress",
+   "slug": "strawberry-print-cotton-dress",
+   "category": "kids",
+   "moment": "everyday",
    "mrp": 1299,
    "price": 849,
-   "imageUrl": "/art/diya.svg",
-   "description": "Hand-finished brass diyas for the pooja shelf or the window ledge.",
-   "details": "Material: brass\nSet: 4 diyas\nCare: clean with tamarind or brass polish",
-   "age": 60,
+   "imageUrl": "https://images.unsplash.com/photo-1572005700111-a96a2cb503c2",
+   "images": [],
+   "description": "Soft jersey dress with flutter sleeves and a red scalloped edge.",
+   "details": "Fabric: cotton jersey\nFastening: back snap\nCare: machine wash cold",
+   "age": 16,
    "sizes": [
-    "Standard"
+    "2-3 yrs",
+    "4-5 yrs",
+    "6-7 yrs"
    ],
-   "stock": 60
+   "stock": 15
   },
   {
-   "name": "Boys kurta and pajama in blue",
-   "slug": "boys-kurta-and-pajama-in-blue",
+   "name": "Floral romper with lace trim",
+   "slug": "floral-romper-with-lace-trim",
+   "category": "kids",
+   "moment": "gifting",
+   "mrp": 1199,
+   "price": 799,
+   "imageUrl": "https://images.unsplash.com/photo-1572005658511-783ef941af3b",
+   "images": [],
+   "description": "Blue floral romper with lace at the sleeves and hem.",
+   "details": "Fabric: cotton jersey\nFastening: snap base\nCare: machine wash cold",
+   "age": 23,
+   "sizes": [
+    "6-12 months",
+    "12-18 months",
+    "18-24 months"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Ruffle top and striped shorts set",
+   "slug": "ruffle-top-and-striped-shorts-set",
    "category": "kids",
    "moment": "everyday",
    "mrp": 1499,
-   "price": 949,
-   "imageUrl": "/art/menkurta-blue.svg",
-   "description": "Pull-on kurta for school functions and family photos.",
-   "details": "Fabric: 100% cotton\nSet: kurta and pajama\nFit: regular\nCare: machine wash cold",
-   "age": 20,
+   "price": 999,
+   "imageUrl": "https://images.unsplash.com/photo-1777397660834-67c6d0eabe15",
+   "images": [],
+   "description": "Cream ruffle top with striped bloomers. Sandals and toy camera are not included.",
+   "details": "Fabric: cotton muslin\nSet: top and shorts\nCare: machine wash cold",
+   "age": 30,
    "sizes": [
-    "2-3 yrs",
-    "4-5 yrs",
-    "6-7 yrs",
-    "8-9 yrs"
+    "6-12 months",
+    "12-18 months",
+    "18-24 months"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Block-print cushion covers, set of 5",
-   "slug": "block-print-cushion-covers-set-of-5",
-   "category": "home-kitchen",
+   "name": "Animal print bodysuits, set of 3",
+   "slug": "animal-print-bodysuits-set-of-3",
+   "category": "kids",
    "moment": "gifting",
+   "mrp": 1299,
+   "price": 899,
+   "imageUrl": "https://images.unsplash.com/photo-1569974641446-22542de88536",
+   "images": [],
+   "description": "Short-sleeved bodysuits in three light prints with an envelope neck.",
+   "details": "Fabric: 100% cotton\nSet: 3 bodysuits\nCare: machine wash cold",
+   "age": 37,
+   "sizes": [
+    "6-12 months",
+    "12-18 months",
+    "18-24 months"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Temple necklace and earring set",
+   "slug": "temple-necklace-and-earring-set",
+   "category": "jewellery-footwear",
+   "moment": "wedding",
+   "mrp": 4999,
+   "price": 3299,
+   "imageUrl": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed",
+   "images": [],
+   "description": "Gold-tone temple necklace with ruby-coloured stones and matching earrings.",
+   "details": "Material: brass alloy, gold-tone plating\nSet: necklace and earrings\nCare: keep dry, store in the box",
+   "age": 3,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Ruby-tone drop earrings",
+   "slug": "ruby-tone-drop-earrings",
+   "category": "jewellery-footwear",
+   "moment": "festive",
    "mrp": 1499,
    "price": 899,
-   "imageUrl": "/art/cushion.svg",
-   "description": "Indigo and white covers with a hidden zip.",
-   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
-   "age": 43,
+   "imageUrl": "https://images.unsplash.com/photo-1671642883395-0ab89c3ac890",
+   "images": [],
+   "description": "Teardrop earrings with deep red stones and a crystal border.",
+   "details": "Material: alloy, gold-tone plating\nLength: 5 cm\nCare: keep dry",
+   "age": 10,
    "sizes": [
-    "16 x 16 in",
-    "18 x 18 in"
+    "Standard"
    ],
-   "stock": 25
+   "stock": 40
   },
   {
-   "name": "Peacock blue juttis",
-   "slug": "peacock-blue-juttis",
-   "category": "jewellery-juttis",
+   "name": "Sapphire-tone statement earrings",
+   "slug": "sapphire-tone-statement-earrings",
+   "category": "jewellery-footwear",
    "moment": "festive",
-   "mrp": 1799,
-   "price": 1249,
-   "imageUrl": "/art/juttis-peacock.svg",
-   "description": "Cushioned juttis in peacock blue with marigold thread work.",
-   "details": "Upper: embroidered fabric\nSole: resin with padded insole\nCare: wipe with a dry cloth",
-   "age": 3,
+   "mrp": 1699,
+   "price": 999,
+   "imageUrl": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908",
+   "images": [],
+   "description": "Oval crystal earrings with a blue centre stone.",
+   "details": "Material: alloy, rhodium-tone plating\nLength: 6 cm\nCare: keep dry",
+   "age": 17,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Layered pendant necklace",
+   "slug": "layered-pendant-necklace",
+   "category": "jewellery-footwear",
+   "moment": "everyday",
+   "mrp": 1299,
+   "price": 799,
+   "imageUrl": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f",
+   "images": [],
+   "description": "Two chains with a blue-green crystal and a crescent pendant.",
+   "details": "Material: alloy, gold-tone plating\nSet: two chains\nCare: keep dry",
+   "age": 24,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Halo ring in two-tone finish",
+   "slug": "halo-ring-in-two-tone-finish",
+   "category": "jewellery-footwear",
+   "moment": "gifting",
+   "mrp": 1999,
+   "price": 1199,
+   "imageUrl": "https://images.unsplash.com/photo-1605100804763-247f67b3557e",
+   "images": [],
+   "description": "Split-band ring with a round stone in a rose gold-tone halo.",
+   "details": "Material: alloy with cubic zirconia\nSizes: Indian ring sizes\nCare: keep dry",
+   "age": 31,
+   "sizes": [
+    "12",
+    "14",
+    "16",
+    "18"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Crystal vine bracelet",
+   "slug": "crystal-vine-bracelet",
+   "category": "jewellery-footwear",
+   "moment": "gifting",
+   "mrp": 1599,
+   "price": 949,
+   "imageUrl": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a",
+   "images": [],
+   "description": "Slim bracelet with crystal-set links and a push clasp.",
+   "details": "Material: alloy, gold-tone plating\nLength: 18 cm\nCare: keep dry",
+   "age": 38,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Teal velvet juttis with ghungroo",
+   "slug": "teal-velvet-juttis-with-ghungroo",
+   "category": "jewellery-footwear",
+   "moment": "festive",
+   "mrp": 1999,
+   "price": 1399,
+   "imageUrl": "https://images.unsplash.com/photo-1777980808039-c8be538797f0",
+   "images": [
+    "https://images.unsplash.com/photo-1777980808042-f0ac6e2c8a5f"
+   ],
+   "description": "Velvet juttis with a silver-tone ghungroo motif and a small pom-pom.",
+   "details": "Upper: velvet\nSole: leather-look resin\nInsole: cushioned\nCare: wipe with a dry cloth",
+   "age": 43,
    "sizes": [
     "UK 4",
     "UK 5",
@@ -710,477 +706,419 @@
     "UK 7",
     "UK 8"
    ],
-   "stock": 25
+   "stock": 15
   },
   {
-   "name": "Cutting chai mugs, set of 2",
-   "slug": "cutting-chai-mugs-set-of-2",
-   "category": "home-kitchen",
+   "name": "Orange phulkari juttis",
+   "slug": "orange-phulkari-juttis",
+   "category": "jewellery-footwear",
+   "moment": "festive",
+   "mrp": 1899,
+   "price": 1299,
+   "imageUrl": "https://images.unsplash.com/photo-1777980723342-3f841e08e45d",
+   "images": [],
+   "description": "Hand-embroidered floral juttis on a bright orange base.",
+   "details": "Upper: embroidered cotton\nSole: leather-look resin\nInsole: cushioned\nCare: wipe with a dry cloth",
+   "age": 48,
+   "sizes": [
+    "UK 4",
+    "UK 5",
+    "UK 6",
+    "UK 7",
+    "UK 8"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Tasselled cushions, set of 2",
+   "slug": "tasselled-cushions-set-of-2",
+   "category": "home",
    "moment": "gifting",
-   "mrp": 899,
-   "price": 599,
-   "imageUrl": "/art/mugs.svg",
-   "description": "Thick ceramic mugs that keep chai hot till the last sip.",
-   "details": "Material: glazed ceramic\nVolume: 280 ml each\nCare: microwave and dishwasher safe",
-   "age": 26,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Oxidised silver-tone jhumkas",
-   "slug": "oxidised-silver-tone-jhumkas",
-   "category": "jewellery-juttis",
-   "moment": "everyday",
-   "mrp": 899,
-   "price": 499,
-   "imageUrl": "/art/jhumka-silver.svg",
-   "description": "The pair that goes with every cotton kurta.",
-   "details": "Material: brass alloy, oxidised finish\nWeight: 18 g for the pair\nCare: keep dry, store in the pouch",
-   "age": 49,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Copper water bottle, 1 litre",
-   "slug": "copper-water-bottle-1-litre",
-   "category": "home-kitchen",
-   "moment": "everyday",
-   "mrp": 1299,
-   "price": 799,
-   "imageUrl": "/art/copperbottle.svg",
-   "description": "A leak-proof copper bottle with a hammered finish.",
-   "details": "Material: copper\nVolume: 1 litre\nCare: rinse with lemon and salt weekly",
-   "age": 9,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Tan leather-look wallet",
-   "slug": "tan-leather-look-wallet",
-   "category": "jewellery-juttis",
-   "moment": "gifting",
-   "mrp": 1299,
-   "price": 699,
-   "imageUrl": "/art/wallet.svg",
-   "description": "Six card slots, two note sections and a snap that stays shut.",
-   "details": "Material: vegan leather\nSlots: 6 cards, 2 notes\nCare: wipe with a damp cloth",
-   "age": 32,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Triply steel kadhai, 24 cm",
-   "slug": "triply-steel-kadhai-24-cm",
-   "category": "home-kitchen",
-   "moment": "everyday",
-   "mrp": 2799,
-   "price": 1899,
-   "imageUrl": "/art/kadhai.svg",
-   "description": "Heats evenly and works on gas and induction.",
-   "details": "Material: triply stainless steel\nCapacity: 2.5 litres\nCare: dishwasher safe",
-   "age": 55,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Khus attar roll-on, 10 ml",
-   "slug": "khus-attar-roll-on-10-ml",
-   "category": "fragrance",
-   "moment": "everyday",
-   "mrp": 699,
-   "price": 449,
-   "imageUrl": "/art/attar-khus.svg",
-   "description": "Cool, grassy vetiver for hot afternoons.",
-   "details": "Volume: 10 ml\nType: alcohol-free attar\nUse: apply on wrists and neck",
-   "age": 15,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "True wireless earbuds",
-   "slug": "true-wireless-earbuds",
-   "category": "gadgets",
-   "moment": "travel",
-   "mrp": 2999,
-   "price": 1599,
-   "imageUrl": "/art/earbuds.svg",
-   "description": "Pocket-size buds with a charging case.",
-   "details": "Battery: up to 24 hours with case\nCharging: USB-C\nWarranty: 1 year",
-   "age": 38,
-   "sizes": [
-    "White",
-    "Black"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Blue lotus eau de parfum, 50 ml",
-   "slug": "blue-lotus-eau-de-parfum-50-ml",
-   "category": "fragrance",
-   "moment": "gifting",
-   "mrp": 1999,
-   "price": 1349,
-   "imageUrl": "/art/perfume-lotus.svg",
-   "description": "Fresh and watery, with a clean musk finish.",
-   "details": "Volume: 50 ml\nType: eau de parfum\nCare: keep away from heat and light",
-   "age": 61,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Fitness smartwatch",
-   "slug": "fitness-smartwatch",
-   "category": "gadgets",
-   "moment": "everyday",
-   "mrp": 4999,
-   "price": 2499,
-   "imageUrl": "/art/smartwatch.svg",
-   "description": "Tracks steps, sleep and workouts, and shows your calls.",
-   "details": "Display: 1.8 inch\nBattery: up to 7 days\nWater rating: IP68\nWarranty: 1 year",
-   "age": 21,
-   "sizes": [
-    "Black",
-    "Rani pink"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Sandal and rose jar candle",
-   "slug": "sandal-and-rose-jar-candle",
-   "category": "fragrance",
-   "moment": "gifting",
-   "mrp": 999,
-   "price": 649,
-   "imageUrl": "/art/candle.svg",
-   "description": "Fills a living room without shouting.",
-   "details": "Burn time: about 35 hours\nWax: soy blend\nCare: trim the wick before lighting",
-   "age": 44,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Slim power bank, 10,000 mAh",
-   "slug": "slim-power-bank-10-000-mah",
-   "category": "gadgets",
-   "moment": "travel",
-   "mrp": 1999,
-   "price": 1199,
-   "imageUrl": "/art/powerbank.svg",
-   "description": "Charges two phones at once on long train rides.",
-   "details": "Capacity: 10,000 mAh\nPorts: 1 USB-C, 1 USB-A\nWarranty: 6 months",
+   "mrp": 2499,
+   "price": 1699,
+   "imageUrl": "https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b",
+   "images": [],
+   "description": "One navy and one textured ivory cushion with hand-tied tassels.",
+   "details": "Cover: 100% cotton\nSize: 45 x 45 cm and 35 x 55 cm\nSet: 2 filled cushions\nCare: remove cover, hand wash",
    "age": 4,
    "sizes": [
     "Standard"
    ],
-   "stock": 60
+   "stock": 40
   },
   {
-   "name": "Terracotta print cushion covers, set of 5",
-   "slug": "terracotta-print-cushion-covers-set-of-5",
-   "category": "home-kitchen",
-   "moment": "festive",
-   "mrp": 1499,
-   "price": 949,
-   "imageUrl": "/art/cushion-terracotta.svg",
-   "description": "Warm terracotta and cream for a quick Diwali change.",
-   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
-   "age": 27,
-   "sizes": [
-    "16 x 16 in",
-    "18 x 18 in"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Bluetooth speaker",
-   "slug": "bluetooth-speaker",
-   "category": "gadgets",
-   "moment": "travel",
-   "mrp": 2499,
-   "price": 1499,
-   "imageUrl": "/art/speaker.svg",
-   "description": "A loud little speaker with a carry strap.",
-   "details": "Battery: up to 10 hours\nWater rating: IPX5\nWarranty: 1 year",
-   "age": 50,
-   "sizes": [
-    "Blue",
-    "Green"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Forest print cushion covers, set of 5",
-   "slug": "forest-print-cushion-covers-set-of-5",
-   "category": "home-kitchen",
-   "moment": "everyday",
-   "mrp": 1499,
-   "price": 899,
-   "imageUrl": "/art/cushion-forest.svg",
-   "description": "Green block print that hides chai stains rather well.",
-   "details": "Fabric: 100% cotton\nSet: 5 covers, fillers not included\nCare: machine wash cold",
-   "age": 10,
-   "sizes": [
-    "16 x 16 in",
-    "18 x 18 in"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Cabin trolley, 55 cm",
-   "slug": "cabin-trolley-55-cm",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 5999,
-   "price": 2799,
-   "imageUrl": "/art/trolley.svg",
-   "description": "A hard-shell cabin bag on four quiet wheels.",
-   "details": "Size: 55 x 36 x 22 cm\nWeight: 2.6 kg\nLock: number lock\nWarranty: 3 years",
-   "age": 33,
-   "sizes": [
-    "Blue",
-    "Marigold"
-   ],
-   "stock": 25
-  },
-  {
-   "name": "Hand-painted table lamp",
-   "slug": "hand-painted-table-lamp",
-   "category": "home-kitchen",
+   "name": "Brass akhand diya",
+   "slug": "brass-akhand-diya",
+   "category": "home",
    "moment": "gifting",
-   "mrp": 2499,
-   "price": 1699,
-   "imageUrl": "/art/lamp.svg",
-   "description": "A painted shade on a brass-tone stand.",
-   "details": "Height: 46 cm\nBulb: B22, up to 9 W LED\nCare: dust with a dry cloth",
-   "age": 56,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Weekend backpack, 35 litre",
-   "slug": "weekend-backpack-35-litre",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 2499,
-   "price": 1399,
-   "imageUrl": "/art/backpack.svg",
-   "description": "A laptop sleeve, a shoe pocket and a rain cover in one bag.",
-   "details": "Capacity: 35 litres\nFabric: water-resistant polyester\nWarranty: 1 year",
-   "age": 16,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Terracotta planter with saucer",
-   "slug": "terracotta-planter-with-saucer",
-   "category": "home-kitchen",
-   "moment": "everyday",
-   "mrp": 799,
-   "price": 499,
-   "imageUrl": "/art/planter.svg",
-   "description": "Breathable clay that keeps roots happy. Plant not included.",
-   "details": "Material: terracotta\nSize: 20 cm wide\nDrainage: yes, with saucer",
-   "age": 39,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Memory foam neck pillow",
-   "slug": "memory-foam-neck-pillow",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 1199,
-   "price": 699,
-   "imageUrl": "/art/neckpillow.svg",
-   "description": "Holds your head up on overnight buses.",
-   "details": "Fill: memory foam\nCover: removable, machine washable",
-   "age": 62,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Over-ear wireless headphones",
-   "slug": "over-ear-wireless-headphones",
-   "category": "gadgets",
-   "moment": "travel",
-   "mrp": 4999,
-   "price": 2799,
-   "imageUrl": "/art/headphones.svg",
-   "description": "Soft cushions and a fold-flat frame for long flights.",
-   "details": "Battery: up to 30 hours\nCharging: USB-C\nWarranty: 1 year",
-   "age": 22,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Packing cubes, set of 6",
-   "slug": "packing-cubes-set-of-6",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 1499,
-   "price": 799,
-   "imageUrl": "/art/cubes.svg",
-   "description": "Keep clean, worn and wedding clothes apart.",
-   "details": "Set: 6 cubes in 3 sizes\nFabric: ripstop nylon",
-   "age": 45,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Coral Bluetooth speaker",
-   "slug": "coral-bluetooth-speaker",
-   "category": "gadgets",
-   "moment": "gifting",
-   "mrp": 2499,
-   "price": 1549,
-   "imageUrl": "/art/speaker-coral.svg",
-   "description": "The same loud little speaker in a brighter coat.",
-   "details": "Battery: up to 10 hours\nWater rating: IPX5\nWarranty: 1 year",
-   "age": 5,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Power bank, 20,000 mAh",
-   "slug": "power-bank-20-000-mah",
-   "category": "gadgets",
-   "moment": "travel",
-   "mrp": 2799,
-   "price": 1699,
-   "imageUrl": "/art/powerbank-teal.svg",
-   "description": "Enough for four days in the hills.",
-   "details": "Capacity: 20,000 mAh\nPorts: 2 USB-C, 1 USB-A\nWarranty: 6 months",
-   "age": 28,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Check-in trolley, 68 cm",
-   "slug": "check-in-trolley-68-cm",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 7999,
-   "price": 3999,
-   "imageUrl": "/art/trolley-teal.svg",
-   "description": "Room for two people and one wedding.",
-   "details": "Size: 68 x 45 x 28 cm\nWeight: 3.7 kg\nLock: number lock\nWarranty: 3 years",
-   "age": 51,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Day backpack, 22 litre",
-   "slug": "day-backpack-22-litre",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 1799,
-   "price": 999,
-   "imageUrl": "/art/backpack-blue.svg",
-   "description": "Small enough for the metro, tough enough for a trek.",
-   "details": "Capacity: 22 litres\nFabric: water-resistant polyester\nWarranty: 1 year",
+   "mrp": 899,
+   "price": 599,
+   "imageUrl": "https://images.unsplash.com/photo-1575989762363-c7ce0137427a",
+   "images": [],
+   "description": "Engraved brass diya with a deep bowl that holds oil for several hours.",
+   "details": "Material: brass\nWidth: 9 cm\nCare: clean with brass polish",
    "age": 11,
    "sizes": [
     "Standard"
    ],
-   "stock": 60
+   "stock": 40
   },
   {
-   "name": "Indigo neck pillow",
-   "slug": "indigo-neck-pillow",
-   "category": "travel-gear",
+   "name": "Peacock samai lamp",
+   "slug": "peacock-samai-lamp",
+   "category": "home",
+   "moment": "gifting",
+   "mrp": 3499,
+   "price": 2499,
+   "imageUrl": "https://images.unsplash.com/photo-1755798320739-ebf99af9cfe6",
+   "images": [],
+   "description": "Traditional brass standing lamp topped with a peacock. Comes apart for cleaning.",
+   "details": "Material: brass\nHeight: 38 cm\nCare: clean with brass polish",
+   "age": 18,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Engraved brass butter lamp",
+   "slug": "engraved-brass-butter-lamp",
+   "category": "home",
+   "moment": "gifting",
+   "mrp": 1799,
+   "price": 1199,
+   "imageUrl": "https://images.unsplash.com/photo-1587561137874-245949d2a2fe",
+   "images": [],
+   "description": "Footed brass lamp with a hand-engraved cup.",
+   "details": "Material: brass\nHeight: 14 cm\nCare: clean with brass polish",
+   "age": 25,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Brass filter coffee set for 2",
+   "slug": "brass-filter-coffee-set-for-2",
+   "category": "home",
+   "moment": "gifting",
+   "mrp": 1999,
+   "price": 1399,
+   "imageUrl": "https://images.unsplash.com/photo-1670339367678-2c75387b2151",
+   "images": [],
+   "description": "Two tumblers and two dabaras for South Indian filter coffee.",
+   "details": "Material: brass, tin lined\nSet: 2 tumblers, 2 dabaras\nVolume: 150 ml each\nCare: hand wash",
+   "age": 32,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Stoneware cups, set of 5",
+   "slug": "stoneware-cups-set-of-5",
+   "category": "home",
+   "moment": "everyday",
+   "mrp": 2499,
+   "price": 1599,
+   "imageUrl": "https://images.unsplash.com/photo-1610701596007-11502861dcfa",
+   "images": [],
+   "description": "Reactive-glaze cups in mixed sizes. Each piece varies slightly.",
+   "details": "Material: stoneware\nSet: 5 cups\nCare: microwave and dishwasher safe",
+   "age": 39,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "White porcelain mug",
+   "slug": "white-porcelain-mug",
+   "category": "home",
+   "moment": "everyday",
+   "mrp": 599,
+   "price": 349,
+   "imageUrl": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?crop=left",
+   "images": [],
+   "description": "Rounded everyday mug with a comfortable handle.",
+   "details": "Material: porcelain\nVolume: 320 ml\nCare: microwave and dishwasher safe",
+   "age": 44,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Insulated steel bottle, 500 ml",
+   "slug": "insulated-steel-bottle-500-ml",
+   "category": "home",
    "moment": "travel",
+   "mrp": 1499,
+   "price": 899,
+   "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8",
+   "images": [],
+   "description": "Double-wall bottle with a soft matte finish and a leak-proof cap.",
+   "details": "Material: stainless steel\nKeeps cold: up to 24 hours\nKeeps hot: up to 12 hours\nCare: hand wash",
+   "age": 49,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Matte floor lamp",
+   "slug": "matte-floor-lamp",
+   "category": "home",
+   "moment": "everyday",
+   "mrp": 5999,
+   "price": 3999,
+   "imageUrl": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+   "images": [],
+   "description": "Adjustable floor lamp with a metal shade for reading corners.",
+   "details": "Material: powder-coated steel\nHeight: 150 cm\nBulb: E27, not included",
+   "age": 52,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Ceramic planter in mint",
+   "slug": "ceramic-planter-in-mint",
+   "category": "home",
+   "moment": "gifting",
+   "mrp": 699,
+   "price": 449,
+   "imageUrl": "https://images.unsplash.com/photo-1485955900006-10f4d324d411",
+   "images": [],
+   "description": "Glazed ceramic planter for desks and window sills. Plant not included.",
+   "details": "Material: ceramic\nWidth: 12 cm\nDrainage: no hole",
+   "age": 54,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Down-alternative pillow",
+   "slug": "down-alternative-pillow",
+   "category": "home",
+   "moment": "everyday",
+   "mrp": 1799,
+   "price": 1099,
+   "imageUrl": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2",
+   "images": [],
+   "description": "Medium-soft pillow with a breathable cotton cover.",
+   "details": "Cover: 100% cotton\nFill: microfibre\nSize: 43 x 69 cm\nCare: machine wash gentle",
+   "age": 56,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Scented glass candle",
+   "slug": "scented-glass-candle",
+   "category": "fragrance-care",
+   "moment": "gifting",
+   "mrp": 1299,
+   "price": 799,
+   "imageUrl": "https://images.unsplash.com/photo-1603006905003-be475563bc59",
+   "images": [],
+   "description": "Vanilla and amber candle in a reusable glass.",
+   "details": "Wax: soy blend\nBurn time: about 40 hours\nWeight: 220 g",
+   "age": 5,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Body oil with dropper, 100 ml",
+   "slug": "body-oil-with-dropper-100-ml",
+   "category": "fragrance-care",
+   "moment": "everyday",
+   "mrp": 1199,
+   "price": 799,
+   "imageUrl": "https://images.unsplash.com/photo-1608571423539-e951b9b3871e",
+   "images": [],
+   "description": "Light body oil that absorbs quickly after a shower.",
+   "details": "Volume: 100 ml\nBase: sweet almond oil\nUse: external use only, patch test first",
+   "age": 12,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Sandalwood bath oil, 50 ml",
+   "slug": "sandalwood-bath-oil-50-ml",
+   "category": "fragrance-care",
+   "moment": "gifting",
+   "mrp": 999,
+   "price": 649,
+   "imageUrl": "https://images.unsplash.com/photo-1671493234279-57ef0c8f34e6",
+   "images": [],
+   "description": "A few drops scent a warm bath with sandalwood.",
+   "details": "Volume: 50 ml\nUse: external use only, patch test first",
+   "age": 19,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Aroma oil duo, lavender and rose",
+   "slug": "aroma-oil-duo-lavender-and-rose",
+   "category": "fragrance-care",
+   "moment": "gifting",
    "mrp": 1199,
    "price": 749,
-   "imageUrl": "/art/neckpillow-indigo.svg",
-   "description": "Memory foam with a washable indigo cover.",
-   "details": "Fill: memory foam\nCover: removable, machine washable",
+   "imageUrl": "https://images.unsplash.com/photo-1671493234884-b1611bcf3e69",
+   "images": [],
+   "description": "Two aroma oils for diffusers.",
+   "details": "Volume: 2 x 30 ml\nUse: for diffusers, do not apply undiluted to skin",
+   "age": 26,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Rosehip face oil, 15 ml",
+   "slug": "rosehip-face-oil-15-ml",
+   "category": "fragrance-care",
+   "moment": "everyday",
+   "mrp": 899,
+   "price": 599,
+   "imageUrl": "https://images.unsplash.com/photo-1605040056130-38d9faad3534",
+   "images": [],
+   "description": "Lightweight face oil for evening use.",
+   "details": "Volume: 15 ml\nUse: external use only, patch test first",
+   "age": 33,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Aluminium-frame cabin trolley",
+   "slug": "aluminium-frame-cabin-trolley",
+   "category": "bags-accessories",
+   "moment": "travel",
+   "mrp": 12999,
+   "price": 8999,
+   "imageUrl": "https://images.unsplash.com/photo-1673505705680-36437a06ee27",
+   "images": [],
+   "description": "Hard-shell cabin case with two latches and four spinner wheels.",
+   "details": "Size: 55 x 38 x 23 cm\nShell: polycarbonate, aluminium frame\nLock: two number locks\nWarranty: 3 years",
+   "age": 6,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Ivory luggage set of 4",
+   "slug": "ivory-luggage-set-of-4",
+   "category": "bags-accessories",
+   "moment": "wedding",
+   "mrp": 24999,
+   "price": 16999,
+   "imageUrl": "https://images.unsplash.com/photo-1639597784714-4905e95de813",
+   "images": [],
+   "description": "Large, medium and cabin trolleys with a matching vanity case.",
+   "details": "Shell: ABS\nSet: 3 trolleys, 1 vanity case\nLock: number lock\nWarranty: 3 years",
+   "age": 13,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Canvas day backpack",
+   "slug": "canvas-day-backpack",
+   "category": "bags-accessories",
+   "moment": "travel",
+   "mrp": 1999,
+   "price": 1299,
+   "imageUrl": "https://images.unsplash.com/photo-1581605405669-fcdf81165afa",
+   "images": [],
+   "description": "Simple canvas backpack with a front pocket and a padded laptop sleeve.",
+   "details": "Capacity: 20 litres\nFabric: cotton canvas\nFits: up to 14 inch laptop\nWarranty: 1 year",
+   "age": 20,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Brown leather bifold wallet",
+   "slug": "brown-leather-bifold-wallet",
+   "category": "bags-accessories",
+   "moment": "gifting",
+   "mrp": 1799,
+   "price": 1199,
+   "imageUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93",
+   "images": [],
+   "description": "Full-grain leather wallet that darkens with use.",
+   "details": "Material: leather\nSlots: 6 cards, 2 notes\nCare: wipe with a dry cloth",
+   "age": 27,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Over-ear wireless headphones",
+   "slug": "over-ear-wireless-headphones",
+   "category": "bags-accessories",
+   "moment": "travel",
+   "mrp": 5999,
+   "price": 3499,
+   "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=focalpoint&fp-x=.68&fp-y=.5",
+   "images": [],
+   "description": "Cushioned over-ear headphones with a folding frame.",
+   "details": "Battery: up to 30 hours\nCharging: USB-C\nWarranty: 1 year",
    "age": 34,
    "sizes": [
     "Standard"
    ],
-   "stock": 60
+   "stock": 40
   },
   {
-   "name": "Block-print canvas tote",
-   "slug": "block-print-canvas-tote",
-   "category": "travel-gear",
-   "moment": "everyday",
-   "mrp": 899,
-   "price": 499,
-   "imageUrl": "/art/tote.svg",
-   "description": "Carries vegetables, a laptop or a beach towel.",
-   "details": "Fabric: cotton canvas\nSize: 38 x 42 cm\nCare: hand wash cold",
-   "age": 57,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Classic sunglasses",
-   "slug": "classic-sunglasses",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 1999,
-   "price": 899,
-   "imageUrl": "/art/sunglasses.svg",
-   "description": "UV-protected lenses in a tortoise-tone frame.",
-   "details": "Lens: UV400\nFrame: acetate\nCase: included",
-   "age": 17,
-   "sizes": [
-    "Standard"
-   ],
-   "stock": 60
-  },
-  {
-   "name": "Two-tone travel umbrella",
-   "slug": "two-tone-travel-umbrella",
-   "category": "travel-gear",
-   "moment": "travel",
-   "mrp": 999,
-   "price": 599,
-   "imageUrl": "/art/umbrella.svg",
-   "description": "Folds into a side pocket and opens in one press.",
-   "details": "Size: 28 cm folded\nFrame: 8 ribs, wind resistant\nCover: included",
+   "name": "Minimal watch with leather strap",
+   "slug": "minimal-watch-with-leather-strap",
+   "category": "bags-accessories",
+   "moment": "gifting",
+   "mrp": 3499,
+   "price": 2199,
+   "imageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314",
+   "images": [],
+   "description": "Slim watch with a white dial and rose gold-tone case.",
+   "details": "Case: 38 mm\nStrap: leather\nMovement: quartz\nWarranty: 1 year",
    "age": 40,
    "sizes": [
     "Standard"
    ],
-   "stock": 60
+   "stock": 40
+  },
+  {
+   "name": "Round-dial smartwatch in white",
+   "slug": "round-dial-smartwatch-in-white",
+   "category": "bags-accessories",
+   "moment": "everyday",
+   "mrp": 5999,
+   "price": 3299,
+   "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+   "images": [],
+   "description": "Fitness watch with heart-rate tracking and call alerts.",
+   "details": "Display: 1.3 inch\nBattery: up to 7 days\nWater rating: 5 ATM\nWarranty: 1 year",
+   "age": 45,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
   }
  ],
  "tours": [
@@ -1193,8 +1131,8 @@
    "mrp": 18999,
    "price": 14999,
    "childPrice": 8999,
-   "imageUrl": "/art/kerala.svg",
-   "summary": "Tea hills first, then a night on a houseboat drifting past coconut groves and paddy fields.",
+   "imageUrl": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+   "summary": "Tea estates in Munnar followed by a night on a private-cabin houseboat in Alleppey.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOne night on a private-cabin houseboat with all meals",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 5,
@@ -1239,8 +1177,8 @@
    "mrp": 16999,
    "price": 12499,
    "childPrice": 7999,
-   "imageUrl": "/art/manali.svg",
-   "summary": "Five days of pine forest, snow play and wood-fire dinners in the Kullu valley.",
+   "imageUrl": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+   "summary": "Pine forests, snow activities at Solang and a day in the Kullu valley.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOvernight Volvo from Delhi and back",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 5,
@@ -1285,8 +1223,8 @@
    "mrp": 27999,
    "price": 21999,
    "childPrice": 13999,
-   "imageUrl": "/art/rajasthan.svg",
-   "summary": "Three walled cities, one desert camp and more forts than you can photograph.",
+   "imageUrl": "https://images.unsplash.com/photo-1599661046289-e31897846e41",
+   "summary": "Amber, Mehrangarh and Jaisalmer forts, with one night in a desert camp.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nOne night in a desert camp with dinner and folk music",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 6,
@@ -1336,8 +1274,8 @@
    "mrp": 11999,
    "price": 8499,
    "childPrice": 5499,
-   "imageUrl": "/art/goa.svg",
-   "summary": "Pune to the beach and back without using up your leave.",
+   "imageUrl": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+   "summary": "North and South Goa over a long weekend, with sleeper bus from Pune.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nAC sleeper bus from Pune and back",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 4,
@@ -1378,8 +1316,8 @@
    "mrp": 38999,
    "price": 32999,
    "childPrice": 24999,
-   "imageUrl": "/art/ladakh.svg",
-   "summary": "High passes, blue lakes and monasteries, with two easy days to get used to the altitude.",
+   "imageUrl": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2",
+   "summary": "Nubra, Pangong and the high passes, with two easy days to adjust to the altitude.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nInner line permits\nOxygen cylinder in every vehicle",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips\nMedical and evacuation costs",
    "days": 7,
@@ -1434,8 +1372,8 @@
    "mrp": 13999,
    "price": 10499,
    "childPrice": 6999,
-   "imageUrl": "/art/varanasi.svg",
-   "summary": "Dawn on the ghats, evening aarti and a day at the Sangam.",
+   "imageUrl": "https://images.unsplash.com/photo-1571536802807-30451e3955d8",
+   "summary": "Sunrise boat ride, Ganga aarti and a day trip to the Triveni Sangam.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nShared sunrise boat ride\nHelp for senior citizens at temples",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 4,
@@ -1476,8 +1414,8 @@
    "mrp": 34999,
    "price": 27999,
    "childPrice": 18999,
-   "imageUrl": "/art/andaman.svg",
-   "summary": "White sand, clear water and a slow ferry between islands.",
+   "imageUrl": "https://images.unsplash.com/photo-1586359716568-3e1907e4cf9f",
+   "summary": "Port Blair, Havelock and Neil Island, with one snorkelling session.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nFerry tickets between islands\nOne snorkelling session at Elephant beach",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 6,
@@ -1527,8 +1465,8 @@
    "mrp": 19999,
    "price": 15999,
    "childPrice": 10999,
-   "imageUrl": "/art/ranthambore.svg",
-   "summary": "Two safaris, one fort and a good chance of seeing stripes.",
+   "imageUrl": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5",
+   "summary": "Two shared safaris and a visit to Ranthambore Fort.",
    "inclusions": "Hotel stay on twin sharing\nDaily breakfast\nAll transfers and sightseeing by private vehicle\nTrip captain on call\nTwo shared canter safaris\nForest entry fees for the safaris",
    "exclusions": "Flights and trains\nLunch and dinner unless mentioned\nEntry tickets and camera fees\nPersonal expenses and tips",
    "days": 3,

@@ -32,7 +32,7 @@ export default function Offers() {
         )}
       </Loaded>
       <section>
-        <h2>Biggest discounts</h2>
+        <h2>On discount</h2>
         <Loaded from={deals}>
           {(d) => (d.items.length === 0 ? <Empty title="No discounts today" to="/shop" action="See all products" /> : <div className="grid">{d.items.slice(0, 12).map((p) => <ProductCard key={p.id} product={p} />)}</div>)}
         </Loaded>

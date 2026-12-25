@@ -29,7 +29,7 @@ Open http://localhost:5173. The admin panel is at http://localhost:5173/admin.
 ## Before real customers use it
 
 - [ ] Put your business name, phone, WhatsApp, email, address and social links in `frontend/src/site.js`. If you change the name, also change it in `frontend/index.html` and `frontend/public/manifest.json`.
-- [ ] Replace the sample products, prices, tours and departure dates from the admin panel. The pictures are drawings, so upload your own photos.
+- [ ] Replace the sample products, prices, tours and departure dates from the admin panel. The photos are free stock photos from Unsplash, not your stock. Customers must see the item they will receive, so upload your own.
 - [ ] Rewrite the policies in `frontend/src/pages/Policy.jsx` to match how you work, and have them checked.
 - [ ] Turn on online payment (below), and make one test payment and one refund.
 - [ ] Check what registrations your business needs, such as GST.

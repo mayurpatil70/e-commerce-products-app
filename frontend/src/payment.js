@@ -30,7 +30,7 @@ export async function pay(reference, email) {
       description: reference,
       timeout: details.timeout,
       prefill: { name: details.name, contact: `+91${details.phone}`, email },
-      theme: { color: '#c4165e' },
+      theme: { color: '#1a1a1a' },
       handler: (r) => {
         api.post('/payments/verify', {
           razorpayOrderId: r.razorpay_order_id,

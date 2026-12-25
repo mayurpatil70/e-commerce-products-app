@@ -13,7 +13,7 @@ export default function Bestsellers() {
           const list = sold.length > 0 ? sold : d.items.slice(0, 12)
           return (
             <>
-              <p className="lead">{sold.length > 0 ? 'Ranked by how many pieces customers have bought.' : 'The shop is new, so nothing is ranked yet. Start with these.'}</p>
+              <p className="lead">{sold.length > 0 ? 'Ranked by units sold.' : 'Rankings appear once orders come in. Here are our current picks.'}</p>
               <div className="grid">{list.map((p) => <ProductCard key={p.id} product={p} />)}</div>
             </>
           )

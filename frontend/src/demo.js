@@ -11,7 +11,7 @@ const products = data.products.map((p, i) => {
   const category = data.categories.find((c) => c.slug === p.category)
   return {
     ...p, id: i + 1, brand: 'Mizaat', soldCount: 0, categoryId: category.id, categorySlug: category.slug, categoryName: category.name,
-    inStock: true, reviewCount: 0, rating: null, images: [], reviews: [],
+    inStock: true, reviewCount: 0, rating: null, reviews: [],
     variants: p.sizes.map((label) => ({ id: nextVariant++, label, stock: p.stock })),
   }
 })

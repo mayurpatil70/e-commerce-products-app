@@ -2,42 +2,53 @@ import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router'
 import { AdminOnly, SignedIn } from './components/Guards.jsx'
 import Layout from './components/Layout.jsx'
+import SmoothScroll from './components/SmoothScroll.jsx'
 import { Empty } from './components/ui.jsx'
-import About from './pages/About.jsx'
-import Account, { Addresses, Bookings, Orders, Profile } from './pages/Account.jsx'
-import { ForgotPassword, Login, Register, ResetPassword } from './pages/Auth.jsx'
-import Bestsellers from './pages/Bestsellers.jsx'
-import Browse from './pages/Browse.jsx'
-import BulkOrders from './pages/BulkOrders.jsx'
-import CareGuide from './pages/CareGuide.jsx'
-import Compare from './pages/Compare.jsx'
-import GiftFinder from './pages/GiftFinder.jsx'
-import Help from './pages/Help.jsx'
-import Offers from './pages/Offers.jsx'
-import SizeGuide from './pages/SizeGuide.jsx'
-import TravelGuide from './pages/TravelGuide.jsx'
-import BookTour from './pages/BookTour.jsx'
-import Booking from './pages/Booking.jsx'
-import Cart from './pages/Cart.jsx'
-import Checkout from './pages/Checkout.jsx'
-import { Contact, PlanTrip } from './pages/Contact.jsx'
 import Home from './pages/Home.jsx'
-import Order from './pages/Order.jsx'
-import Policy from './pages/Policy.jsx'
 import Product from './pages/Product.jsx'
 import Shop from './pages/Shop.jsx'
-import Tour from './pages/Tour.jsx'
-import Tours from './pages/Tours.jsx'
-import Track from './pages/Track.jsx'
-import Wishlist from './pages/Wishlist.jsx'
 
+// Each page is downloaded when it is first opened, which keeps the first visit fast.
+const About = lazy(() => import('./pages/About.jsx'))
+const Account = lazy(() => import('./pages/Account.jsx'))
+const Addresses = lazy(() => import('./pages/Account.jsx').then((m) => ({ default: m.Addresses })))
+const Bookings = lazy(() => import('./pages/Account.jsx').then((m) => ({ default: m.Bookings })))
+const Orders = lazy(() => import('./pages/Account.jsx').then((m) => ({ default: m.Orders })))
+const Profile = lazy(() => import('./pages/Account.jsx').then((m) => ({ default: m.Profile })))
+const ForgotPassword = lazy(() => import('./pages/Auth.jsx').then((m) => ({ default: m.ForgotPassword })))
+const Login = lazy(() => import('./pages/Auth.jsx').then((m) => ({ default: m.Login })))
+const Register = lazy(() => import('./pages/Auth.jsx').then((m) => ({ default: m.Register })))
+const ResetPassword = lazy(() => import('./pages/Auth.jsx').then((m) => ({ default: m.ResetPassword })))
+const Bestsellers = lazy(() => import('./pages/Bestsellers.jsx'))
+const Browse = lazy(() => import('./pages/Browse.jsx'))
+const BulkOrders = lazy(() => import('./pages/BulkOrders.jsx'))
+const CareGuide = lazy(() => import('./pages/CareGuide.jsx'))
+const Compare = lazy(() => import('./pages/Compare.jsx'))
+const GiftFinder = lazy(() => import('./pages/GiftFinder.jsx'))
+const Help = lazy(() => import('./pages/Help.jsx'))
+const Offers = lazy(() => import('./pages/Offers.jsx'))
+const SizeGuide = lazy(() => import('./pages/SizeGuide.jsx'))
+const TravelGuide = lazy(() => import('./pages/TravelGuide.jsx'))
+const BookTour = lazy(() => import('./pages/BookTour.jsx'))
+const Booking = lazy(() => import('./pages/Booking.jsx'))
+const Cart = lazy(() => import('./pages/Cart.jsx'))
+const Checkout = lazy(() => import('./pages/Checkout.jsx'))
+const Contact = lazy(() => import('./pages/Contact.jsx').then((m) => ({ default: m.Contact })))
+const PlanTrip = lazy(() => import('./pages/Contact.jsx').then((m) => ({ default: m.PlanTrip })))
+const Order = lazy(() => import('./pages/Order.jsx'))
+const Policy = lazy(() => import('./pages/Policy.jsx'))
+const Tour = lazy(() => import('./pages/Tour.jsx'))
+const Tours = lazy(() => import('./pages/Tours.jsx'))
+const Track = lazy(() => import('./pages/Track.jsx'))
+const Wishlist = lazy(() => import('./pages/Wishlist.jsx'))
 // Customers never download the admin screens.
 const Admin = lazy(() => import('./admin/Admin.jsx'))
 
 // When you add a page here, also add it to PageController.java in the backend.
 export default function App() {
   return (
-    <Suspense fallback={<p className="loading" role="status">Loading</p>}>
+    <Suspense fallback={<p className="loading tall" role="status">Loading</p>}>
+      <SmoothScroll />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />

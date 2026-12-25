@@ -4,8 +4,8 @@ import { ProductCard } from '../components/Cards.jsx'
 import { Empty, Loaded, Title, useLoad } from '../components/ui.jsx'
 
 const WHO = [
-  ['her', 'Her', { category: 'womens-ethnic' }], ['him', 'Him', { category: 'mens-ethnic' }], ['child', 'A child', { category: 'kids' }],
-  ['home', 'A new home', { category: 'home-kitchen' }], ['traveller', 'A traveller', { moment: 'travel' }], ['anyone', 'Anyone', { moment: 'gifting' }],
+  ['her', 'Her', { category: 'women' }], ['him', 'Him', { category: 'men' }], ['child', 'A child', { category: 'kids' }],
+  ['home', 'A new home', { category: 'home' }], ['traveller', 'A traveller', { moment: 'travel' }], ['anyone', 'Anyone', { moment: 'gifting' }],
 ]
 const BUDGET = [['', 'Any budget'], ['500', 'Up to ₹500'], ['1000', 'Up to ₹1,000'], ['2000', 'Up to ₹2,000'], ['5000', 'Up to ₹5,000']]
 

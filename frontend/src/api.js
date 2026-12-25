@@ -73,15 +73,45 @@ async function request(method, path, body) {
   return data
 }
 
-export const api = {
-  get: (path) => request('GET', path),
-  post: (path, body = {}) => request('POST', path, body),
-  put: (path, body = {}) => request('PUT', path, body),
-  delete: (path) => request('DELETE', path),
+// Catalogue pages are kept for a minute, so going back to a list is instant.
+const KEEP_MS = 60_000
+const KEEPABLE = /^\/(products|tours|sizes|offers|categories)/
+const kept = new Map()
+
+function change(method) {
+  return (path, body) => {
+    if (path !== '/cart/quote') kept.clear()
+    return request(method, path, body)
+  }
 }
 
-/** Uploaded pictures live on the API server, everything else on the website or elsewhere. */
-export const picture = (url) => (url?.startsWith('/api/') ? BASE + url : url || '/favicon.svg')
+export const api = {
+  get(path) {
+    if (!KEEPABLE.test(path)) return request('GET', path)
+    const found = kept.get(path)
+    if (found && Date.now() - found.at < KEEP_MS) return found.answer
+    const answer = request('GET', path)
+    kept.set(path, { at: Date.now(), answer })
+    answer.catch(() => kept.delete(path))
+    return answer
+  },
+  post: (path, body = {}) => change('POST')(path, body),
+  put: (path, body = {}) => change('PUT')(path, body),
+  delete: (path) => change('DELETE')(path),
+  forget: () => kept.clear(),
+}
+
+/** The address of a picture at a given width. Unsplash resizes and compresses its photos for us. */
+export function photo(url, width, ratio) {
+  if (!url) return '/favicon.svg'
+  if (url.startsWith('/api/')) return BASE + url
+  if (!url.startsWith('https://images.unsplash.com/')) return url
+  const height = ratio ? `&h=${Math.round(width * ratio)}` : ''
+  return `${url}${url.includes('?') ? '&' : '?'}auto=format&fit=crop&q=75&w=${width}${height}`
+}
+
+/** Small previews in lists and carts. */
+export const picture = (url) => photo(url, 240, 1.25)
 
 export const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join('')
 
