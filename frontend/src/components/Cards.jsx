@@ -4,11 +4,11 @@ import { useStore } from '../store.jsx'
 import Photo from './Photo.jsx'
 import { Icon, Stars } from './ui.jsx'
 
-export function Price({ item, note }) {
+export function Price({ item, note, plain }) {
   return (
     <p className="price">
       <strong>{rupees(item.price)}</strong>
-      {item.mrp > item.price && <><s aria-label={`MRP ${rupees(item.mrp)}`}>{rupees(item.mrp)}</s> <span className="off">{off(item)}% off</span></>}
+      {item.mrp > item.price && <><s aria-label={`MRP ${rupees(item.mrp)}`}>{rupees(item.mrp)}</s>{!plain && <> <span className="off">{off(item)}% off</span></>}</>}
       {note && <span className="muted"> {note}</span>}
     </p>
   )
@@ -31,15 +31,18 @@ export function WishButton({ product, wide }) {
 }
 
 export function ProductCard({ product }) {
+  const { config } = useStore()
   return (
     <article className="card">
       <div className="card-pic">
         <Photo src={product.imageUrl} ratio={1.25} sizes="(max-width: 640px) 48vw, (max-width: 1200px) 30vw, 280px" max={960} />
         <WishButton product={product} />
+        {product.inStock && product.mrp > product.price && <span className="deal">{off(product)}% off</span>}
         {!product.inStock && <span className="sold">Sold out</span>}
       </div>
       <h3><Link to={`/product/${product.slug}`}>{product.name}</Link></h3>
-      <Price item={product} />
+      <Price item={product} plain />
+      {product.inStock && product.price >= config.freeShippingAbove && <p className="ship">Free delivery</p>}
       <Stars value={product.rating} count={product.reviewCount} />
     </article>
   )

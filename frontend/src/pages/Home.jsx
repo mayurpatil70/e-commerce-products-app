@@ -1,68 +1,90 @@
 import { useEffect } from 'react'
 import { Link } from 'react-router'
 import { api } from '../api.js'
-import { ProductCard, TourCard } from '../components/Cards.jsx'
+import { TourCard } from '../components/Cards.jsx'
 import Photo from '../components/Photo.jsx'
+import { QuadCard, Shelf } from '../components/Shelf.jsx'
 import { Loaded, useLoad } from '../components/ui.jsx'
 import { rupees } from '../format.js'
-import { MOMENTS, SITE } from '../site.js'
+import { MOMENTS, SITE, WOMEN_BUDGETS, WOMEN_TYPES } from '../site.js'
 import { useStore } from '../store.jsx'
 
 const UNSPLASH = 'https://images.unsplash.com/photo-'
 
+function Panel({ to, photo, alt, ratio, sizes, title, text, action, main }) {
+  const Heading = main ? 'h1' : 'h2'
+  return (
+    <Link to={to} className="panel-link">
+      <Photo src={UNSPLASH + photo} alt={alt} ratio={ratio} sizes={sizes} max={1920} eager />
+      <div>
+        <Heading>{title}</Heading>
+        <p>{text}</p>
+        <span className="btn light">{action}</span>
+      </div>
+    </Link>
+  )
+}
+
 export default function Home() {
-  const { config, categories } = useStore()
-  const products = useLoad('home', () => api.get('/products?inStock=true'))
-  const small = useLoad('small', () => api.get('/products?max=999&inStock=true&sort=popular'))
+  const { config } = useStore()
   const tours = useLoad('home', () => api.get('/tours'))
   useEffect(() => {
-    document.title = `${SITE.name} | Ethnic wear, home and tour packages`
+    document.title = `${SITE.name} | Sarees, kurta sets, lehengas and jewellery`
   }, [])
   return (
     <>
       <section className="hero">
-        <Link to="/shop?moment=wedding" className="panel-link">
-          <Photo src={`${UNSPLASH}1617627143750-d86bc21e42bb`} alt="Woman in a red and orange silk saree with gold jewellery" ratio={0.95} sizes="(max-width: 900px) 100vw, 60vw" max={1920} eager />
-          <div>
-            <h1>The wedding edit</h1>
-            <p>Sarees, lehengas and sherwanis for every function.</p>
-            <span className="btn light">Shop the edit</span>
-          </div>
-        </Link>
-        <Link to="/tours" className="panel-link">
-          <Photo src={`${UNSPLASH}1602216056096-3b40cc0c9944`} alt="Houseboat on the Kerala backwaters" ratio={1.3} sizes="(max-width: 900px) 100vw, 40vw" eager />
-          <div>
-            <h2>Tours across India</h2>
-            <p>Small groups, fixed dates, clear prices.</p>
-            <span className="btn light">View tours</span>
-          </div>
-        </Link>
+        <Panel main to="/shop?category=women&q=saree" photo="1617627143750-d86bc21e42bb" alt="Woman in a red and orange silk saree with gold jewellery" ratio={0.95} sizes="(max-width: 900px) 100vw, 60vw" title="Sarees for every function" text="Silk, cotton and linen, from daily wear to weddings." action="Shop sarees" />
+        <div className="hero-side">
+          <Panel to="/shop?category=women&q=kurta" photo="1741847639057-b51a25d42892" alt="Woman in a pink block print kurta set" ratio={0.8} sizes="(max-width: 900px) 50vw, 40vw" title="Kurta sets" text="Cotton prints for work and home." action="Shop kurtas" />
+          <Panel to="/shop?category=jewellery-footwear" photo="1601121141461-9d6647bca1ed" alt="Gold-tone temple necklace with red stones" ratio={0.8} sizes="(max-width: 900px) 50vw, 40vw" title="Jewellery and juttis" text="Pieces to finish the outfit." action="Shop now" />
+        </div>
       </section>
 
       <section className="wrap">
-        <h2>Shop by category</h2>
+        <h2>Shop women&apos;s wear</h2>
         <div className="tiles-row">
-          {categories.map((c) => (
-            <Link key={c.id} to={`/shop?category=${c.slug}`} className="pic-link">
-              <Photo src={c.imageUrl} ratio={1.2} sizes="(max-width: 900px) 36vw, 14vw" max={720} />
-              <span>{c.name}</span>
+          {WOMEN_TYPES.map((t) => (
+            <Link key={t.label} to={t.to} className="pic-link">
+              <Photo src={t.photo} ratio={1.2} sizes="(max-width: 900px) 36vw, 14vw" max={720} />
+              <span>{t.label}</span>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="wrap">
-        <div className="head"><h2>New arrivals</h2><Link to="/shop">View all</Link></div>
-        <Loaded from={products}>{(d) => <div className="grid">{d.items.slice(0, 10).map((p) => <ProductCard key={p.id} product={p} />)}</div>}</Loaded>
+      <section className="band">
+        <div className="wrap quads">
+          <QuadCard title="Everyday and festive sarees" find="category=women&q=saree" />
+          <QuadCard title="Kurtas and kurta sets" find="category=women&q=kurta" />
+          <QuadCard title="Lehengas for weddings" find="category=women&q=lehenga" />
+          <QuadCard title="Jewellery and juttis" find="category=jewellery-footwear" />
+        </div>
       </section>
+
+      <Shelf title="New for women" find="category=women" />
+
+      <section className="wrap">
+        <h2>Women&apos;s wear by budget</h2>
+        <div className="budgets">
+          {WOMEN_BUDGETS.map((b) => (
+            <Link key={b.label} to={b.to} className="panel-link">
+              <Photo src={b.photo} ratio={1.1} sizes="(max-width: 900px) 50vw, 25vw" max={960} />
+              <div><h3>{b.label}</h3></div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <Shelf title="Biggest discounts on women's wear" find="category=women&onSale=true&sort=discount" />
 
       <section className="wrap">
         <div className="feature">
-          <Photo src={`${UNSPLASH}1746372283841-dbb3838f9935`} alt="Embroidered bridal lehenga in an old stone corridor" ratio={0.9} sizes="(max-width: 900px) 100vw, 55vw" />
+          <Photo src={`${UNSPLASH}1767955694884-d4bf352c23c2`} alt="Marigold bridal lehenga with a maroon dupatta" ratio={0.9} sizes="(max-width: 900px) 100vw, 55vw" />
           <div>
-            <h2>Bridal lehengas, made to be worn again</h2>
-            <p>Panelled skirts, separate blouses and two dupattas, so the set can be restyled after the wedding.</p>
-            <Link className="btn" to="/product/embroidered-bridal-lehenga-set">View the lehenga</Link>
+            <h2>Bridal lehengas</h2>
+            <p>Embroidered skirts with matching blouses and dupattas, in sizes S to XXL.</p>
+            <Link className="btn" to="/shop?category=women&q=lehenga">Shop lehengas</Link>
           </div>
         </div>
       </section>
@@ -80,16 +102,17 @@ export default function Home() {
       </section>
 
       <section className="band">
-        <div className="wrap">
-          <div className="head"><h2>Upcoming tours</h2><Link to="/tours">View all</Link></div>
-          <Loaded from={tours}>{(list) => <div className="tour-grid">{list.slice(0, 3).map((t) => <TourCard key={t.id} tour={t} />)}</div>}</Loaded>
-          <p>Travelling with your own group? <Link to="/plan-a-trip">Plan a private trip</Link></p>
+        <div className="wrap quads">
+          <QuadCard title="For men" find="category=men" />
+          <QuadCard title="For kids" find="category=kids" />
+          <QuadCard title="For the home" find="category=home" />
+          <QuadCard title="Bags and accessories" find="category=bags-accessories" />
         </div>
       </section>
 
       <section className="wrap">
-        <div className="head"><h2>Under ₹1,000</h2><Link to="/shop?max=999">View all</Link></div>
-        <Loaded from={small}>{(d) => <div className="grid">{d.items.slice(0, 5).map((p) => <ProductCard key={p.id} product={p} />)}</div>}</Loaded>
+        <div className="head"><h2>Tour packages</h2><Link to="/tours">View all</Link></div>
+        <Loaded from={tours}>{(list) => <div className="tour-grid small">{list.slice(0, 4).map((t) => <TourCard key={t.id} tour={t} />)}</div>}</Loaded>
       </section>
 
       <section className="wrap facts">

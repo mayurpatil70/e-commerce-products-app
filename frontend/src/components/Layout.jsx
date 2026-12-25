@@ -1,9 +1,10 @@
-import { Suspense, useState } from 'react'
+import { Fragment, Suspense, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router'
 import { api } from '../api.js'
 import { rupees } from '../format.js'
-import { SITE } from '../site.js'
+import { SITE, WOMEN_TYPES } from '../site.js'
 import { useStore } from '../store.jsx'
+import Logo, { FullLogo } from './Logo.jsx'
 import { ThemeButton } from './Theme.jsx'
 import { Icon, Problem, useAction } from './ui.jsx'
 
@@ -25,7 +26,7 @@ function Search() {
       }}
     >
       <Icon name="search" />
-      <input name="q" type="search" enterKeyHint="search" defaultValue={current} placeholder="Search sarees, kurtas, home and more" aria-label="Search products" maxLength={80} />
+      <input name="q" type="search" enterKeyHint="search" defaultValue={current} placeholder="Search sarees, kurtas and more" aria-label="Search products" maxLength={80} />
     </form>
   )
 }
@@ -95,7 +96,7 @@ export default function Layout() {
       <header className="top">
         <div className="top-row">
           {inner && <button type="button" className="round back" aria-label="Back" onClick={goBack}><Icon name="back" /></button>}
-          <Link className="logo" to="/">{SITE.name}</Link>
+          <Link className="logo" to="/"><Logo /></Link>
           <Search />
           <nav className="tools" aria-label="Your account">
             {user?.role === 'ADMIN' && <Link className="admin-link" to="/admin">Admin</Link>}
@@ -106,17 +107,21 @@ export default function Layout() {
           </nav>
         </div>
         <nav className="cats" aria-label="Departments">
-          <NavLink to="/tours">Tour packages</NavLink>
+          {categories.map((c) => (
+            <Fragment key={c.id}>
+              <Link to={`/shop?category=${c.slug}`}>{c.name}</Link>
+              {c.slug === 'women' && WOMEN_TYPES.slice(0, 3).map((t) => <Link key={t.label} to={t.to}>{t.label}</Link>)}
+            </Fragment>
+          ))}
           <NavLink to="/offers">Offers</NavLink>
-          <NavLink to="/bestsellers">Bestsellers</NavLink>
-          {categories.map((c) => <Link key={c.id} to={`/shop?category=${c.slug}`}>{c.name}</Link>)}
+          <NavLink to="/tours">Tour packages</NavLink>
         </nav>
       </header>
       <main id="main"><Suspense fallback={<p className="loading tall" role="status">Loading</p>}><Outlet /></Suspense></main>
       <footer>
         <div className="foot">
           <section>
-            <p className="logo">{SITE.name}</p>
+            <FullLogo />
             <Newsletter />
           </section>
           <section>

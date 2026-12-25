@@ -52,6 +52,351 @@
  ],
  "products": [
   {
+   "name": "Pink block print kurta set",
+   "slug": "pink-block-print-kurta-set",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 2499,
+   "price": 1499,
+   "imageUrl": "https://images.unsplash.com/photo-1741847639057-b51a25d42892",
+   "images": [],
+   "description": "Straight cotton kurta with floral block prints and matching printed trousers.",
+   "details": "Fabric: 100% cotton\nSet: kurta and trousers\nFit: regular\nCare: machine wash cold",
+   "age": 0,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Bottle green silk saree with gold border",
+   "slug": "bottle-green-silk-saree-with-gold-border",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 6999,
+   "price": 4699,
+   "imageUrl": "https://images.unsplash.com/photo-1770838447151-05a876cdee3d",
+   "images": [],
+   "description": "Deep green saree with a broad woven gold-tone border and pallu.",
+   "details": "Fabric: art silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
+   "age": 7,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "White floral kurta set with lace hem",
+   "slug": "white-floral-kurta-set-with-lace-hem",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 2799,
+   "price": 1799,
+   "imageUrl": "https://images.unsplash.com/photo-1745313452052-0e4e341f326c",
+   "images": [],
+   "description": "White cotton kurta with flower motifs, a printed placket and lace at the hem. Comes with matching trousers.",
+   "details": "Fabric: 100% cotton\nSet: kurta and trousers\nFit: straight\nCare: machine wash cold",
+   "age": 14,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Pink floral co-ord set",
+   "slug": "pink-floral-co-ord-set",
+   "category": "women",
+   "moment": "travel",
+   "mrp": 2999,
+   "price": 1899,
+   "imageUrl": "https://images.unsplash.com/photo-1768033976371-0e4ef195dfa2",
+   "images": [],
+   "description": "Relaxed tunic and wide trousers with a large white floral print. Bag is not included.",
+   "details": "Fabric: viscose\nSet: tunic and trousers\nFit: relaxed\nCare: hand wash cold",
+   "age": 21,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Marigold and maroon bridal lehenga",
+   "slug": "marigold-and-maroon-bridal-lehenga",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 39999,
+   "price": 28999,
+   "imageUrl": "https://images.unsplash.com/photo-1767955694884-d4bf352c23c2",
+   "images": [],
+   "description": "Heavily embroidered marigold lehenga with paisley panels and a maroon dupatta with tassels.",
+   "details": "Fabric: art silk\nSet: lehenga, blouse, dupatta\nWork: zari-look and stone\nCare: dry clean only",
+   "age": 28,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Maroon chikankari-style kurta",
+   "slug": "maroon-chikankari-style-kurta",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 2499,
+   "price": 1599,
+   "imageUrl": "https://images.unsplash.com/photo-1708534246055-d7b149acb731",
+   "images": [],
+   "description": "Sheer-sleeved maroon kurta with white thread embroidery across the front.",
+   "details": "Fabric: georgette with lining\nSet: kurta only\nFit: regular\nCare: hand wash cold",
+   "age": 35,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Yellow tiered dress with embroidered yoke",
+   "slug": "yellow-tiered-dress-with-embroidered-yoke",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 2499,
+   "price": 1499,
+   "imageUrl": "https://images.unsplash.com/photo-1760287363878-1a09af715b80",
+   "images": [],
+   "description": "Long tiered cotton dress with a colourful embroidered yoke and tie neck.",
+   "details": "Fabric: 100% cotton\nFit: relaxed\nLength: ankle\nCare: hand wash cold",
+   "age": 41,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Marigold silk saree with red border",
+   "slug": "marigold-silk-saree-with-red-border",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 9999,
+   "price": 6999,
+   "imageUrl": "https://images.unsplash.com/photo-1597897569252-9df44c7de0db",
+   "images": [],
+   "description": "Bright marigold saree with small woven motifs and a red and gold-tone border.",
+   "details": "Fabric: art silk with zari-look weave\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
+   "age": 46,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Rani pink Anarkali suit",
+   "slug": "rani-pink-anarkali-suit",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 4999,
+   "price": 3299,
+   "imageUrl": "https://images.unsplash.com/photo-1776436817748-f8e10a7e75b0",
+   "images": [],
+   "description": "Flared Anarkali suit in rani pink with floral thread work, trousers and a matching dupatta.",
+   "details": "Fabric: georgette with lining\nSet: Anarkali, trousers, dupatta\nFit: full flare\nCare: dry clean only",
+   "age": 50,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Green garden print co-ord set",
+   "slug": "green-garden-print-co-ord-set",
+   "category": "women",
+   "moment": "travel",
+   "mrp": 3299,
+   "price": 2099,
+   "imageUrl": "https://images.unsplash.com/photo-1767785829347-cc13bd969514",
+   "images": [],
+   "description": "Satin-finish tunic and wide trousers in a dark green garden print. Bag is not included.",
+   "details": "Fabric: viscose satin\nSet: tunic and trousers\nFit: relaxed\nCare: hand wash cold",
+   "age": 53,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Vermilion silk-blend saree",
+   "slug": "vermilion-silk-blend-saree",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 4999,
+   "price": 3199,
+   "imageUrl": "https://images.unsplash.com/photo-1614940685083-c5409b57da6e",
+   "images": [],
+   "description": "Light vermilion saree with a gold-tone temple border.",
+   "details": "Fabric: silk blend\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean recommended",
+   "age": 55,
+   "sizes": [
+    "Standard"
+   ],
+   "stock": 40
+  },
+  {
+   "name": "Lilac sequin lehenga with ruffle blouse",
+   "slug": "lilac-sequin-lehenga-with-ruffle-blouse",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 15999,
+   "price": 10999,
+   "imageUrl": "https://images.unsplash.com/photo-1649930055986-ca57250a7fd4",
+   "images": [],
+   "description": "Lilac lehenga with sequin panels and a sheer ruffle-sleeved blouse.",
+   "details": "Fabric: net and organza with lining\nSet: lehenga and blouse\nCare: dry clean only",
+   "age": 57,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Red kurta with floral dupatta",
+   "slug": "red-kurta-with-floral-dupatta",
+   "category": "women",
+   "moment": "festive",
+   "mrp": 2299,
+   "price": 1399,
+   "imageUrl": "https://images.unsplash.com/photo-1759840278381-bf7d5e332050",
+   "images": [],
+   "description": "Red cotton kurta with an embroidered front panel and a printed dupatta.",
+   "details": "Fabric: cotton blend\nSet: kurta and dupatta\nFit: straight\nCare: machine wash cold",
+   "age": 58,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Navy paisley shirt dress",
+   "slug": "navy-paisley-shirt-dress",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 2799,
+   "price": 1699,
+   "imageUrl": "https://images.unsplash.com/photo-1760287364219-160c234ded00",
+   "images": [],
+   "description": "Pleated navy dress with a band collar and a printed paisley pattern.",
+   "details": "Fabric: rayon\nFit: fitted bodice, pleated skirt\nCare: hand wash cold",
+   "age": 59,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Ikat print co-ord set",
+   "slug": "ikat-print-co-ord-set",
+   "category": "women",
+   "moment": "travel",
+   "mrp": 2999,
+   "price": 1799,
+   "imageUrl": "https://images.unsplash.com/photo-1765529374927-052599af9c82",
+   "images": [],
+   "description": "Button-front tunic and trousers in a coral and turquoise ikat print.",
+   "details": "Fabric: cotton viscose\nSet: tunic and trousers\nFit: relaxed\nCare: machine wash cold",
+   "age": 60,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Maroon velvet bridal lehenga",
+   "slug": "maroon-velvet-bridal-lehenga",
+   "category": "women",
+   "moment": "wedding",
+   "mrp": 44999,
+   "price": 31999,
+   "imageUrl": "https://images.unsplash.com/photo-1759906760638-eeffcb471e53",
+   "images": [],
+   "description": "Maroon bridal lehenga with panelled embroidery and a net dupatta. Jewellery is not included.",
+   "details": "Fabric: velvet with net dupatta\nSet: lehenga, blouse, dupatta\nWork: thread, sequin and stone\nCare: dry clean only",
+   "age": 61,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
+   "name": "Red embroidered short kurta",
+   "slug": "red-embroidered-short-kurta",
+   "category": "women",
+   "moment": "everyday",
+   "mrp": 1599,
+   "price": 949,
+   "imageUrl": "https://images.unsplash.com/photo-1790601118775-41de130c5f95",
+   "images": [],
+   "description": "Short red kurta with bright leaf embroidery on wide sleeves.",
+   "details": "Fabric: cotton silk\nSet: kurta only\nFit: regular\nCare: hand wash cold",
+   "age": 62,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "stock": 15
+  },
+  {
    "name": "Kanjivaram-style silk saree in red and orange",
    "slug": "kanjivaram-style-silk-saree-in-red-and-orange",
    "category": "women",
@@ -62,7 +407,7 @@
    "images": [],
    "description": "Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.",
    "details": "Fabric: art silk with zari-look weave\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
-   "age": 0,
+   "age": 63,
    "sizes": [
     "Standard"
    ],
@@ -79,7 +424,7 @@
    "images": [],
    "description": "Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.",
    "details": "Fabric: velvet and art silk\nSet: lehenga, blouse, two dupattas\nWork: thread, sequin and stone\nCare: dry clean only",
-   "age": 7,
+   "age": 64,
    "sizes": [
     "S",
     "M",
@@ -98,9 +443,9 @@
    "price": 4499,
    "imageUrl": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b",
    "images": [],
-   "description": "Tiered sharara and short kurta in soft white, finished with a gold-edged net dupatta.",
+   "description": "Tiered sharara suit with a short kurta in soft white, finished with a gold-edged net dupatta.",
    "details": "Fabric: georgette, net dupatta\nSet: kurta, sharara, dupatta\nFit: relaxed\nCare: dry clean only",
-   "age": 14,
+   "age": 65,
    "sizes": [
     "S",
     "M",
@@ -121,7 +466,7 @@
    "images": [],
    "description": "Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.",
    "details": "Fabric: georgette, satin blouse\nSet: lehenga, blouse, dupatta\nFit: high waist, full flare\nCare: dry clean only",
-   "age": 21,
+   "age": 66,
    "sizes": [
     "S",
     "M",
@@ -142,7 +487,7 @@
    "images": [],
    "description": "Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.",
    "details": "Fabric: art silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
-   "age": 28,
+   "age": 67,
    "sizes": [
     "Standard"
    ],
@@ -159,7 +504,7 @@
    "images": [],
    "description": "Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.",
    "details": "Fabric: cotton silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean only",
-   "age": 35,
+   "age": 68,
    "sizes": [
     "Standard"
    ],
@@ -176,7 +521,7 @@
    "images": [],
    "description": "Handloom-style cotton that softens with every wash. Easy to drape for work.",
    "details": "Fabric: 100% cotton\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: hand wash cold, dry in shade",
-   "age": 41,
+   "age": 69,
    "sizes": [
     "Standard"
    ],
@@ -193,7 +538,7 @@
    "images": [],
    "description": "Sheer linen-cotton saree in charcoal with a narrow pink border.",
    "details": "Fabric: linen cotton blend\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: hand wash cold, dry in shade",
-   "age": 46,
+   "age": 70,
    "sizes": [
     "Standard"
    ],
@@ -210,7 +555,7 @@
    "images": [],
    "description": "All-over printed saree with a fluid fall and a plain navy border.",
    "details": "Fabric: satin georgette\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean recommended",
-   "age": 50,
+   "age": 71,
    "sizes": [
     "Standard"
    ],
@@ -227,7 +572,7 @@
    "images": [],
    "description": "Cream saree with small paisley prints and a patterned green and purple border.",
    "details": "Fabric: cotton silk\nLength: 5.5 m with 0.8 m blouse piece\nBlouse: unstitched\nCare: dry clean recommended",
-   "age": 53,
+   "age": 72,
    "sizes": [
     "Standard"
    ],
@@ -244,7 +589,7 @@
    "images": [],
    "description": "Layered emerald gown with an embroidered bodice and full sleeves.",
    "details": "Fabric: organza and satin\nLining: full\nWork: thread and bead\nCare: dry clean only",
-   "age": 55,
+   "age": 73,
    "sizes": [
     "S",
     "M",
@@ -263,9 +608,9 @@
    "price": 5999,
    "imageUrl": "https://images.unsplash.com/photo-1668371679302-a8ec781e876e",
    "images": [],
-   "description": "Floor-length crimson Anarkali with gold-tone detailing at the neck and sleeves.",
+   "description": "Floor-length crimson Anarkali suit with gold-tone detailing at the neck and sleeves.",
    "details": "Fabric: georgette with lining\nSet: Anarkali and dupatta\nFit: fitted bodice, full flare\nCare: dry clean only",
-   "age": 57,
+   "age": 74,
    "sizes": [
     "S",
     "M",

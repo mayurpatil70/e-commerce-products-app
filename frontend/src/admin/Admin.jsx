@@ -1,7 +1,7 @@
 import { Link, NavLink, Route, Routes } from 'react-router'
 import { ThemeButton } from '../components/Theme.jsx'
 import { Empty } from '../components/ui.jsx'
-import { SITE } from '../site.js'
+import Logo from '../components/Logo.jsx'
 import { useStore } from '../store.jsx'
 import { BookingDetail, Bookings } from './Bookings.jsx'
 import Categories from './Categories.jsx'
@@ -20,7 +20,7 @@ export default function Admin() {
   return (
     <div className="admin">
       <nav aria-label="Admin">
-        <p className="logo">{SITE.name}</p>
+        <p className="logo"><Logo /></p>
         {LINKS.map(([path, text]) => <NavLink key={path} end={!path} to={`/admin${path && `/${path}`}`}>{text}</NavLink>)}
         <Link to="/">View website</Link>
         <ThemeButton />

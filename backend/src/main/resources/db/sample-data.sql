@@ -11,54 +11,120 @@ INSERT INTO categories (slug, name, image_url, sort_order) VALUES
   ('bags-accessories', 'Bags and accessories', 'https://images.unsplash.com/photo-1639597784714-4905e95de813', 7);
 
 INSERT INTO products (slug, name, brand, category_id, moment, description, details, mrp, price, image_url, created_at) VALUES
+  ('pink-block-print-kurta-set', 'Pink block print kurta set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Straight cotton kurta with floral block prints and matching printed trousers.', 'Fabric: 100% cotton
+Set: kurta and trousers
+Fit: regular
+Care: machine wash cold', 2499, 1499, 'https://images.unsplash.com/photo-1741847639057-b51a25d42892', now() - interval '0 hours'),
+  ('bottle-green-silk-saree-with-gold-border', 'Bottle green silk saree with gold border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep green saree with a broad woven gold-tone border and pallu.', 'Fabric: art silk
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean only', 6999, 4699, 'https://images.unsplash.com/photo-1770838447151-05a876cdee3d', now() - interval '7 hours'),
+  ('white-floral-kurta-set-with-lace-hem', 'White floral kurta set with lace hem', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'White cotton kurta with flower motifs, a printed placket and lace at the hem. Comes with matching trousers.', 'Fabric: 100% cotton
+Set: kurta and trousers
+Fit: straight
+Care: machine wash cold', 2799, 1799, 'https://images.unsplash.com/photo-1745313452052-0e4e341f326c', now() - interval '14 hours'),
+  ('pink-floral-co-ord-set', 'Pink floral co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Relaxed tunic and wide trousers with a large white floral print. Bag is not included.', 'Fabric: viscose
+Set: tunic and trousers
+Fit: relaxed
+Care: hand wash cold', 2999, 1899, 'https://images.unsplash.com/photo-1768033976371-0e4ef195dfa2', now() - interval '21 hours'),
+  ('marigold-and-maroon-bridal-lehenga', 'Marigold and maroon bridal lehenga', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Heavily embroidered marigold lehenga with paisley panels and a maroon dupatta with tassels.', 'Fabric: art silk
+Set: lehenga, blouse, dupatta
+Work: zari-look and stone
+Care: dry clean only', 39999, 28999, 'https://images.unsplash.com/photo-1767955694884-d4bf352c23c2', now() - interval '28 hours'),
+  ('maroon-chikankari-style-kurta', 'Maroon chikankari-style kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Sheer-sleeved maroon kurta with white thread embroidery across the front.', 'Fabric: georgette with lining
+Set: kurta only
+Fit: regular
+Care: hand wash cold', 2499, 1599, 'https://images.unsplash.com/photo-1708534246055-d7b149acb731', now() - interval '35 hours'),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'Yellow tiered dress with embroidered yoke', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Long tiered cotton dress with a colourful embroidered yoke and tie neck.', 'Fabric: 100% cotton
+Fit: relaxed
+Length: ankle
+Care: hand wash cold', 2499, 1499, 'https://images.unsplash.com/photo-1760287363878-1a09af715b80', now() - interval '41 hours'),
+  ('marigold-silk-saree-with-red-border', 'Marigold silk saree with red border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Bright marigold saree with small woven motifs and a red and gold-tone border.', 'Fabric: art silk with zari-look weave
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1597897569252-9df44c7de0db', now() - interval '46 hours'),
+  ('rani-pink-anarkali-suit', 'Rani pink Anarkali suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Flared Anarkali suit in rani pink with floral thread work, trousers and a matching dupatta.', 'Fabric: georgette with lining
+Set: Anarkali, trousers, dupatta
+Fit: full flare
+Care: dry clean only', 4999, 3299, 'https://images.unsplash.com/photo-1776436817748-f8e10a7e75b0', now() - interval '50 hours'),
+  ('green-garden-print-co-ord-set', 'Green garden print co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Satin-finish tunic and wide trousers in a dark green garden print. Bag is not included.', 'Fabric: viscose satin
+Set: tunic and trousers
+Fit: relaxed
+Care: hand wash cold', 3299, 2099, 'https://images.unsplash.com/photo-1767785829347-cc13bd969514', now() - interval '53 hours'),
+  ('vermilion-silk-blend-saree', 'Vermilion silk-blend saree', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Light vermilion saree with a gold-tone temple border.', 'Fabric: silk blend
+Length: 5.5 m with 0.8 m blouse piece
+Blouse: unstitched
+Care: dry clean recommended', 4999, 3199, 'https://images.unsplash.com/photo-1614940685083-c5409b57da6e', now() - interval '55 hours'),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'Lilac sequin lehenga with ruffle blouse', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Lilac lehenga with sequin panels and a sheer ruffle-sleeved blouse.', 'Fabric: net and organza with lining
+Set: lehenga and blouse
+Care: dry clean only', 15999, 10999, 'https://images.unsplash.com/photo-1649930055986-ca57250a7fd4', now() - interval '57 hours'),
+  ('red-kurta-with-floral-dupatta', 'Red kurta with floral dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Red cotton kurta with an embroidered front panel and a printed dupatta.', 'Fabric: cotton blend
+Set: kurta and dupatta
+Fit: straight
+Care: machine wash cold', 2299, 1399, 'https://images.unsplash.com/photo-1759840278381-bf7d5e332050', now() - interval '58 hours'),
+  ('navy-paisley-shirt-dress', 'Navy paisley shirt dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Pleated navy dress with a band collar and a printed paisley pattern.', 'Fabric: rayon
+Fit: fitted bodice, pleated skirt
+Care: hand wash cold', 2799, 1699, 'https://images.unsplash.com/photo-1760287364219-160c234ded00', now() - interval '59 hours'),
+  ('ikat-print-co-ord-set', 'Ikat print co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Button-front tunic and trousers in a coral and turquoise ikat print.', 'Fabric: cotton viscose
+Set: tunic and trousers
+Fit: relaxed
+Care: machine wash cold', 2999, 1799, 'https://images.unsplash.com/photo-1765529374927-052599af9c82', now() - interval '60 hours'),
+  ('maroon-velvet-bridal-lehenga', 'Maroon velvet bridal lehenga', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Maroon bridal lehenga with panelled embroidery and a net dupatta. Jewellery is not included.', 'Fabric: velvet with net dupatta
+Set: lehenga, blouse, dupatta
+Work: thread, sequin and stone
+Care: dry clean only', 44999, 31999, 'https://images.unsplash.com/photo-1759906760638-eeffcb471e53', now() - interval '61 hours'),
+  ('red-embroidered-short-kurta', 'Red embroidered short kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Short red kurta with bright leaf embroidery on wide sleeves.', 'Fabric: cotton silk
+Set: kurta only
+Fit: regular
+Care: hand wash cold', 1599, 949, 'https://images.unsplash.com/photo-1790601118775-41de130c5f95', now() - interval '62 hours'),
   ('kanjivaram-style-silk-saree-in-red-and-orange', 'Kanjivaram-style silk saree in red and orange', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.', 'Fabric: art silk with zari-look weave
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: dry clean only', 12999, 8999, 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb', now() - interval '0 hours'),
+Care: dry clean only', 12999, 8999, 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb', now() - interval '63 hours'),
   ('embroidered-bridal-lehenga-set', 'Embroidered bridal lehenga set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.', 'Fabric: velvet and art silk
 Set: lehenga, blouse, two dupattas
 Work: thread, sequin and stone
-Care: dry clean only', 34999, 24999, 'https://images.unsplash.com/photo-1746372283841-dbb3838f9935', now() - interval '7 hours'),
-  ('white-gota-sharara-set-with-net-dupatta', 'White gota sharara set with net dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Tiered sharara and short kurta in soft white, finished with a gold-edged net dupatta.', 'Fabric: georgette, net dupatta
+Care: dry clean only', 34999, 24999, 'https://images.unsplash.com/photo-1746372283841-dbb3838f9935', now() - interval '64 hours'),
+  ('white-gota-sharara-set-with-net-dupatta', 'White gota sharara set with net dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Tiered sharara suit with a short kurta in soft white, finished with a gold-edged net dupatta.', 'Fabric: georgette, net dupatta
 Set: kurta, sharara, dupatta
 Fit: relaxed
-Care: dry clean only', 6499, 4499, 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b', now() - interval '14 hours'),
+Care: dry clean only', 6499, 4499, 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b', now() - interval '65 hours'),
   ('marigold-lehenga-with-peach-dupatta', 'Marigold lehenga with peach dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.', 'Fabric: georgette, satin blouse
 Set: lehenga, blouse, dupatta
 Fit: high waist, full flare
-Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1574847872646-abff244bbd87', now() - interval '21 hours'),
+Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1574847872646-abff244bbd87', now() - interval '66 hours'),
   ('purple-silk-saree-with-gold-border', 'Purple silk saree with gold border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.', 'Fabric: art silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1610030469983-98e550d6193c', now() - interval '28 hours'),
+Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1610030469983-98e550d6193c', now() - interval '67 hours'),
   ('navy-jamdani-style-saree', 'Navy Jamdani-style saree', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.', 'Fabric: cotton silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: dry clean only', 6999, 4799, 'https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e', now() - interval '35 hours'),
+Care: dry clean only', 6999, 4799, 'https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e', now() - interval '68 hours'),
   ('teal-cotton-saree-with-yellow-pallu', 'Teal cotton saree with yellow pallu', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Handloom-style cotton that softens with every wash. Easy to drape for work.', 'Fabric: 100% cotton
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: hand wash cold, dry in shade', 2999, 1999, 'https://images.unsplash.com/photo-1693023656257-87c142566ad3', now() - interval '41 hours'),
+Care: hand wash cold, dry in shade', 2999, 1999, 'https://images.unsplash.com/photo-1693023656257-87c142566ad3', now() - interval '69 hours'),
   ('charcoal-linen-saree-with-pink-border', 'Charcoal linen saree with pink border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Sheer linen-cotton saree in charcoal with a narrow pink border.', 'Fabric: linen cotton blend
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: hand wash cold, dry in shade', 3499, 2299, 'https://images.unsplash.com/photo-1758119461027-44f323ed6b4c', now() - interval '46 hours'),
+Care: hand wash cold, dry in shade', 3499, 2299, 'https://images.unsplash.com/photo-1758119461027-44f323ed6b4c', now() - interval '70 hours'),
   ('printed-satin-saree-in-indigo-and-rust', 'Printed satin saree in indigo and rust', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'All-over printed saree with a fluid fall and a plain navy border.', 'Fabric: satin georgette
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: dry clean recommended', 2499, 1599, 'https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb', now() - interval '50 hours'),
+Care: dry clean recommended', 2499, 1599, 'https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb', now() - interval '71 hours'),
   ('cream-paisley-saree-with-green-border', 'Cream paisley saree with green border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Cream saree with small paisley prints and a patterned green and purple border.', 'Fabric: cotton silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
-Care: dry clean recommended', 2799, 1799, 'https://images.unsplash.com/photo-1739429942851-9083ee185d3d', now() - interval '53 hours'),
+Care: dry clean recommended', 2799, 1799, 'https://images.unsplash.com/photo-1739429942851-9083ee185d3d', now() - interval '72 hours'),
   ('emerald-floor-length-gown', 'Emerald floor-length gown', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Layered emerald gown with an embroidered bodice and full sleeves.', 'Fabric: organza and satin
 Lining: full
 Work: thread and bead
-Care: dry clean only', 11999, 8499, 'https://images.unsplash.com/photo-1619715613791-89d35b51ff81', now() - interval '55 hours'),
-  ('crimson-anarkali-with-dupatta', 'Crimson Anarkali with dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Floor-length crimson Anarkali with gold-tone detailing at the neck and sleeves.', 'Fabric: georgette with lining
+Care: dry clean only', 11999, 8499, 'https://images.unsplash.com/photo-1619715613791-89d35b51ff81', now() - interval '73 hours'),
+  ('crimson-anarkali-with-dupatta', 'Crimson Anarkali with dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Floor-length crimson Anarkali suit with gold-tone detailing at the neck and sleeves.', 'Fabric: georgette with lining
 Set: Anarkali and dupatta
 Fit: fitted bodice, full flare
-Care: dry clean only', 8999, 5999, 'https://images.unsplash.com/photo-1668371679302-a8ec781e876e', now() - interval '57 hours'),
+Care: dry clean only', 8999, 5999, 'https://images.unsplash.com/photo-1668371679302-a8ec781e876e', now() - interval '74 hours'),
   ('ivory-embroidered-sherwani-with-stole', 'Ivory embroidered sherwani with stole', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Ivory sherwani with tonal thread work from collar to hem, with a matching stole.', 'Fabric: art silk with lining
 Set: sherwani and stole
 Fit: tailored
@@ -223,6 +289,79 @@ SELECT p.id, i.url, i.sort_order FROM (VALUES
 
 INSERT INTO product_variants (product_id, label, stock, sort_order)
 SELECT p.id, v.label, v.stock, v.sort_order FROM (VALUES
+  ('pink-block-print-kurta-set', 'S', 15, 0),
+  ('pink-block-print-kurta-set', 'M', 15, 1),
+  ('pink-block-print-kurta-set', 'L', 15, 2),
+  ('pink-block-print-kurta-set', 'XL', 15, 3),
+  ('pink-block-print-kurta-set', 'XXL', 15, 4),
+  ('bottle-green-silk-saree-with-gold-border', 'Standard', 40, 0),
+  ('white-floral-kurta-set-with-lace-hem', 'S', 15, 0),
+  ('white-floral-kurta-set-with-lace-hem', 'M', 15, 1),
+  ('white-floral-kurta-set-with-lace-hem', 'L', 15, 2),
+  ('white-floral-kurta-set-with-lace-hem', 'XL', 15, 3),
+  ('white-floral-kurta-set-with-lace-hem', 'XXL', 15, 4),
+  ('pink-floral-co-ord-set', 'S', 15, 0),
+  ('pink-floral-co-ord-set', 'M', 15, 1),
+  ('pink-floral-co-ord-set', 'L', 15, 2),
+  ('pink-floral-co-ord-set', 'XL', 15, 3),
+  ('pink-floral-co-ord-set', 'XXL', 15, 4),
+  ('marigold-and-maroon-bridal-lehenga', 'S', 15, 0),
+  ('marigold-and-maroon-bridal-lehenga', 'M', 15, 1),
+  ('marigold-and-maroon-bridal-lehenga', 'L', 15, 2),
+  ('marigold-and-maroon-bridal-lehenga', 'XL', 15, 3),
+  ('marigold-and-maroon-bridal-lehenga', 'XXL', 15, 4),
+  ('maroon-chikankari-style-kurta', 'S', 15, 0),
+  ('maroon-chikankari-style-kurta', 'M', 15, 1),
+  ('maroon-chikankari-style-kurta', 'L', 15, 2),
+  ('maroon-chikankari-style-kurta', 'XL', 15, 3),
+  ('maroon-chikankari-style-kurta', 'XXL', 15, 4),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'S', 15, 0),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'M', 15, 1),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'L', 15, 2),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'XL', 15, 3),
+  ('yellow-tiered-dress-with-embroidered-yoke', 'XXL', 15, 4),
+  ('marigold-silk-saree-with-red-border', 'Standard', 40, 0),
+  ('rani-pink-anarkali-suit', 'S', 15, 0),
+  ('rani-pink-anarkali-suit', 'M', 15, 1),
+  ('rani-pink-anarkali-suit', 'L', 15, 2),
+  ('rani-pink-anarkali-suit', 'XL', 15, 3),
+  ('rani-pink-anarkali-suit', 'XXL', 15, 4),
+  ('green-garden-print-co-ord-set', 'S', 15, 0),
+  ('green-garden-print-co-ord-set', 'M', 15, 1),
+  ('green-garden-print-co-ord-set', 'L', 15, 2),
+  ('green-garden-print-co-ord-set', 'XL', 15, 3),
+  ('green-garden-print-co-ord-set', 'XXL', 15, 4),
+  ('vermilion-silk-blend-saree', 'Standard', 40, 0),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'S', 15, 0),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'M', 15, 1),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'L', 15, 2),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'XL', 15, 3),
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'XXL', 15, 4),
+  ('red-kurta-with-floral-dupatta', 'S', 15, 0),
+  ('red-kurta-with-floral-dupatta', 'M', 15, 1),
+  ('red-kurta-with-floral-dupatta', 'L', 15, 2),
+  ('red-kurta-with-floral-dupatta', 'XL', 15, 3),
+  ('red-kurta-with-floral-dupatta', 'XXL', 15, 4),
+  ('navy-paisley-shirt-dress', 'S', 15, 0),
+  ('navy-paisley-shirt-dress', 'M', 15, 1),
+  ('navy-paisley-shirt-dress', 'L', 15, 2),
+  ('navy-paisley-shirt-dress', 'XL', 15, 3),
+  ('navy-paisley-shirt-dress', 'XXL', 15, 4),
+  ('ikat-print-co-ord-set', 'S', 15, 0),
+  ('ikat-print-co-ord-set', 'M', 15, 1),
+  ('ikat-print-co-ord-set', 'L', 15, 2),
+  ('ikat-print-co-ord-set', 'XL', 15, 3),
+  ('ikat-print-co-ord-set', 'XXL', 15, 4),
+  ('maroon-velvet-bridal-lehenga', 'S', 15, 0),
+  ('maroon-velvet-bridal-lehenga', 'M', 15, 1),
+  ('maroon-velvet-bridal-lehenga', 'L', 15, 2),
+  ('maroon-velvet-bridal-lehenga', 'XL', 15, 3),
+  ('maroon-velvet-bridal-lehenga', 'XXL', 15, 4),
+  ('red-embroidered-short-kurta', 'S', 15, 0),
+  ('red-embroidered-short-kurta', 'M', 15, 1),
+  ('red-embroidered-short-kurta', 'L', 15, 2),
+  ('red-embroidered-short-kurta', 'XL', 15, 3),
+  ('red-embroidered-short-kurta', 'XXL', 15, 4),
   ('kanjivaram-style-silk-saree-in-red-and-orange', 'Standard', 40, 0),
   ('embroidered-bridal-lehenga-set', 'S', 15, 0),
   ('embroidered-bridal-lehenga-set', 'M', 15, 1),

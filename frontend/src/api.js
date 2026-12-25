@@ -103,7 +103,7 @@ export const api = {
 
 /** The address of a picture at a given width. Unsplash resizes and compresses its photos for us. */
 export function photo(url, width, ratio) {
-  if (!url) return '/favicon.svg'
+  if (!url) return '/favicon.png'
   if (url.startsWith('/api/')) return BASE + url
   if (!url.startsWith('https://images.unsplash.com/')) return url
   const height = ratio ? `&h=${Math.round(width * ratio)}` : ''

@@ -2,7 +2,7 @@ import { useSearchParams } from 'react-router'
 import { api, query } from '../api.js'
 import { ProductCard } from '../components/Cards.jsx'
 import { Empty, Loaded, Title, useLoad } from '../components/ui.jsx'
-import { MOMENTS } from '../site.js'
+import { MOMENTS, WOMEN_TYPES } from '../site.js'
 import { useStore } from '../store.jsx'
 
 const SORTS = [['new', 'Newest'], ['popular', 'Most bought'], ['price-low', 'Price, low to high'], ['price-high', 'Price, high to low'], ['discount', 'Biggest discount']]
@@ -23,7 +23,8 @@ export default function Shop() {
   }
   const category = categories.find((c) => c.slug === filters.category)
   const moment = MOMENTS.find((m) => m.id === filters.moment)
-  const title = filters.q ? `Results for "${filters.q}"` : category?.name || moment?.label || 'All products'
+  const type = filters.category === 'women' && WOMEN_TYPES.find((t) => t.q === filters.q)
+  const title = type ? type.label : filters.q ? `Results for "${filters.q}"` : category?.name || moment?.label || 'All products'
   const active = ['category', 'moment', 'size', 'min', 'max', 'inStock', 'onSale'].filter((k) => filters[k]).length
   const goTo = (page) => {
     set({ page: page === 1 ? '' : String(page) })
@@ -40,6 +41,11 @@ export default function Shop() {
           </select>
         </label>
       </div>
+      {filters.category === 'women' && (
+        <div className="chips types">
+          {WOMEN_TYPES.filter((t) => t.q).map((t) => <button type="button" key={t.q} className="chip" aria-pressed={filters.q === t.q} onClick={() => set({ q: filters.q === t.q ? '' : t.q })}>{t.label}</button>)}
+        </div>
+      )}
       <details className="filters" open={window.innerWidth > 900 || undefined}>
         <summary>Filters{active > 0 && ` (${active})`}</summary>
         <div className="filter-body">
