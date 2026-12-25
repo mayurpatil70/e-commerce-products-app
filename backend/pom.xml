@@ -11,10 +11,10 @@
     <relativePath/>
   </parent>
 
-  <groupId>in.mizaat</groupId>
-  <artifactId>mizaat-api</artifactId>
+  <groupId>in.mizat</groupId>
+  <artifactId>mizat-api</artifactId>
   <version>1.0.0</version>
-  <name>mizaat-api</name>
+  <name>mizat-api</name>
   <description>Shop and tour packages API</description>
 
   <properties>
@@ -42,7 +42,7 @@
   </dependencies>
 
   <build>
-    <finalName>mizaat-api</finalName>
+    <finalName>mizat-api</finalName>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

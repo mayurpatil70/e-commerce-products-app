@@ -2,8 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { api, session, storage } from './api.js'
 
 const Store = createContext(null)
-const CART_KEY = 'mizaat-cart'
-const COMPARE_KEY = 'mizaat-compare'
+const CART_KEY = 'mizat-cart'
+const COMPARE_KEY = 'mizat-compare'
 const COMPARE_MAX = 4
 
 export const useStore = () => useContext(Store)

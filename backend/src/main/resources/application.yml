@@ -1,7 +1,7 @@
 # Every secret comes from environment variables or a .env file. Nothing secret lives here.
 spring:
   application:
-    name: mizaat-api
+    name: mizat-api
   config:
     # Reads backend/.env when it exists, so you do not have to export variables by hand.
     import: "optional:file:.env[.properties],optional:file:backend/.env[.properties]"

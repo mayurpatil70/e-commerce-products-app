@@ -1,4 +1,4 @@
-# Mizaat: shop and tour packages
+# Mizat: shop and tour packages
 
 React website, Java Spring Boot API, Neon PostgreSQL database.
 
@@ -51,7 +51,7 @@ Refunds are sent from the Razorpay dashboard. The admin panel shows which ones a
 
 **Two servers.** Host `frontend` on Vercel with `VITE_API_URL` set to the API address, and host the API elsewhere with `ALLOWED_ORIGINS` set to the website address. Vercel cannot run Spring Boot directly.
 
-**Your own domain.** Add `mizaat.in` in your host's domain settings and follow its DNS steps. With two servers, set `ALLOWED_ORIGINS` to `https://mizaat.in,https://www.mizaat.in`.
+**Your own domain.** Add `mizat.in` in your host's domain settings and follow its DNS steps. With two servers, set `ALLOWED_ORIGINS` to `https://mizat.in,https://www.mizat.in`.
 
 **Demo shop.** Until the website can reach an API, it shows the sample products from `frontend/src/demo-data.json` with a note that orders are not open. Once `VITE_API_URL` is set, or the website and API share one address, the real shop is used and demo mode never appears.
 
@@ -62,7 +62,7 @@ The website installs like an app. On Android or a computer, use **Browse > Insta
 ## What is inside
 
 ```
-backend/src/main/java/in/mizaat
+backend/src/main/java/in/mizat
   auth      accounts, sign-in, passwords
   catalog   products, search, reviews, wishlist
   order     cart prices, orders, returns, Razorpay

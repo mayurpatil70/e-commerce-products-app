@@ -20,6 +20,6 @@ RUN mkdir -p src/main/resources/static/error \
 FROM eclipse-temurin:21-jre
 RUN useradd --system app
 USER app
-COPY --from=api /api/target/mizaat-api.jar /app.jar
+COPY --from=api /api/target/mizat-api.jar /app.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75", "-jar", "/app.jar"]

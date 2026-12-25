@@ -11,272 +11,272 @@ INSERT INTO categories (slug, name, image_url, sort_order) VALUES
   ('bags-accessories', 'Bags and accessories', 'https://images.unsplash.com/photo-1639597784714-4905e95de813', 7);
 
 INSERT INTO products (slug, name, brand, category_id, moment, description, details, mrp, price, image_url, created_at) VALUES
-  ('pink-block-print-kurta-set', 'Pink block print kurta set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Straight cotton kurta with floral block prints and matching printed trousers.', 'Fabric: 100% cotton
+  ('pink-block-print-kurta-set', 'Pink block print kurta set', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Straight cotton kurta with floral block prints and matching printed trousers.', 'Fabric: 100% cotton
 Set: kurta and trousers
 Fit: regular
 Care: machine wash cold', 2499, 1499, 'https://images.unsplash.com/photo-1741847639057-b51a25d42892', now() - interval '0 hours'),
-  ('bottle-green-silk-saree-with-gold-border', 'Bottle green silk saree with gold border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep green saree with a broad woven gold-tone border and pallu.', 'Fabric: art silk
+  ('bottle-green-silk-saree-with-gold-border', 'Bottle green silk saree with gold border', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep green saree with a broad woven gold-tone border and pallu.', 'Fabric: art silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean only', 6999, 4699, 'https://images.unsplash.com/photo-1770838447151-05a876cdee3d', now() - interval '7 hours'),
-  ('white-floral-kurta-set-with-lace-hem', 'White floral kurta set with lace hem', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'White cotton kurta with flower motifs, a printed placket and lace at the hem. Comes with matching trousers.', 'Fabric: 100% cotton
+  ('white-floral-kurta-set-with-lace-hem', 'White floral kurta set with lace hem', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'White cotton kurta with flower motifs, a printed placket and lace at the hem. Comes with matching trousers.', 'Fabric: 100% cotton
 Set: kurta and trousers
 Fit: straight
 Care: machine wash cold', 2799, 1799, 'https://images.unsplash.com/photo-1745313452052-0e4e341f326c', now() - interval '14 hours'),
-  ('pink-floral-co-ord-set', 'Pink floral co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Relaxed tunic and wide trousers with a large white floral print. Bag is not included.', 'Fabric: viscose
+  ('pink-floral-co-ord-set', 'Pink floral co-ord set', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Relaxed tunic and wide trousers with a large white floral print. Bag is not included.', 'Fabric: viscose
 Set: tunic and trousers
 Fit: relaxed
 Care: hand wash cold', 2999, 1899, 'https://images.unsplash.com/photo-1768033976371-0e4ef195dfa2', now() - interval '21 hours'),
-  ('marigold-and-maroon-bridal-lehenga', 'Marigold and maroon bridal lehenga', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Heavily embroidered marigold lehenga with paisley panels and a maroon dupatta with tassels.', 'Fabric: art silk
+  ('marigold-and-maroon-bridal-lehenga', 'Marigold and maroon bridal lehenga', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Heavily embroidered marigold lehenga with paisley panels and a maroon dupatta with tassels.', 'Fabric: art silk
 Set: lehenga, blouse, dupatta
 Work: zari-look and stone
 Care: dry clean only', 39999, 28999, 'https://images.unsplash.com/photo-1767955694884-d4bf352c23c2', now() - interval '28 hours'),
-  ('maroon-chikankari-style-kurta', 'Maroon chikankari-style kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Sheer-sleeved maroon kurta with white thread embroidery across the front.', 'Fabric: georgette with lining
+  ('maroon-chikankari-style-kurta', 'Maroon chikankari-style kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Sheer-sleeved maroon kurta with white thread embroidery across the front.', 'Fabric: georgette with lining
 Set: kurta only
 Fit: regular
 Care: hand wash cold', 2499, 1599, 'https://images.unsplash.com/photo-1708534246055-d7b149acb731', now() - interval '35 hours'),
-  ('yellow-tiered-dress-with-embroidered-yoke', 'Yellow tiered dress with embroidered yoke', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Long tiered cotton dress with a colourful embroidered yoke and tie neck.', 'Fabric: 100% cotton
+  ('yellow-tiered-dress-with-embroidered-yoke', 'Yellow tiered dress with embroidered yoke', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Long tiered cotton dress with a colourful embroidered yoke and tie neck.', 'Fabric: 100% cotton
 Fit: relaxed
 Length: ankle
 Care: hand wash cold', 2499, 1499, 'https://images.unsplash.com/photo-1760287363878-1a09af715b80', now() - interval '41 hours'),
-  ('marigold-silk-saree-with-red-border', 'Marigold silk saree with red border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Bright marigold saree with small woven motifs and a red and gold-tone border.', 'Fabric: art silk with zari-look weave
+  ('marigold-silk-saree-with-red-border', 'Marigold silk saree with red border', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Bright marigold saree with small woven motifs and a red and gold-tone border.', 'Fabric: art silk with zari-look weave
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1597897569252-9df44c7de0db', now() - interval '46 hours'),
-  ('rani-pink-anarkali-suit', 'Rani pink Anarkali suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Flared Anarkali suit in rani pink with floral thread work, trousers and a matching dupatta.', 'Fabric: georgette with lining
+  ('rani-pink-anarkali-suit', 'Rani pink Anarkali suit', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Flared Anarkali suit in rani pink with floral thread work, trousers and a matching dupatta.', 'Fabric: georgette with lining
 Set: Anarkali, trousers, dupatta
 Fit: full flare
 Care: dry clean only', 4999, 3299, 'https://images.unsplash.com/photo-1776436817748-f8e10a7e75b0', now() - interval '50 hours'),
-  ('green-garden-print-co-ord-set', 'Green garden print co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Satin-finish tunic and wide trousers in a dark green garden print. Bag is not included.', 'Fabric: viscose satin
+  ('green-garden-print-co-ord-set', 'Green garden print co-ord set', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Satin-finish tunic and wide trousers in a dark green garden print. Bag is not included.', 'Fabric: viscose satin
 Set: tunic and trousers
 Fit: relaxed
 Care: hand wash cold', 3299, 2099, 'https://images.unsplash.com/photo-1767785829347-cc13bd969514', now() - interval '53 hours'),
-  ('vermilion-silk-blend-saree', 'Vermilion silk-blend saree', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Light vermilion saree with a gold-tone temple border.', 'Fabric: silk blend
+  ('vermilion-silk-blend-saree', 'Vermilion silk-blend saree', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Light vermilion saree with a gold-tone temple border.', 'Fabric: silk blend
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean recommended', 4999, 3199, 'https://images.unsplash.com/photo-1614940685083-c5409b57da6e', now() - interval '55 hours'),
-  ('lilac-sequin-lehenga-with-ruffle-blouse', 'Lilac sequin lehenga with ruffle blouse', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Lilac lehenga with sequin panels and a sheer ruffle-sleeved blouse.', 'Fabric: net and organza with lining
+  ('lilac-sequin-lehenga-with-ruffle-blouse', 'Lilac sequin lehenga with ruffle blouse', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Lilac lehenga with sequin panels and a sheer ruffle-sleeved blouse.', 'Fabric: net and organza with lining
 Set: lehenga and blouse
 Care: dry clean only', 15999, 10999, 'https://images.unsplash.com/photo-1649930055986-ca57250a7fd4', now() - interval '57 hours'),
-  ('red-kurta-with-floral-dupatta', 'Red kurta with floral dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Red cotton kurta with an embroidered front panel and a printed dupatta.', 'Fabric: cotton blend
+  ('red-kurta-with-floral-dupatta', 'Red kurta with floral dupatta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Red cotton kurta with an embroidered front panel and a printed dupatta.', 'Fabric: cotton blend
 Set: kurta and dupatta
 Fit: straight
 Care: machine wash cold', 2299, 1399, 'https://images.unsplash.com/photo-1759840278381-bf7d5e332050', now() - interval '58 hours'),
-  ('navy-paisley-shirt-dress', 'Navy paisley shirt dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Pleated navy dress with a band collar and a printed paisley pattern.', 'Fabric: rayon
+  ('navy-paisley-shirt-dress', 'Navy paisley shirt dress', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Pleated navy dress with a band collar and a printed paisley pattern.', 'Fabric: rayon
 Fit: fitted bodice, pleated skirt
 Care: hand wash cold', 2799, 1699, 'https://images.unsplash.com/photo-1760287364219-160c234ded00', now() - interval '59 hours'),
-  ('ikat-print-co-ord-set', 'Ikat print co-ord set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Button-front tunic and trousers in a coral and turquoise ikat print.', 'Fabric: cotton viscose
+  ('ikat-print-co-ord-set', 'Ikat print co-ord set', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'travel', 'Button-front tunic and trousers in a coral and turquoise ikat print.', 'Fabric: cotton viscose
 Set: tunic and trousers
 Fit: relaxed
 Care: machine wash cold', 2999, 1799, 'https://images.unsplash.com/photo-1765529374927-052599af9c82', now() - interval '60 hours'),
-  ('maroon-velvet-bridal-lehenga', 'Maroon velvet bridal lehenga', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Maroon bridal lehenga with panelled embroidery and a net dupatta. Jewellery is not included.', 'Fabric: velvet with net dupatta
+  ('maroon-velvet-bridal-lehenga', 'Maroon velvet bridal lehenga', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Maroon bridal lehenga with panelled embroidery and a net dupatta. Jewellery is not included.', 'Fabric: velvet with net dupatta
 Set: lehenga, blouse, dupatta
 Work: thread, sequin and stone
 Care: dry clean only', 44999, 31999, 'https://images.unsplash.com/photo-1759906760638-eeffcb471e53', now() - interval '61 hours'),
-  ('red-embroidered-short-kurta', 'Red embroidered short kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Short red kurta with bright leaf embroidery on wide sleeves.', 'Fabric: cotton silk
+  ('red-embroidered-short-kurta', 'Red embroidered short kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Short red kurta with bright leaf embroidery on wide sleeves.', 'Fabric: cotton silk
 Set: kurta only
 Fit: regular
 Care: hand wash cold', 1599, 949, 'https://images.unsplash.com/photo-1790601118775-41de130c5f95', now() - interval '62 hours'),
-  ('kanjivaram-style-silk-saree-in-red-and-orange', 'Kanjivaram-style silk saree in red and orange', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.', 'Fabric: art silk with zari-look weave
+  ('kanjivaram-style-silk-saree-in-red-and-orange', 'Kanjivaram-style silk saree in red and orange', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Art silk saree with woven gold-tone dots and a broad contrast border. Shown with a magenta blouse.', 'Fabric: art silk with zari-look weave
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean only', 12999, 8999, 'https://images.unsplash.com/photo-1617627143750-d86bc21e42bb', now() - interval '63 hours'),
-  ('embroidered-bridal-lehenga-set', 'Embroidered bridal lehenga set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.', 'Fabric: velvet and art silk
+  ('embroidered-bridal-lehenga-set', 'Embroidered bridal lehenga set', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Panelled lehenga with multicolour thread and sequin work, a teal blouse and two dupattas.', 'Fabric: velvet and art silk
 Set: lehenga, blouse, two dupattas
 Work: thread, sequin and stone
 Care: dry clean only', 34999, 24999, 'https://images.unsplash.com/photo-1746372283841-dbb3838f9935', now() - interval '64 hours'),
-  ('white-gota-sharara-set-with-net-dupatta', 'White gota sharara set with net dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Tiered sharara suit with a short kurta in soft white, finished with a gold-edged net dupatta.', 'Fabric: georgette, net dupatta
+  ('white-gota-sharara-set-with-net-dupatta', 'White gota sharara set with net dupatta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Tiered sharara suit with a short kurta in soft white, finished with a gold-edged net dupatta.', 'Fabric: georgette, net dupatta
 Set: kurta, sharara, dupatta
 Fit: relaxed
 Care: dry clean only', 6499, 4499, 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b', now() - interval '65 hours'),
-  ('marigold-lehenga-with-peach-dupatta', 'Marigold lehenga with peach dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.', 'Fabric: georgette, satin blouse
+  ('marigold-lehenga-with-peach-dupatta', 'Marigold lehenga with peach dupatta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Flared georgette lehenga with a satin blouse and an embroidered peach net dupatta.', 'Fabric: georgette, satin blouse
 Set: lehenga, blouse, dupatta
 Fit: high waist, full flare
 Care: dry clean only', 9999, 6999, 'https://images.unsplash.com/photo-1574847872646-abff244bbd87', now() - interval '66 hours'),
-  ('purple-silk-saree-with-gold-border', 'Purple silk saree with gold border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.', 'Fabric: art silk
+  ('purple-silk-saree-with-gold-border', 'Purple silk saree with gold border', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Deep purple saree with a wide brocade border and pallu. Pairs well with a velvet blouse.', 'Fabric: art silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1610030469983-98e550d6193c', now() - interval '67 hours'),
-  ('navy-jamdani-style-saree', 'Navy Jamdani-style saree', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.', 'Fabric: cotton silk
+  ('navy-jamdani-style-saree', 'Navy Jamdani-style saree', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'Lightweight navy saree with woven motifs, a silver-tone border and pink and yellow edging.', 'Fabric: cotton silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean only', 6999, 4799, 'https://images.unsplash.com/photo-1610189012906-4c0aa9b9781e', now() - interval '68 hours'),
-  ('teal-cotton-saree-with-yellow-pallu', 'Teal cotton saree with yellow pallu', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Handloom-style cotton that softens with every wash. Easy to drape for work.', 'Fabric: 100% cotton
+  ('teal-cotton-saree-with-yellow-pallu', 'Teal cotton saree with yellow pallu', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Handloom-style cotton that softens with every wash. Easy to drape for work.', 'Fabric: 100% cotton
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: hand wash cold, dry in shade', 2999, 1999, 'https://images.unsplash.com/photo-1693023656257-87c142566ad3', now() - interval '69 hours'),
-  ('charcoal-linen-saree-with-pink-border', 'Charcoal linen saree with pink border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Sheer linen-cotton saree in charcoal with a narrow pink border.', 'Fabric: linen cotton blend
+  ('charcoal-linen-saree-with-pink-border', 'Charcoal linen saree with pink border', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Sheer linen-cotton saree in charcoal with a narrow pink border.', 'Fabric: linen cotton blend
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: hand wash cold, dry in shade', 3499, 2299, 'https://images.unsplash.com/photo-1758119461027-44f323ed6b4c', now() - interval '70 hours'),
-  ('printed-satin-saree-in-indigo-and-rust', 'Printed satin saree in indigo and rust', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'All-over printed saree with a fluid fall and a plain navy border.', 'Fabric: satin georgette
+  ('printed-satin-saree-in-indigo-and-rust', 'Printed satin saree in indigo and rust', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'festive', 'All-over printed saree with a fluid fall and a plain navy border.', 'Fabric: satin georgette
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean recommended', 2499, 1599, 'https://images.unsplash.com/photo-1692992193981-d3d92fabd9cb', now() - interval '71 hours'),
-  ('cream-paisley-saree-with-green-border', 'Cream paisley saree with green border', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Cream saree with small paisley prints and a patterned green and purple border.', 'Fabric: cotton silk
+  ('cream-paisley-saree-with-green-border', 'Cream paisley saree with green border', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'everyday', 'Cream saree with small paisley prints and a patterned green and purple border.', 'Fabric: cotton silk
 Length: 5.5 m with 0.8 m blouse piece
 Blouse: unstitched
 Care: dry clean recommended', 2799, 1799, 'https://images.unsplash.com/photo-1739429942851-9083ee185d3d', now() - interval '72 hours'),
-  ('emerald-floor-length-gown', 'Emerald floor-length gown', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Layered emerald gown with an embroidered bodice and full sleeves.', 'Fabric: organza and satin
+  ('emerald-floor-length-gown', 'Emerald floor-length gown', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Layered emerald gown with an embroidered bodice and full sleeves.', 'Fabric: organza and satin
 Lining: full
 Work: thread and bead
 Care: dry clean only', 11999, 8499, 'https://images.unsplash.com/photo-1619715613791-89d35b51ff81', now() - interval '73 hours'),
-  ('crimson-anarkali-with-dupatta', 'Crimson Anarkali with dupatta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Floor-length crimson Anarkali suit with gold-tone detailing at the neck and sleeves.', 'Fabric: georgette with lining
+  ('crimson-anarkali-with-dupatta', 'Crimson Anarkali with dupatta', 'Mizat', (SELECT id FROM categories WHERE slug = 'women'), 'wedding', 'Floor-length crimson Anarkali suit with gold-tone detailing at the neck and sleeves.', 'Fabric: georgette with lining
 Set: Anarkali and dupatta
 Fit: fitted bodice, full flare
 Care: dry clean only', 8999, 5999, 'https://images.unsplash.com/photo-1668371679302-a8ec781e876e', now() - interval '74 hours'),
-  ('ivory-embroidered-sherwani-with-stole', 'Ivory embroidered sherwani with stole', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Ivory sherwani with tonal thread work from collar to hem, with a matching stole.', 'Fabric: art silk with lining
+  ('ivory-embroidered-sherwani-with-stole', 'Ivory embroidered sherwani with stole', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Ivory sherwani with tonal thread work from collar to hem, with a matching stole.', 'Fabric: art silk with lining
 Set: sherwani and stole
 Fit: tailored
 Care: dry clean only', 24999, 17999, 'https://images.unsplash.com/photo-1783188223691-8a233ee51cd8', now() - interval '1 hours'),
-  ('white-wedding-sherwani-with-red-stole', 'White wedding sherwani with red stole', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Fully embroidered white sherwani with a red velvet stole. Turban and necklace are not included.', 'Fabric: art silk with lining
+  ('white-wedding-sherwani-with-red-stole', 'White wedding sherwani with red stole', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Fully embroidered white sherwani with a red velvet stole. Turban and necklace are not included.', 'Fabric: art silk with lining
 Set: sherwani and stole
 Fit: tailored
 Care: dry clean only', 27999, 19999, 'https://images.unsplash.com/photo-1760080838961-4208536db385', now() - interval '8 hours'),
-  ('navy-achkan-with-white-trousers', 'Navy achkan with white trousers', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Band-collar achkan in a linen look with metal buttons and slim white trousers.', 'Fabric: linen blend
+  ('navy-achkan-with-white-trousers', 'Navy achkan with white trousers', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'wedding', 'Band-collar achkan in a linen look with metal buttons and slim white trousers.', 'Fabric: linen blend
 Set: achkan and trousers
 Fit: tailored
 Care: dry clean only', 7999, 5499, 'https://images.unsplash.com/photo-1785613590152-63d713bc94b4', now() - interval '15 hours'),
-  ('pista-mirror-work-kurta', 'Pista mirror-work kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Pale green kurta with allover Lucknowi-style embroidery and small mirrors.', 'Fabric: viscose georgette
+  ('pista-mirror-work-kurta', 'Pista mirror-work kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Pale green kurta with allover Lucknowi-style embroidery and small mirrors.', 'Fabric: viscose georgette
 Set: kurta only
 Fit: regular
 Care: dry clean only', 3999, 2799, 'https://images.unsplash.com/photo-1727835523545-70ee992b5763', now() - interval '22 hours'),
-  ('pink-sequin-work-kurta', 'Pink sequin-work kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Soft pink kurta with sequin work in running vines across the front.', 'Fabric: viscose georgette
+  ('pink-sequin-work-kurta', 'Pink sequin-work kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Soft pink kurta with sequin work in running vines across the front.', 'Fabric: viscose georgette
 Set: kurta only
 Fit: regular
 Care: dry clean only', 3999, 2699, 'https://images.unsplash.com/photo-1727835523550-18478cacefa2', now() - interval '29 hours'),
-  ('royal-blue-pathani-suit', 'Royal blue Pathani suit', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Collared Pathani kurta with tonal embroidery on the placket and matching salwar.', 'Fabric: cotton blend
+  ('royal-blue-pathani-suit', 'Royal blue Pathani suit', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'Collared Pathani kurta with tonal embroidery on the placket and matching salwar.', 'Fabric: cotton blend
 Set: kurta and salwar
 Fit: regular
 Care: machine wash cold', 2999, 1999, 'https://images.unsplash.com/photo-1770359993283-a2c2f386584e', now() - interval '36 hours'),
-  ('black-kurta-with-textured-waistcoat', 'Black kurta with textured waistcoat', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'All-black set with a self-textured waistcoat for evening functions.', 'Fabric: cotton blend
+  ('black-kurta-with-textured-waistcoat', 'Black kurta with textured waistcoat', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'festive', 'All-black set with a self-textured waistcoat for evening functions.', 'Fabric: cotton blend
 Set: kurta and waistcoat
 Fit: slim
 Care: dry clean only', 4999, 3499, 'https://images.unsplash.com/photo-1744551358303-46edae8b374b', now() - interval '42 hours'),
-  ('wine-textured-kurta', 'Wine textured kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Knee-length kurta in a woven wine texture with a plain placket.', 'Fabric: 100% cotton
+  ('wine-textured-kurta', 'Wine textured kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Knee-length kurta in a woven wine texture with a plain placket.', 'Fabric: 100% cotton
 Set: kurta only
 Fit: regular
 Care: machine wash cold', 1999, 1299, 'https://images.unsplash.com/photo-1628250521470-28c1fc54616c', now() - interval '47 hours'),
-  ('lemon-cotton-kurta', 'Lemon cotton kurta', 'Mizaat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Light cotton kurta with a chest pocket and pearl-finish buttons.', 'Fabric: 100% cotton
+  ('lemon-cotton-kurta', 'Lemon cotton kurta', 'Mizat', (SELECT id FROM categories WHERE slug = 'men'), 'everyday', 'Light cotton kurta with a chest pocket and pearl-finish buttons.', 'Fabric: 100% cotton
 Set: kurta only
 Fit: regular
 Care: machine wash cold', 1499, 999, 'https://images.unsplash.com/photo-1701365676249-9d7ab5022dec', now() - interval '51 hours'),
-  ('pink-polka-dot-dress', 'Pink polka dot dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'Long-sleeved cotton dress with a rounded collar and gathered yoke.', 'Fabric: 100% cotton
+  ('pink-polka-dot-dress', 'Pink polka dot dress', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'festive', 'Long-sleeved cotton dress with a rounded collar and gathered yoke.', 'Fabric: 100% cotton
 Fastening: back button
 Care: machine wash cold', 1799, 1199, 'https://images.unsplash.com/photo-1735416885799-62d9108b30f1', now() - interval '2 hours'),
-  ('ivory-lace-party-dress', 'Ivory lace party dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'wedding', 'Sleeveless party dress with a lace overlay and a lined skirt.', 'Fabric: polyester lace, cotton lining
+  ('ivory-lace-party-dress', 'Ivory lace party dress', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'wedding', 'Sleeveless party dress with a lace overlay and a lined skirt.', 'Fabric: polyester lace, cotton lining
 Fastening: back zip
 Care: hand wash cold', 2499, 1699, 'https://images.unsplash.com/photo-1544586947-3e09d1a036f1', now() - interval '9 hours'),
-  ('strawberry-print-cotton-dress', 'Strawberry print cotton dress', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Soft jersey dress with flutter sleeves and a red scalloped edge.', 'Fabric: cotton jersey
+  ('strawberry-print-cotton-dress', 'Strawberry print cotton dress', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Soft jersey dress with flutter sleeves and a red scalloped edge.', 'Fabric: cotton jersey
 Fastening: back snap
 Care: machine wash cold', 1299, 849, 'https://images.unsplash.com/photo-1572005700111-a96a2cb503c2', now() - interval '16 hours'),
-  ('floral-romper-with-lace-trim', 'Floral romper with lace trim', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Blue floral romper with lace at the sleeves and hem.', 'Fabric: cotton jersey
+  ('floral-romper-with-lace-trim', 'Floral romper with lace trim', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Blue floral romper with lace at the sleeves and hem.', 'Fabric: cotton jersey
 Fastening: snap base
 Care: machine wash cold', 1199, 799, 'https://images.unsplash.com/photo-1572005658511-783ef941af3b', now() - interval '23 hours'),
-  ('ruffle-top-and-striped-shorts-set', 'Ruffle top and striped shorts set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Cream ruffle top with striped bloomers. Sandals and toy camera are not included.', 'Fabric: cotton muslin
+  ('ruffle-top-and-striped-shorts-set', 'Ruffle top and striped shorts set', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'everyday', 'Cream ruffle top with striped bloomers. Sandals and toy camera are not included.', 'Fabric: cotton muslin
 Set: top and shorts
 Care: machine wash cold', 1499, 999, 'https://images.unsplash.com/photo-1777397660834-67c6d0eabe15', now() - interval '30 hours'),
-  ('animal-print-bodysuits-set-of-3', 'Animal print bodysuits, set of 3', 'Mizaat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Short-sleeved bodysuits in three light prints with an envelope neck.', 'Fabric: 100% cotton
+  ('animal-print-bodysuits-set-of-3', 'Animal print bodysuits, set of 3', 'Mizat', (SELECT id FROM categories WHERE slug = 'kids'), 'gifting', 'Short-sleeved bodysuits in three light prints with an envelope neck.', 'Fabric: 100% cotton
 Set: 3 bodysuits
 Care: machine wash cold', 1299, 899, 'https://images.unsplash.com/photo-1569974641446-22542de88536', now() - interval '37 hours'),
-  ('temple-necklace-and-earring-set', 'Temple necklace and earring set', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'wedding', 'Gold-tone temple necklace with ruby-coloured stones and matching earrings.', 'Material: brass alloy, gold-tone plating
+  ('temple-necklace-and-earring-set', 'Temple necklace and earring set', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'wedding', 'Gold-tone temple necklace with ruby-coloured stones and matching earrings.', 'Material: brass alloy, gold-tone plating
 Set: necklace and earrings
 Care: keep dry, store in the box', 4999, 3299, 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed', now() - interval '3 hours'),
-  ('ruby-tone-drop-earrings', 'Ruby-tone drop earrings', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Teardrop earrings with deep red stones and a crystal border.', 'Material: alloy, gold-tone plating
+  ('ruby-tone-drop-earrings', 'Ruby-tone drop earrings', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Teardrop earrings with deep red stones and a crystal border.', 'Material: alloy, gold-tone plating
 Length: 5 cm
 Care: keep dry', 1499, 899, 'https://images.unsplash.com/photo-1671642883395-0ab89c3ac890', now() - interval '10 hours'),
-  ('sapphire-tone-statement-earrings', 'Sapphire-tone statement earrings', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Oval crystal earrings with a blue centre stone.', 'Material: alloy, rhodium-tone plating
+  ('sapphire-tone-statement-earrings', 'Sapphire-tone statement earrings', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Oval crystal earrings with a blue centre stone.', 'Material: alloy, rhodium-tone plating
 Length: 6 cm
 Care: keep dry', 1699, 999, 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908', now() - interval '17 hours'),
-  ('layered-pendant-necklace', 'Layered pendant necklace', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'everyday', 'Two chains with a blue-green crystal and a crescent pendant.', 'Material: alloy, gold-tone plating
+  ('layered-pendant-necklace', 'Layered pendant necklace', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'everyday', 'Two chains with a blue-green crystal and a crescent pendant.', 'Material: alloy, gold-tone plating
 Set: two chains
 Care: keep dry', 1299, 799, 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f', now() - interval '24 hours'),
-  ('halo-ring-in-two-tone-finish', 'Halo ring in two-tone finish', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Split-band ring with a round stone in a rose gold-tone halo.', 'Material: alloy with cubic zirconia
+  ('halo-ring-in-two-tone-finish', 'Halo ring in two-tone finish', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Split-band ring with a round stone in a rose gold-tone halo.', 'Material: alloy with cubic zirconia
 Sizes: Indian ring sizes
 Care: keep dry', 1999, 1199, 'https://images.unsplash.com/photo-1605100804763-247f67b3557e', now() - interval '31 hours'),
-  ('crystal-vine-bracelet', 'Crystal vine bracelet', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Slim bracelet with crystal-set links and a push clasp.', 'Material: alloy, gold-tone plating
+  ('crystal-vine-bracelet', 'Crystal vine bracelet', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'gifting', 'Slim bracelet with crystal-set links and a push clasp.', 'Material: alloy, gold-tone plating
 Length: 18 cm
 Care: keep dry', 1599, 949, 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a', now() - interval '38 hours'),
-  ('teal-velvet-juttis-with-ghungroo', 'Teal velvet juttis with ghungroo', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Velvet juttis with a silver-tone ghungroo motif and a small pom-pom.', 'Upper: velvet
+  ('teal-velvet-juttis-with-ghungroo', 'Teal velvet juttis with ghungroo', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Velvet juttis with a silver-tone ghungroo motif and a small pom-pom.', 'Upper: velvet
 Sole: leather-look resin
 Insole: cushioned
 Care: wipe with a dry cloth', 1999, 1399, 'https://images.unsplash.com/photo-1777980808039-c8be538797f0', now() - interval '43 hours'),
-  ('orange-phulkari-juttis', 'Orange phulkari juttis', 'Mizaat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Hand-embroidered floral juttis on a bright orange base.', 'Upper: embroidered cotton
+  ('orange-phulkari-juttis', 'Orange phulkari juttis', 'Mizat', (SELECT id FROM categories WHERE slug = 'jewellery-footwear'), 'festive', 'Hand-embroidered floral juttis on a bright orange base.', 'Upper: embroidered cotton
 Sole: leather-look resin
 Insole: cushioned
 Care: wipe with a dry cloth', 1899, 1299, 'https://images.unsplash.com/photo-1777980723342-3f841e08e45d', now() - interval '48 hours'),
-  ('tasselled-cushions-set-of-2', 'Tasselled cushions, set of 2', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'One navy and one textured ivory cushion with hand-tied tassels.', 'Cover: 100% cotton
+  ('tasselled-cushions-set-of-2', 'Tasselled cushions, set of 2', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'One navy and one textured ivory cushion with hand-tied tassels.', 'Cover: 100% cotton
 Size: 45 x 45 cm and 35 x 55 cm
 Set: 2 filled cushions
 Care: remove cover, hand wash', 2499, 1699, 'https://images.unsplash.com/photo-1579656381226-5fc0f0100c3b', now() - interval '4 hours'),
-  ('brass-akhand-diya', 'Brass akhand diya', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Engraved brass diya with a deep bowl that holds oil for several hours.', 'Material: brass
+  ('brass-akhand-diya', 'Brass akhand diya', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Engraved brass diya with a deep bowl that holds oil for several hours.', 'Material: brass
 Width: 9 cm
 Care: clean with brass polish', 899, 599, 'https://images.unsplash.com/photo-1575989762363-c7ce0137427a', now() - interval '11 hours'),
-  ('peacock-samai-lamp', 'Peacock samai lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Traditional brass standing lamp topped with a peacock. Comes apart for cleaning.', 'Material: brass
+  ('peacock-samai-lamp', 'Peacock samai lamp', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Traditional brass standing lamp topped with a peacock. Comes apart for cleaning.', 'Material: brass
 Height: 38 cm
 Care: clean with brass polish', 3499, 2499, 'https://images.unsplash.com/photo-1755798320739-ebf99af9cfe6', now() - interval '18 hours'),
-  ('engraved-brass-butter-lamp', 'Engraved brass butter lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Footed brass lamp with a hand-engraved cup.', 'Material: brass
+  ('engraved-brass-butter-lamp', 'Engraved brass butter lamp', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Footed brass lamp with a hand-engraved cup.', 'Material: brass
 Height: 14 cm
 Care: clean with brass polish', 1799, 1199, 'https://images.unsplash.com/photo-1587561137874-245949d2a2fe', now() - interval '25 hours'),
-  ('brass-filter-coffee-set-for-2', 'Brass filter coffee set for 2', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Two tumblers and two dabaras for South Indian filter coffee.', 'Material: brass, tin lined
+  ('brass-filter-coffee-set-for-2', 'Brass filter coffee set for 2', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Two tumblers and two dabaras for South Indian filter coffee.', 'Material: brass, tin lined
 Set: 2 tumblers, 2 dabaras
 Volume: 150 ml each
 Care: hand wash', 1999, 1399, 'https://images.unsplash.com/photo-1670339367678-2c75387b2151', now() - interval '32 hours'),
-  ('stoneware-cups-set-of-5', 'Stoneware cups, set of 5', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Reactive-glaze cups in mixed sizes. Each piece varies slightly.', 'Material: stoneware
+  ('stoneware-cups-set-of-5', 'Stoneware cups, set of 5', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Reactive-glaze cups in mixed sizes. Each piece varies slightly.', 'Material: stoneware
 Set: 5 cups
 Care: microwave and dishwasher safe', 2499, 1599, 'https://images.unsplash.com/photo-1610701596007-11502861dcfa', now() - interval '39 hours'),
-  ('white-porcelain-mug', 'White porcelain mug', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Rounded everyday mug with a comfortable handle.', 'Material: porcelain
+  ('white-porcelain-mug', 'White porcelain mug', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Rounded everyday mug with a comfortable handle.', 'Material: porcelain
 Volume: 320 ml
 Care: microwave and dishwasher safe', 599, 349, 'https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?crop=left', now() - interval '44 hours'),
-  ('insulated-steel-bottle-500-ml', 'Insulated steel bottle, 500 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'travel', 'Double-wall bottle with a soft matte finish and a leak-proof cap.', 'Material: stainless steel
+  ('insulated-steel-bottle-500-ml', 'Insulated steel bottle, 500 ml', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'travel', 'Double-wall bottle with a soft matte finish and a leak-proof cap.', 'Material: stainless steel
 Keeps cold: up to 24 hours
 Keeps hot: up to 12 hours
 Care: hand wash', 1499, 899, 'https://images.unsplash.com/photo-1602143407151-7111542de6e8', now() - interval '49 hours'),
-  ('matte-floor-lamp', 'Matte floor lamp', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Adjustable floor lamp with a metal shade for reading corners.', 'Material: powder-coated steel
+  ('matte-floor-lamp', 'Matte floor lamp', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Adjustable floor lamp with a metal shade for reading corners.', 'Material: powder-coated steel
 Height: 150 cm
 Bulb: E27, not included', 5999, 3999, 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c', now() - interval '52 hours'),
-  ('ceramic-planter-in-mint', 'Ceramic planter in mint', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Glazed ceramic planter for desks and window sills. Plant not included.', 'Material: ceramic
+  ('ceramic-planter-in-mint', 'Ceramic planter in mint', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'gifting', 'Glazed ceramic planter for desks and window sills. Plant not included.', 'Material: ceramic
 Width: 12 cm
 Drainage: no hole', 699, 449, 'https://images.unsplash.com/photo-1485955900006-10f4d324d411', now() - interval '54 hours'),
-  ('down-alternative-pillow', 'Down-alternative pillow', 'Mizaat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Medium-soft pillow with a breathable cotton cover.', 'Cover: 100% cotton
+  ('down-alternative-pillow', 'Down-alternative pillow', 'Mizat', (SELECT id FROM categories WHERE slug = 'home'), 'everyday', 'Medium-soft pillow with a breathable cotton cover.', 'Cover: 100% cotton
 Fill: microfibre
 Size: 43 x 69 cm
 Care: machine wash gentle', 1799, 1099, 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2', now() - interval '56 hours'),
-  ('scented-glass-candle', 'Scented glass candle', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Vanilla and amber candle in a reusable glass.', 'Wax: soy blend
+  ('scented-glass-candle', 'Scented glass candle', 'Mizat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Vanilla and amber candle in a reusable glass.', 'Wax: soy blend
 Burn time: about 40 hours
 Weight: 220 g', 1299, 799, 'https://images.unsplash.com/photo-1603006905003-be475563bc59', now() - interval '5 hours'),
-  ('body-oil-with-dropper-100-ml', 'Body oil with dropper, 100 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Light body oil that absorbs quickly after a shower.', 'Volume: 100 ml
+  ('body-oil-with-dropper-100-ml', 'Body oil with dropper, 100 ml', 'Mizat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Light body oil that absorbs quickly after a shower.', 'Volume: 100 ml
 Base: sweet almond oil
 Use: external use only, patch test first', 1199, 799, 'https://images.unsplash.com/photo-1608571423539-e951b9b3871e', now() - interval '12 hours'),
-  ('sandalwood-bath-oil-50-ml', 'Sandalwood bath oil, 50 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'A few drops scent a warm bath with sandalwood.', 'Volume: 50 ml
+  ('sandalwood-bath-oil-50-ml', 'Sandalwood bath oil, 50 ml', 'Mizat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'A few drops scent a warm bath with sandalwood.', 'Volume: 50 ml
 Use: external use only, patch test first', 999, 649, 'https://images.unsplash.com/photo-1671493234279-57ef0c8f34e6', now() - interval '19 hours'),
-  ('aroma-oil-duo-lavender-and-rose', 'Aroma oil duo, lavender and rose', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Two aroma oils for diffusers.', 'Volume: 2 x 30 ml
+  ('aroma-oil-duo-lavender-and-rose', 'Aroma oil duo, lavender and rose', 'Mizat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'gifting', 'Two aroma oils for diffusers.', 'Volume: 2 x 30 ml
 Use: for diffusers, do not apply undiluted to skin', 1199, 749, 'https://images.unsplash.com/photo-1671493234884-b1611bcf3e69', now() - interval '26 hours'),
-  ('rosehip-face-oil-15-ml', 'Rosehip face oil, 15 ml', 'Mizaat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Lightweight face oil for evening use.', 'Volume: 15 ml
+  ('rosehip-face-oil-15-ml', 'Rosehip face oil, 15 ml', 'Mizat', (SELECT id FROM categories WHERE slug = 'fragrance-care'), 'everyday', 'Lightweight face oil for evening use.', 'Volume: 15 ml
 Use: external use only, patch test first', 899, 599, 'https://images.unsplash.com/photo-1605040056130-38d9faad3534', now() - interval '33 hours'),
-  ('aluminium-frame-cabin-trolley', 'Aluminium-frame cabin trolley', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Hard-shell cabin case with two latches and four spinner wheels.', 'Size: 55 x 38 x 23 cm
+  ('aluminium-frame-cabin-trolley', 'Aluminium-frame cabin trolley', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Hard-shell cabin case with two latches and four spinner wheels.', 'Size: 55 x 38 x 23 cm
 Shell: polycarbonate, aluminium frame
 Lock: two number locks
 Warranty: 3 years', 12999, 8999, 'https://images.unsplash.com/photo-1673505705680-36437a06ee27', now() - interval '6 hours'),
-  ('ivory-luggage-set-of-4', 'Ivory luggage set of 4', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'wedding', 'Large, medium and cabin trolleys with a matching vanity case.', 'Shell: ABS
+  ('ivory-luggage-set-of-4', 'Ivory luggage set of 4', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'wedding', 'Large, medium and cabin trolleys with a matching vanity case.', 'Shell: ABS
 Set: 3 trolleys, 1 vanity case
 Lock: number lock
 Warranty: 3 years', 24999, 16999, 'https://images.unsplash.com/photo-1639597784714-4905e95de813', now() - interval '13 hours'),
-  ('canvas-day-backpack', 'Canvas day backpack', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Simple canvas backpack with a front pocket and a padded laptop sleeve.', 'Capacity: 20 litres
+  ('canvas-day-backpack', 'Canvas day backpack', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Simple canvas backpack with a front pocket and a padded laptop sleeve.', 'Capacity: 20 litres
 Fabric: cotton canvas
 Fits: up to 14 inch laptop
 Warranty: 1 year', 1999, 1299, 'https://images.unsplash.com/photo-1581605405669-fcdf81165afa', now() - interval '20 hours'),
-  ('brown-leather-bifold-wallet', 'Brown leather bifold wallet', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Full-grain leather wallet that darkens with use.', 'Material: leather
+  ('brown-leather-bifold-wallet', 'Brown leather bifold wallet', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Full-grain leather wallet that darkens with use.', 'Material: leather
 Slots: 6 cards, 2 notes
 Care: wipe with a dry cloth', 1799, 1199, 'https://images.unsplash.com/photo-1627123424574-724758594e93', now() - interval '27 hours'),
-  ('over-ear-wireless-headphones', 'Over-ear wireless headphones', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Cushioned over-ear headphones with a folding frame.', 'Battery: up to 30 hours
+  ('over-ear-wireless-headphones', 'Over-ear wireless headphones', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'travel', 'Cushioned over-ear headphones with a folding frame.', 'Battery: up to 30 hours
 Charging: USB-C
 Warranty: 1 year', 5999, 3499, 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=focalpoint&fp-x=.68&fp-y=.5', now() - interval '34 hours'),
-  ('minimal-watch-with-leather-strap', 'Minimal watch with leather strap', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Slim watch with a white dial and rose gold-tone case.', 'Case: 38 mm
+  ('minimal-watch-with-leather-strap', 'Minimal watch with leather strap', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'gifting', 'Slim watch with a white dial and rose gold-tone case.', 'Case: 38 mm
 Strap: leather
 Movement: quartz
 Warranty: 1 year', 3499, 2199, 'https://images.unsplash.com/photo-1524592094714-0f0654e20314', now() - interval '40 hours'),
-  ('round-dial-smartwatch-in-white', 'Round-dial smartwatch in white', 'Mizaat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'everyday', 'Fitness watch with heart-rate tracking and call alerts.', 'Display: 1.3 inch
+  ('round-dial-smartwatch-in-white', 'Round-dial smartwatch in white', 'Mizat', (SELECT id FROM categories WHERE slug = 'bags-accessories'), 'everyday', 'Fitness watch with heart-rate tracking and call alerts.', 'Display: 1.3 inch
 Battery: up to 7 days
 Water rating: 5 ATM
 Warranty: 1 year', 5999, 3299, 'https://images.unsplash.com/photo-1523275335684-37898b6baf30', now() - interval '45 hours');

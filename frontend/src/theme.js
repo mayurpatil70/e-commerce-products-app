@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react'
 
 // 'auto' follows the phone or computer. index.html applies the saved choice before the page is drawn.
-const KEY = 'mizaat-theme'
+const KEY = 'mizat-theme'
 const system = window.matchMedia('(prefers-color-scheme: dark)')
 const listeners = new Set()
 

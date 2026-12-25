@@ -1,6 +1,6 @@
 // Change your business details here. They appear across the whole website.
 export const SITE = {
-  name: 'Mizaat',
+  name: 'Mizat',
   // Leave a value empty to hide it from the website.
   phone: '',
   whatsapp: '', // digits only with country code, for example 919876543210

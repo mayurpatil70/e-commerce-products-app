@@ -1,5 +1,5 @@
 const BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '')
-const TOKEN_KEY = 'mizaat-token'
+const TOKEN_KEY = 'mizat-token'
 
 export const storage = {
   get(key, fallback) {
