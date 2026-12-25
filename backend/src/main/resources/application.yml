@@ -1,0 +1,33 @@
+# Every secret comes from environment variables or a .env file. Nothing secret lives here.
+spring:
+  application:
+    name: haatway-api
+  config:
+    # Reads backend/.env when it exists, so you do not have to export variables by hand.
+    import: "optional:file:.env[.properties],optional:file:backend/.env[.properties]"
+
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: native
+  compression:
+    enabled: true
+
+app:
+  database-url: ${DATABASE_URL:}
+  # Comma separated list of websites allowed to call this API
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:5173}
+  admin-email: ${ADMIN_EMAIL:}
+  admin-password: ${ADMIN_PASSWORD:}
+  # Set to false to start with an empty shop
+  seed-sample-data: ${SEED_SAMPLE_DATA:true}
+  session-days: 30
+  # Shop rules, in whole rupees
+  free-shipping-above: ${FREE_SHIPPING_ABOVE:999}
+  shipping-fee: ${SHIPPING_FEE:79}
+  return-window-days: 7
+  # Unpaid online orders give their stock back after this many minutes
+  payment-window-minutes: 30
+  razorpay:
+    key-id: ${RAZORPAY_KEY_ID:}
+    key-secret: ${RAZORPAY_KEY_SECRET:}
+    base-url: https://api.razorpay.com
