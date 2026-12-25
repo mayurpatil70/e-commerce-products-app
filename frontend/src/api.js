@@ -58,6 +58,8 @@ async function request(method, path, body) {
     error.status = response.status
     throw error
   }
+  // A web page instead of data means VITE_API_URL is not set, so the website is talking to itself.
+  if (data === null) throw new Error('The shop server is not connected yet. Please try again later.')
   return data
 }
 

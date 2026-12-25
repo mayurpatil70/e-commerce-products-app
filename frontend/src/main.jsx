@@ -6,14 +6,17 @@ import '@fontsource/mukta/400.css'
 import '@fontsource/mukta/600.css'
 import './styles.css'
 import App from './App.jsx'
+import ErrorScreen from './components/ErrorScreen.jsx'
 import { StoreProvider } from './store.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
-      <StoreProvider>
-        <App />
-      </StoreProvider>
-    </BrowserRouter>
+    <ErrorScreen>
+      <BrowserRouter>
+        <StoreProvider>
+          <App />
+        </StoreProvider>
+      </BrowserRouter>
+    </ErrorScreen>
   </StrictMode>,
 )
